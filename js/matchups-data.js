@@ -2027,7 +2027,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "6-5",
           "actual": 74.7,
-          "projected": 137.8,
+          "projected": 157.5,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2075,15 +2075,6 @@ window.MATCHUPS_DATA = {
               "injury": "QUESTIONABLE"
             },
             {
-              "name": "Justin Herbert",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "LAC",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            },
-            {
               "name": "Jake Bates",
               "slot": "K",
               "pos": "K",
@@ -2099,7 +2090,7 @@ window.MATCHUPS_DATA = {
               "pro": "CAR",
               "proj": 7.2,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Panthers D/ST",
@@ -2107,6 +2098,15 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "CAR",
               "proj": 5.1,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Deshaun Watson",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "CLE",
+              "proj": 19.7,
               "actual": 0.0,
               "injury": null
             }
@@ -2129,24 +2129,6 @@ window.MATCHUPS_DATA = {
               "pro": "GB",
               "proj": 14.1,
               "actual": 16.5,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Justin Herbert",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "LAC",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            },
-            {
-              "name": "Darren Waller",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "CAR",
-              "proj": 7.2,
-              "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
           ]
@@ -2176,7 +2158,7 @@ window.MATCHUPS_DATA = {
               "pro": "CAR",
               "proj": 13.4,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "D'Andre Swift",
@@ -2243,17 +2225,7 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 35.1,
-          "injuries": [
-            {
-              "name": "Tetairoa McMillan",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CAR",
-              "proj": 13.4,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "played": true,
         "playoff": false,
@@ -2476,7 +2448,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "4-7",
           "actual": 59.6,
-          "projected": 120.4,
+          "projected": 142.2,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2524,6 +2496,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
+              "name": "Jayden Daniels",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "WSH",
+              "proj": 21.8,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
               "name": "Kyle Monangai",
               "slot": "FLEX",
               "pos": "RB",
@@ -2531,15 +2512,6 @@ window.MATCHUPS_DATA = {
               "proj": 7.8,
               "actual": 15.9,
               "injury": null
-            },
-            {
-              "name": "Brock Purdy",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "SF",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
             },
             {
               "name": "Jaguars D/ST",
@@ -2560,7 +2532,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 77.2,
+          "bench_proj": 55.4,
           "injuries": [
             {
               "name": "Saquon Barkley",
@@ -2579,15 +2551,6 @@ window.MATCHUPS_DATA = {
               "proj": 14.4,
               "actual": 43.0,
               "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Brock Purdy",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "SF",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
             }
           ]
         },
