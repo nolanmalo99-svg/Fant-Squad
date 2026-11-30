@@ -1924,7 +1924,7 @@ window.MATCHUPS_DATA = {
               "pro": "CHI",
               "proj": 10.5,
               "actual": -0.5,
-              "injury": "DOUBTFUL"
+              "injury": "OUT"
             },
             {
               "name": "Caleb Williams",
@@ -1990,7 +1990,7 @@ window.MATCHUPS_DATA = {
               "pro": "CHI",
               "proj": 10.5,
               "actual": -0.5,
-              "injury": "DOUBTFUL"
+              "injury": "OUT"
             },
             {
               "name": "Caleb Williams",
@@ -2099,7 +2099,7 @@ window.MATCHUPS_DATA = {
               "pro": "CLE",
               "proj": 18.7,
               "actual": 17.4,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             }
           ],
           "bench_proj": 25.6,
@@ -2120,7 +2120,7 @@ window.MATCHUPS_DATA = {
               "pro": "CLE",
               "proj": 18.7,
               "actual": 17.4,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             }
           ]
         },
@@ -2615,7 +2615,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIA",
               "proj": 8.5,
               "actual": 3.3,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Chiefs D/ST",
@@ -2654,7 +2654,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIA",
               "proj": 8.5,
               "actual": 3.3,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             }
           ]
         },
