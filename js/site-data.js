@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-02T13:18:23+00:00",
+  "generated_at": "2026-12-03T17:33:39+00:00",
   "current_week": 13,
   "standings": [
     {
@@ -536,7 +536,7 @@ window.SITE_DATA = {
           "slot": "RB",
           "pos": "RB",
           "pro": "TB",
-          "proj": 23.0,
+          "proj": 22.3,
           "actual": 0.0,
           "season_ppg": 18.9,
           "season_total": 207.8,
@@ -588,7 +588,7 @@ window.SITE_DATA = {
           "games_played": 4,
           "preseason_proj_total": 131.6,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4685382,
@@ -634,36 +634,6 @@ window.SITE_DATA = {
           "preseason_proj_total": 146.4,
           "starter": true,
           "injury": null
-        },
-        {
-          "player_id": 4239993,
-          "name": "Tee Higgins",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "CIN",
-          "proj": 13.8,
-          "actual": 0.0,
-          "season_ppg": 16.7,
-          "season_total": 183.7,
-          "games_played": 11,
-          "preseason_proj_total": 265.4,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
-          "player_id": 4832800,
-          "name": "Denzel Boston",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "CLE",
-          "proj": 10.9,
-          "actual": 0.0,
-          "season_ppg": 9.1,
-          "season_total": 91.4,
-          "games_played": 10,
-          "preseason_proj_total": 159.9,
-          "starter": false,
-          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4685512,
@@ -726,6 +696,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4239993,
+          "name": "Tee Higgins",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "CIN",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 16.7,
+          "season_total": 183.7,
+          "games_played": 11,
+          "preseason_proj_total": 265.4,
+          "starter": false,
+          "injury": "QUESTIONABLE"
+        },
+        {
           "player_id": 4431452,
           "name": "Drake Maye",
           "slot": "BE",
@@ -739,6 +724,21 @@ window.SITE_DATA = {
           "preseason_proj_total": 285.1,
           "starter": false,
           "injury": "OUT"
+        },
+        {
+          "player_id": 4832800,
+          "name": "Denzel Boston",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "CLE",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 9.1,
+          "season_total": 91.4,
+          "games_played": 10,
+          "preseason_proj_total": 159.9,
+          "starter": false,
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4047646,
@@ -3886,7 +3886,7 @@ window.SITE_DATA = {
           "slot": "RB",
           "pos": "RB",
           "pro": "CIN",
-          "proj": 13.4,
+          "proj": 13.5,
           "actual": 0.0,
           "season_ppg": 12.9,
           "season_total": 142.3,
@@ -3938,7 +3938,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 203.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 3121023,
@@ -3953,7 +3953,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 156.9,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "DOUBTFUL"
         },
         {
           "player_id": 4361370,
@@ -4081,7 +4081,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "RB",
           "pro": "CLE",
-          "proj": 9.3,
+          "proj": 9.5,
           "actual": 0.0,
           "season_ppg": 6.9,
           "season_total": 13.8,
@@ -4108,7 +4108,7 @@ window.SITE_DATA = {
       ],
       "draft": {
         "grade": "B",
-        "league_rank": 5,
+        "league_rank": 6,
         "league_size": 10,
         "draft_type": "SNAKE",
         "mode": "actual",
@@ -6820,7 +6820,7 @@ window.SITE_DATA = {
         },
         {
           "grade": "B",
-          "league_rank": 5,
+          "league_rank": 6,
           "league_size": 10,
           "draft_type": "SNAKE",
           "mode": "actual",
@@ -7228,7 +7228,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 279.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4241416,
@@ -7251,7 +7251,7 @@ window.SITE_DATA = {
           "slot": "RB",
           "pos": "RB",
           "pro": "DEN",
-          "proj": 15.3,
+          "proj": 15.6,
           "actual": 0.0,
           "season_ppg": 22.3,
           "season_total": 89.3,
@@ -7266,7 +7266,7 @@ window.SITE_DATA = {
           "slot": "WR",
           "pos": "WR",
           "pro": "CIN",
-          "proj": 21.2,
+          "proj": 22.1,
           "actual": 0.0,
           "season_ppg": 18.6,
           "season_total": 204.4,
@@ -7276,47 +7276,47 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4569618,
-          "name": "Garrett Wilson",
-          "slot": "WR",
-          "pos": "WR",
-          "pro": "NYJ",
-          "proj": 0.0,
-          "actual": 0.0,
-          "season_ppg": 12.3,
-          "season_total": 147.6,
-          "games_played": 12,
-          "preseason_proj_total": 241.4,
-          "starter": true,
-          "injury": null
-        },
-        {
-          "player_id": 4723086,
-          "name": "Colston Loveland",
-          "slot": "TE",
-          "pos": "TE",
-          "pro": "CHI",
-          "proj": 0.0,
-          "actual": 0.0,
-          "season_ppg": 8.6,
-          "season_total": 94.7,
-          "games_played": 11,
-          "preseason_proj_total": 155.2,
-          "starter": true,
-          "injury": "OUT"
-        },
-        {
           "player_id": 4879194,
           "name": "Josh Cameron",
-          "slot": "FLEX",
+          "slot": "WR",
           "pos": "WR",
           "pro": "JAX",
-          "proj": 10.7,
+          "proj": 10.8,
           "actual": 0.0,
           "season_ppg": 10.8,
           "season_total": 10.8,
           "games_played": 1,
           "preseason_proj_total": 8.7,
+          "starter": true,
+          "injury": null
+        },
+        {
+          "player_id": 4360248,
+          "name": "Kyle Pitts Sr.",
+          "slot": "TE",
+          "pos": "TE",
+          "pro": "ATL",
+          "proj": 8.3,
+          "actual": 0.0,
+          "season_ppg": 4.6,
+          "season_total": 32.1,
+          "games_played": 7,
+          "preseason_proj_total": 143.1,
+          "starter": true,
+          "injury": null
+        },
+        {
+          "player_id": 4429096,
+          "name": "Blake Corum",
+          "slot": "FLEX",
+          "pos": "RB",
+          "pro": "LAR",
+          "proj": 15.3,
+          "actual": 0.0,
+          "season_ppg": 12.6,
+          "season_total": 113.8,
+          "games_played": 9,
+          "preseason_proj_total": 74.4,
           "starter": true,
           "injury": null
         },
@@ -7351,21 +7351,6 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4882093,
-          "name": "Bhayshul Tuten",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "JAX",
-          "proj": 16.7,
-          "actual": 0.0,
-          "season_ppg": 14.2,
-          "season_total": 155.8,
-          "games_played": 11,
-          "preseason_proj_total": 4.7,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
           "player_id": 4036378,
           "name": "Jordan Love",
           "slot": "BE",
@@ -7377,21 +7362,6 @@ window.SITE_DATA = {
           "season_total": 126.0,
           "games_played": 7,
           "preseason_proj_total": 264.5,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4429096,
-          "name": "Blake Corum",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "LAR",
-          "proj": 15.3,
-          "actual": 0.0,
-          "season_ppg": 12.6,
-          "season_total": 113.8,
-          "games_played": 9,
-          "preseason_proj_total": 74.4,
           "starter": false,
           "injury": null
         },
@@ -7426,19 +7396,49 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 3046439,
-          "name": "Hunter Henry",
+          "player_id": 4569618,
+          "name": "Garrett Wilson",
           "slot": "BE",
-          "pos": "TE",
-          "pro": "NE",
-          "proj": 7.5,
+          "pos": "WR",
+          "pro": "NYJ",
+          "proj": 0.0,
           "actual": 0.0,
-          "season_ppg": 5.1,
-          "season_total": 20.5,
-          "games_played": 4,
-          "preseason_proj_total": 148.1,
+          "season_ppg": 12.3,
+          "season_total": 147.6,
+          "games_played": 12,
+          "preseason_proj_total": 241.4,
           "starter": false,
           "injury": null
+        },
+        {
+          "player_id": 4723086,
+          "name": "Colston Loveland",
+          "slot": "BE",
+          "pos": "TE",
+          "pro": "CHI",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 8.6,
+          "season_total": 94.7,
+          "games_played": 11,
+          "preseason_proj_total": 155.2,
+          "starter": false,
+          "injury": "OUT"
+        },
+        {
+          "player_id": 4882093,
+          "name": "Bhayshul Tuten",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "JAX",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 14.2,
+          "season_total": 155.8,
+          "games_played": 11,
+          "preseason_proj_total": 4.7,
+          "starter": false,
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4432620,
@@ -7532,7 +7532,7 @@ window.SITE_DATA = {
             "overall_pick": 35,
             "bid_amount": null,
             "points": 5.2,
-            "value_diff": -74,
+            "value_diff": -73,
             "dropped": false
           },
           {
@@ -7592,7 +7592,7 @@ window.SITE_DATA = {
             "overall_pick": 86,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -42,
+            "value_diff": -43,
             "dropped": true
           },
           {
@@ -10244,7 +10244,7 @@ window.SITE_DATA = {
               "overall_pick": 35,
               "bid_amount": null,
               "points": 5.2,
-              "value_diff": -74,
+              "value_diff": -73,
               "dropped": false
             },
             {
@@ -10304,7 +10304,7 @@ window.SITE_DATA = {
               "overall_pick": 86,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -42,
+              "value_diff": -43,
               "dropped": true
             },
             {
@@ -10638,7 +10638,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 235.1,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4361050,
@@ -10656,17 +10656,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4880281,
-          "name": "Jordyn Tyson",
+          "player_id": 4682648,
+          "name": "Malachi Fields",
           "slot": "FLEX",
           "pos": "WR",
-          "pro": "NO",
-          "proj": 8.5,
+          "pro": "NYG",
+          "proj": 10.1,
           "actual": 0.0,
-          "season_ppg": 5.5,
-          "season_total": 32.8,
-          "games_played": 6,
-          "preseason_proj_total": 104.8,
+          "season_ppg": 24.0,
+          "season_total": 24.0,
+          "games_played": 1,
+          "preseason_proj_total": 99.0,
           "starter": true,
           "injury": null
         },
@@ -10676,7 +10676,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "SF",
-          "proj": 6.8,
+          "proj": 6.9,
           "actual": 0.0,
           "season_ppg": 7.2,
           "season_total": 36.0,
@@ -10701,21 +10701,6 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4682648,
-          "name": "Malachi Fields",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "NYG",
-          "proj": 10.1,
-          "actual": 0.0,
-          "season_ppg": 24.0,
-          "season_total": 24.0,
-          "games_played": 1,
-          "preseason_proj_total": 99.0,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 4869645,
           "name": "Caleb Douglas",
           "slot": "BE",
@@ -10727,6 +10712,21 @@ window.SITE_DATA = {
           "season_total": 48.2,
           "games_played": 6,
           "preseason_proj_total": 152.3,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 4880281,
+          "name": "Jordyn Tyson",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "NO",
+          "proj": 8.5,
+          "actual": 0.0,
+          "season_ppg": 5.5,
+          "season_total": 32.8,
+          "games_played": 6,
+          "preseason_proj_total": 104.8,
           "starter": false,
           "injury": null
         },
@@ -10942,7 +10942,7 @@ window.SITE_DATA = {
             "overall_pick": 89,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -40,
+            "value_diff": -41,
             "dropped": true
           },
           {
@@ -13654,7 +13654,7 @@ window.SITE_DATA = {
               "overall_pick": 89,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -40,
+              "value_diff": -41,
               "dropped": true
             },
             {
@@ -13921,7 +13921,7 @@ window.SITE_DATA = {
           "slot": "QB",
           "pos": "QB",
           "pro": "JAX",
-          "proj": 18.1,
+          "proj": 18.0,
           "actual": 0.0,
           "season_ppg": 18.3,
           "season_total": 201.4,
@@ -14026,7 +14026,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "NYG",
-          "proj": 3.3,
+          "proj": 3.4,
           "actual": 0.0,
           "season_ppg": 10.0,
           "season_total": 20.0,
@@ -14081,6 +14081,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 5083076,
+          "name": "Harold Fannin Jr.",
+          "slot": "BE",
+          "pos": "TE",
+          "pro": "CLE",
+          "proj": 10.8,
+          "actual": 0.0,
+          "season_ppg": 11.8,
+          "season_total": 129.3,
+          "games_played": 11,
+          "preseason_proj_total": 53.5,
+          "starter": false,
+          "injury": "QUESTIONABLE"
+        },
+        {
           "player_id": 4429205,
           "name": "Jordan Addison",
           "slot": "BE",
@@ -14096,27 +14111,12 @@ window.SITE_DATA = {
           "injury": "QUESTIONABLE"
         },
         {
-          "player_id": 5083076,
-          "name": "Harold Fannin Jr.",
-          "slot": "BE",
-          "pos": "TE",
-          "pro": "CLE",
-          "proj": 10.2,
-          "actual": 0.0,
-          "season_ppg": 11.8,
-          "season_total": 129.3,
-          "games_played": 11,
-          "preseason_proj_total": 53.5,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 4688813,
           "name": "Josh Downs",
           "slot": "BE",
           "pos": "WR",
           "pro": "KC",
-          "proj": 7.3,
+          "proj": 7.2,
           "actual": 0.0,
           "season_ppg": 8.5,
           "season_total": 102.6,
@@ -14292,7 +14292,7 @@ window.SITE_DATA = {
             "overall_pick": 88,
             "bid_amount": null,
             "points": 4.9,
-            "value_diff": -22,
+            "value_diff": -21,
             "dropped": false
           },
           {
@@ -17004,7 +17004,7 @@ window.SITE_DATA = {
               "overall_pick": 88,
               "bid_amount": null,
               "points": 4.9,
-              "value_diff": -22,
+              "value_diff": -21,
               "dropped": false
             },
             {
@@ -18535,6 +18535,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4567048,
+          "name": "Kenneth Walker III",
+          "slot": "RB",
+          "pos": "RB",
+          "pro": "KC",
+          "proj": 18.4,
+          "actual": 0.0,
+          "season_ppg": 17.9,
+          "season_total": 196.4,
+          "games_played": 11,
+          "preseason_proj_total": 238.8,
+          "starter": true,
+          "injury": null
+        },
+        {
           "player_id": 4430737,
           "name": "Kyren Williams",
           "slot": "RB",
@@ -18546,21 +18561,6 @@ window.SITE_DATA = {
           "season_total": 180.8,
           "games_played": 11,
           "preseason_proj_total": 284.0,
-          "starter": true,
-          "injury": "QUESTIONABLE"
-        },
-        {
-          "player_id": 4832955,
-          "name": "Emmett Johnson",
-          "slot": "RB",
-          "pos": "RB",
-          "pro": "KC",
-          "proj": 6.9,
-          "actual": 0.0,
-          "season_ppg": 26.3,
-          "season_total": 79.0,
-          "games_played": 3,
-          "preseason_proj_total": 100.5,
           "starter": true,
           "injury": null
         },
@@ -18640,17 +18640,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4571557,
-          "name": "Spencer Shrader",
+          "player_id": 5081335,
+          "name": "Drew Stevens",
           "slot": "K",
           "pos": "K",
-          "pro": "IND",
-          "proj": 0.0,
+          "pro": "WSH",
+          "proj": 10.6,
           "actual": 0.0,
-          "season_ppg": 9.9,
-          "season_total": 89.0,
-          "games_played": 9,
-          "preseason_proj_total": 132.5,
+          "season_ppg": 12.0,
+          "season_total": 12.0,
+          "games_played": 1,
+          "preseason_proj_total": 134.0,
           "starter": true,
           "injury": null
         },
@@ -18690,7 +18690,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "RB",
           "pro": "CLE",
-          "proj": 11.4,
+          "proj": 11.7,
           "actual": 0.0,
           "season_ppg": 10.6,
           "season_total": 116.8,
@@ -18730,24 +18730,39 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4038815,
-          "name": "Rico Dowdle",
+          "player_id": 4832955,
+          "name": "Emmett Johnson",
           "slot": "BE",
           "pos": "RB",
-          "pro": "PIT",
-          "proj": 7.8,
+          "pro": "KC",
+          "proj": 7.0,
           "actual": 0.0,
-          "season_ppg": 5.8,
-          "season_total": 63.8,
-          "games_played": 11,
-          "preseason_proj_total": 84.0,
+          "season_ppg": 26.3,
+          "season_total": 79.0,
+          "games_played": 3,
+          "preseason_proj_total": 100.5,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 4571557,
+          "name": "Spencer Shrader",
+          "slot": "BE",
+          "pos": "K",
+          "pro": "IND",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 9.9,
+          "season_total": 89.0,
+          "games_played": 9,
+          "preseason_proj_total": 132.5,
           "starter": false,
           "injury": null
         },
         {
           "player_id": 4723820,
           "name": "Omar Cooper Jr.",
-          "slot": "BE",
+          "slot": "IR",
           "pos": "WR",
           "pro": "NYJ",
           "proj": 0.0,
@@ -18758,26 +18773,11 @@ window.SITE_DATA = {
           "preseason_proj_total": 0.0,
           "starter": false,
           "injury": "OUT"
-        },
-        {
-          "player_id": 4567048,
-          "name": "Kenneth Walker III",
-          "slot": "IR",
-          "pos": "RB",
-          "pro": "KC",
-          "proj": 18.4,
-          "actual": 0.0,
-          "season_ppg": 17.9,
-          "season_total": 196.4,
-          "games_played": 11,
-          "preseason_proj_total": 238.8,
-          "starter": false,
-          "injury": null
         }
       ],
       "draft": {
-        "grade": "A",
-        "league_rank": 3,
+        "grade": "B",
+        "league_rank": 5,
         "league_size": 10,
         "draft_type": "SNAKE",
         "mode": "actual",
@@ -18904,15 +18904,15 @@ window.SITE_DATA = {
           },
           {
             "name": "Rico Dowdle",
-            "pos": "RB",
-            "pro": "PIT",
+            "pos": "?",
+            "pro": "?",
             "round": 9,
             "pick_in_round": 3,
             "overall_pick": 83,
             "bid_amount": null,
-            "points": 5.8,
-            "value_diff": -24,
-            "dropped": false
+            "points": 0.0,
+            "value_diff": -45,
+            "dropped": true
           },
           {
             "name": "Khalil Shakir",
@@ -21488,8 +21488,8 @@ window.SITE_DATA = {
           "season": 2025
         },
         {
-          "grade": "A",
-          "league_rank": 3,
+          "grade": "B",
+          "league_rank": 5,
           "league_size": 10,
           "draft_type": "SNAKE",
           "mode": "actual",
@@ -21616,15 +21616,15 @@ window.SITE_DATA = {
             },
             {
               "name": "Rico Dowdle",
-              "pos": "RB",
-              "pro": "PIT",
+              "pos": "?",
+              "pro": "?",
               "round": 9,
               "pick_in_round": 3,
               "overall_pick": 83,
               "bid_amount": null,
-              "points": 5.8,
-              "value_diff": -24,
-              "dropped": false
+              "points": 0.0,
+              "value_diff": -45,
+              "dropped": true
             },
             {
               "name": "Khalil Shakir",
@@ -21876,32 +21876,32 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 3043078,
-          "name": "Derrick Henry",
+          "player_id": 4430807,
+          "name": "Bijan Robinson",
           "slot": "RB",
           "pos": "RB",
-          "pro": "BAL",
-          "proj": 0.0,
+          "pro": "ATL",
+          "proj": 20.9,
           "actual": 0.0,
-          "season_ppg": 15.8,
-          "season_total": 190.1,
-          "games_played": 12,
-          "preseason_proj_total": 281.7,
+          "season_ppg": 20.4,
+          "season_total": 224.0,
+          "games_played": 11,
+          "preseason_proj_total": 339.4,
           "starter": true,
           "injury": null
         },
         {
-          "player_id": 4242335,
-          "name": "Jonathan Taylor",
+          "player_id": 4241985,
+          "name": "J.K. Dobbins",
           "slot": "RB",
           "pos": "RB",
-          "pro": "IND",
+          "pro": "FA",
           "proj": 0.0,
           "actual": 0.0,
-          "season_ppg": 17.1,
-          "season_total": 205.5,
-          "games_played": 12,
-          "preseason_proj_total": 288.8,
+          "season_ppg": 5.7,
+          "season_total": 62.5,
+          "games_played": 11,
+          "preseason_proj_total": 171.4,
           "starter": true,
           "injury": null
         },
@@ -21921,19 +21921,19 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4569603,
-          "name": "Malik Washington",
+          "player_id": 4431268,
+          "name": "Chimere Dike",
           "slot": "WR",
           "pos": "WR",
-          "pro": "MIA",
-          "proj": 0.0,
+          "pro": "TEN",
+          "proj": 9.7,
           "actual": 0.0,
-          "season_ppg": 9.2,
-          "season_total": 73.3,
-          "games_played": 8,
-          "preseason_proj_total": 56.0,
+          "season_ppg": 8.9,
+          "season_total": 8.9,
+          "games_played": 1,
+          "preseason_proj_total": 37.7,
           "starter": true,
-          "injury": "INJURY_RESERVE"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 15847,
@@ -21941,7 +21941,7 @@ window.SITE_DATA = {
           "slot": "TE",
           "pos": "TE",
           "pro": "KC",
-          "proj": 11.2,
+          "proj": 11.1,
           "actual": 0.0,
           "season_ppg": 12.8,
           "season_total": 140.8,
@@ -21951,17 +21951,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4430807,
-          "name": "Bijan Robinson",
+          "player_id": 15818,
+          "name": "Keenan Allen",
           "slot": "FLEX",
-          "pos": "RB",
-          "pro": "ATL",
-          "proj": 20.9,
+          "pos": "WR",
+          "pro": "SF",
+          "proj": 6.7,
           "actual": 0.0,
-          "season_ppg": 20.4,
-          "season_total": 224.0,
-          "games_played": 11,
-          "preseason_proj_total": 339.4,
+          "season_ppg": 8.3,
+          "season_total": 41.5,
+          "games_played": 5,
+          "preseason_proj_total": 212.6,
           "starter": true,
           "injury": null
         },
@@ -22001,7 +22001,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "TE",
           "pro": "JAX",
-          "proj": 8.9,
+          "proj": 9.0,
           "actual": 0.0,
           "season_ppg": 8.5,
           "season_total": 42.3,
@@ -22009,21 +22009,6 @@ window.SITE_DATA = {
           "preseason_proj_total": 139.5,
           "starter": false,
           "injury": "QUESTIONABLE"
-        },
-        {
-          "player_id": 15818,
-          "name": "Keenan Allen",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "SF",
-          "proj": 6.7,
-          "actual": 0.0,
-          "season_ppg": 8.3,
-          "season_total": 41.5,
-          "games_played": 5,
-          "preseason_proj_total": 212.6,
-          "starter": false,
-          "injury": null
         },
         {
           "player_id": 3054850,
@@ -22041,17 +22026,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4241985,
-          "name": "J.K. Dobbins",
+          "player_id": 3043078,
+          "name": "Derrick Henry",
           "slot": "BE",
           "pos": "RB",
-          "pro": "DEN",
-          "proj": 2.4,
+          "pro": "BAL",
+          "proj": 0.0,
           "actual": 0.0,
-          "season_ppg": 5.7,
-          "season_total": 62.5,
-          "games_played": 11,
-          "preseason_proj_total": 171.4,
+          "season_ppg": 15.8,
+          "season_total": 190.1,
+          "games_played": 12,
+          "preseason_proj_total": 281.7,
           "starter": false,
           "injury": null
         },
@@ -22097,6 +22082,21 @@ window.SITE_DATA = {
           "season_total": 44.0,
           "games_played": 8,
           "preseason_proj_total": 138.6,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 4242335,
+          "name": "Jonathan Taylor",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "IND",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 17.1,
+          "season_total": 205.5,
+          "games_played": 12,
+          "preseason_proj_total": 288.8,
           "starter": false,
           "injury": null
         },
@@ -22246,13 +22246,13 @@ window.SITE_DATA = {
           {
             "name": "J.K. Dobbins",
             "pos": "RB",
-            "pro": "DEN",
+            "pro": "FA",
             "round": 9,
             "pick_in_round": 4,
             "overall_pick": 84,
             "bid_amount": null,
             "points": 5.7,
-            "value_diff": -24,
+            "value_diff": -23,
             "dropped": false
           },
           {
@@ -24054,13 +24054,13 @@ window.SITE_DATA = {
             {
               "name": "J.K. Dobbins",
               "pos": "RB",
-              "pro": "DEN",
+              "pro": "FA",
               "round": 9,
               "pick_in_round": 4,
               "overall_pick": 84,
               "bid_amount": null,
               "points": 5.7,
-              "value_diff": -24,
+              "value_diff": -23,
               "dropped": false
             },
             {
@@ -26704,7 +26704,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 189.4,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4361307,
@@ -26712,7 +26712,7 @@ window.SITE_DATA = {
           "slot": "TE",
           "pos": "TE",
           "pro": "ARI",
-          "proj": 15.0,
+          "proj": 15.4,
           "actual": 0.0,
           "season_ppg": 17.1,
           "season_total": 205.0,
@@ -26787,14 +26787,14 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "WR",
           "pro": "JAX",
-          "proj": 13.1,
+          "proj": 13.2,
           "actual": 0.0,
           "season_ppg": 9.7,
           "season_total": 106.5,
           "games_played": 11,
           "preseason_proj_total": 219.6,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 3929630,
@@ -26802,7 +26802,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "RB",
           "pro": "PHI",
-          "proj": 12.8,
+          "proj": 12.7,
           "actual": 0.0,
           "season_ppg": 6.6,
           "season_total": 72.9,
@@ -26810,6 +26810,21 @@ window.SITE_DATA = {
           "preseason_proj_total": 326.0,
           "starter": false,
           "injury": "QUESTIONABLE"
+        },
+        {
+          "player_id": 4362619,
+          "name": "Chris Rodriguez Jr.",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "JAX",
+          "proj": 12.6,
+          "actual": 0.0,
+          "season_ppg": 21.8,
+          "season_total": 21.8,
+          "games_played": 1,
+          "preseason_proj_total": 33.9,
+          "starter": false,
+          "injury": null
         },
         {
           "player_id": 4040761,
@@ -26823,21 +26838,6 @@ window.SITE_DATA = {
           "season_total": 11.1,
           "games_played": 4,
           "preseason_proj_total": 20.0,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4362619,
-          "name": "Chris Rodriguez Jr.",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "JAX",
-          "proj": 6.1,
-          "actual": 0.0,
-          "season_ppg": 21.8,
-          "season_total": 21.8,
-          "games_played": 1,
-          "preseason_proj_total": 33.9,
           "starter": false,
           "injury": null
         },
@@ -29830,7 +29830,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "GB",
-          "proj": 7.1,
+          "proj": 7.2,
           "actual": 0.0,
           "season_ppg": 3.0,
           "season_total": 6.0,
@@ -29890,14 +29890,14 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "WR",
           "pro": "CLE",
-          "proj": 10.1,
+          "proj": 10.7,
           "actual": 0.0,
           "season_ppg": 10.1,
           "season_total": 111.4,
           "games_played": 11,
           "preseason_proj_total": 161.3,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4686422,
@@ -29920,7 +29920,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "D/ST",
           "pro": "CHI",
-          "proj": 3.5,
+          "proj": 3.4,
           "actual": 0.0,
           "season_ppg": 5.5,
           "season_total": 33.0,
@@ -32160,7 +32160,7 @@ window.SITE_DATA = {
           "games_played": 8,
           "preseason_proj_total": 84.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4595348,
@@ -32175,7 +32175,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 301.4,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4426354,
@@ -32295,7 +32295,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 213.4,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4685261,
@@ -32355,7 +32355,7 @@ window.SITE_DATA = {
           "games_played": 1,
           "preseason_proj_total": 88.1,
           "starter": false,
-          "injury": "DOUBTFUL"
+          "injury": "OUT"
         },
         {
           "player_id": 4426515,
@@ -32374,8 +32374,8 @@ window.SITE_DATA = {
         }
       ],
       "draft": {
-        "grade": "B",
-        "league_rank": 6,
+        "grade": "A",
+        "league_rank": 3,
         "league_size": 10,
         "draft_type": "SNAKE",
         "mode": "actual",
@@ -32502,15 +32502,15 @@ window.SITE_DATA = {
           },
           {
             "name": "Kyle Pitts Sr.",
-            "pos": "?",
-            "pro": "?",
+            "pos": "TE",
+            "pro": "ATL",
             "round": 9,
             "pick_in_round": 10,
             "overall_pick": 90,
             "bid_amount": null,
-            "points": 0.0,
-            "value_diff": -40,
-            "dropped": true
+            "points": 4.6,
+            "value_diff": -20,
+            "dropped": false
           },
           {
             "name": "Dak Prescott",
@@ -33956,8 +33956,8 @@ window.SITE_DATA = {
           "season": 2025
         },
         {
-          "grade": "B",
-          "league_rank": 6,
+          "grade": "A",
+          "league_rank": 3,
           "league_size": 10,
           "draft_type": "SNAKE",
           "mode": "actual",
@@ -34084,15 +34084,15 @@ window.SITE_DATA = {
             },
             {
               "name": "Kyle Pitts Sr.",
-              "pos": "?",
-              "pro": "?",
+              "pos": "TE",
+              "pro": "ATL",
               "round": 9,
               "pick_in_round": 10,
               "overall_pick": 90,
               "bid_amount": null,
-              "points": 0.0,
-              "value_diff": -40,
-              "dropped": true
+              "points": 4.6,
+              "value_diff": -20,
+              "dropped": false
             },
             {
               "name": "Dak Prescott",
