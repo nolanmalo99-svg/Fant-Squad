@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-04T19:56:12+00:00",
+  "generated_at": "2026-12-05T02:08:21+00:00",
   "current_week": 13,
   "standings": [
     {
@@ -506,7 +506,7 @@ window.SITE_DATA = {
           "slot": "QB",
           "pos": "QB",
           "pro": "PHI",
-          "proj": 15.9,
+          "proj": 16.0,
           "actual": 0.0,
           "season_ppg": 30.7,
           "season_total": 30.7,
@@ -551,7 +551,7 @@ window.SITE_DATA = {
           "slot": "WR",
           "pos": "WR",
           "pro": "GB",
-          "proj": 14.0,
+          "proj": 14.7,
           "actual": 0.0,
           "season_ppg": 18.2,
           "season_total": 200.1,
@@ -596,7 +596,7 @@ window.SITE_DATA = {
           "slot": "FLEX",
           "pos": "RB",
           "pro": "LAC",
-          "proj": 13.4,
+          "proj": 13.5,
           "actual": 0.0,
           "season_ppg": 10.5,
           "season_total": 115.9,
@@ -3908,7 +3908,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 139.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4241389,
@@ -3916,7 +3916,7 @@ window.SITE_DATA = {
           "slot": "WR",
           "pos": "WR",
           "pro": "DAL",
-          "proj": 20.3,
+          "proj": 20.4,
           "actual": 0.0,
           "season_ppg": 22.7,
           "season_total": 272.6,
@@ -3931,7 +3931,7 @@ window.SITE_DATA = {
           "slot": "WR",
           "pos": "WR",
           "pro": "GB",
-          "proj": 16.7,
+          "proj": 16.0,
           "actual": 0.0,
           "season_ppg": 16.4,
           "season_total": 180.8,
@@ -3953,7 +3953,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 156.9,
           "starter": true,
-          "injury": "DOUBTFUL"
+          "injury": "OUT"
         },
         {
           "player_id": 4361370,
@@ -4016,21 +4016,6 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 3126486,
-          "name": "Deebo Samuel Sr.",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "SF",
-          "proj": 12.4,
-          "actual": 0.0,
-          "season_ppg": 10.1,
-          "season_total": 110.9,
-          "games_played": 11,
-          "preseason_proj_total": 203.1,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
           "player_id": 4567750,
           "name": "Emeka Egbuka",
           "slot": "BE",
@@ -4073,7 +4058,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 240.5,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 5081397,
@@ -4103,7 +4088,22 @@ window.SITE_DATA = {
           "games_played": 2,
           "preseason_proj_total": 53.8,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
+        },
+        {
+          "player_id": 3126486,
+          "name": "Deebo Samuel Sr.",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "SF",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 10.1,
+          "season_total": 110.9,
+          "games_played": 11,
+          "preseason_proj_total": 203.1,
+          "starter": false,
+          "injury": "OUT"
         }
       ],
       "draft": {
@@ -7296,7 +7296,7 @@ window.SITE_DATA = {
           "slot": "TE",
           "pos": "TE",
           "pro": "ATL",
-          "proj": 8.3,
+          "proj": 8.5,
           "actual": 0.0,
           "season_ppg": 4.6,
           "season_total": 32.1,
@@ -7326,7 +7326,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "PIT",
-          "proj": 5.9,
+          "proj": 5.8,
           "actual": 0.0,
           "season_ppg": 9.0,
           "season_total": 99.0,
@@ -7438,7 +7438,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 4.7,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4432620,
@@ -7453,7 +7453,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 44.4,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         }
       ],
       "draft": {
@@ -10578,7 +10578,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 330.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4379399,
@@ -10601,7 +10601,7 @@ window.SITE_DATA = {
           "slot": "RB",
           "pos": "RB",
           "pro": "DAL",
-          "proj": 14.7,
+          "proj": 14.9,
           "actual": 0.0,
           "season_ppg": 18.7,
           "season_total": 224.7,
@@ -10631,7 +10631,7 @@ window.SITE_DATA = {
           "slot": "WR",
           "pos": "WR",
           "pro": "SF",
-          "proj": 14.5,
+          "proj": 14.8,
           "actual": 0.0,
           "season_ppg": 10.7,
           "season_total": 117.8,
@@ -18615,7 +18615,7 @@ window.SITE_DATA = {
           "slot": "FLEX",
           "pos": "RB",
           "pro": "WSH",
-          "proj": 12.6,
+          "proj": 12.5,
           "actual": 0.0,
           "season_ppg": 8.7,
           "season_total": 60.6,
@@ -18630,7 +18630,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "WSH",
-          "proj": 4.7,
+          "proj": 4.6,
           "actual": 0.0,
           "season_ppg": 12.3,
           "season_total": 37.0,
@@ -18675,7 +18675,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "WR",
           "pro": "WSH",
-          "proj": 13.7,
+          "proj": 13.5,
           "actual": 0.0,
           "season_ppg": 12.1,
           "season_total": 132.7,
@@ -21881,7 +21881,7 @@ window.SITE_DATA = {
           "slot": "RB",
           "pos": "RB",
           "pro": "ATL",
-          "proj": 21.2,
+          "proj": 21.3,
           "actual": 0.0,
           "season_ppg": 20.4,
           "season_total": 224.0,
@@ -21956,7 +21956,7 @@ window.SITE_DATA = {
           "slot": "FLEX",
           "pos": "WR",
           "pro": "SF",
-          "proj": 6.7,
+          "proj": 9.8,
           "actual": 0.0,
           "season_ppg": 8.3,
           "season_total": 41.5,
@@ -22083,7 +22083,7 @@ window.SITE_DATA = {
           "games_played": 5,
           "preseason_proj_total": 139.5,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4242335,
@@ -26652,7 +26652,7 @@ window.SITE_DATA = {
           "slot": "RB",
           "pos": "RB",
           "pro": "SF",
-          "proj": 19.4,
+          "proj": 20.0,
           "actual": 0.0,
           "season_ppg": 22.4,
           "season_total": 246.3,
@@ -26742,7 +26742,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "TB",
-          "proj": 7.3,
+          "proj": 7.2,
           "actual": 0.0,
           "season_ppg": 4.0,
           "season_total": 4.0,
@@ -26794,7 +26794,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 219.6,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4040761,
@@ -26817,14 +26817,14 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "RB",
           "pro": "PHI",
-          "proj": 12.7,
+          "proj": 12.8,
           "actual": 0.0,
           "season_ppg": 6.6,
           "season_total": 72.9,
           "games_played": 11,
           "preseason_proj_total": 326.0,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4362619,
@@ -29800,7 +29800,7 @@ window.SITE_DATA = {
           "slot": "TE",
           "pos": "TE",
           "pro": "WSH",
-          "proj": 9.5,
+          "proj": 9.4,
           "actual": 0.0,
           "season_ppg": 6.8,
           "season_total": 6.8,
@@ -29815,7 +29815,7 @@ window.SITE_DATA = {
           "slot": "FLEX",
           "pos": "WR",
           "pro": "ATL",
-          "proj": 14.9,
+          "proj": 15.2,
           "actual": 0.0,
           "season_ppg": 14.1,
           "season_total": 155.3,
@@ -29897,7 +29897,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 161.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4686422,
@@ -29920,7 +29920,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "D/ST",
           "pro": "CHI",
-          "proj": 3.5,
+          "proj": 3.4,
           "actual": 0.0,
           "season_ppg": 5.5,
           "season_total": 33.0,
@@ -32198,7 +32198,7 @@ window.SITE_DATA = {
           "slot": "TE",
           "pos": "TE",
           "pro": "SF",
-          "proj": 13.7,
+          "proj": 14.0,
           "actual": 0.0,
           "season_ppg": 14.5,
           "season_total": 159.6,
@@ -32228,7 +32228,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "MIN",
-          "proj": 5.9,
+          "proj": 5.8,
           "actual": 0.0,
           "season_ppg": 11.3,
           "season_total": 102.0,
@@ -32295,7 +32295,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 213.4,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4685261,
