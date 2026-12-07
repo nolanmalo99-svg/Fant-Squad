@@ -1954,8 +1954,8 @@ window.MATCHUPS_DATA = {
           "team": "Double D Kupps",
           "owner": "alex raichle",
           "record": "7-5",
-          "actual": 91.3,
-          "projected": 98.5,
+          "actual": 97.8,
+          "projected": 97.8,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2035,7 +2035,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "HOU",
               "proj": 7.7,
-              "actual": 0.0,
+              "actual": 6.5,
               "injury": null
             }
           ],
@@ -2148,10 +2148,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 19.8,
+        "margin": 13.3,
         "winner": "Dawson Leer",
         "phase": "recap",
-        "blurb": "Final: Dawson Leer 111.1 - alex raichle 91.3. Dawson Leer won by 19.8. Top scorers for Dawson Leer: Justin Jefferson (40.9), Kenneth Walker III (19.0)."
+        "blurb": "Final: Dawson Leer 111.1 - alex raichle 97.8. Dawson Leer won by 13.3. Top scorers for Dawson Leer: Justin Jefferson (40.9), Kenneth Walker III (19.0)."
       },
       {
         "home": {
@@ -2356,8 +2356,8 @@ window.MATCHUPS_DATA = {
           "team": "Puka Hawk-Tuah",
           "owner": "Owen Koslosku",
           "record": "8-4",
-          "actual": 42.8,
-          "projected": 98.2,
+          "actual": 45.8,
+          "projected": 93.6,
           "starters": [
             {
               "name": "George Pickens",
@@ -2428,7 +2428,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "HOU",
               "proj": 8.1,
-              "actual": 0.0,
+              "actual": 3.0,
               "injury": null
             },
             {
@@ -2450,8 +2450,8 @@ window.MATCHUPS_DATA = {
           "team": "Hubbard's Cupboard of Sadness",
           "owner": "spencer glynn",
           "record": "3-9",
-          "actual": 113.6,
-          "projected": 117.4,
+          "actual": 118.6,
+          "projected": 118.6,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -2486,7 +2486,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "PIT",
               "proj": 5.9,
-              "actual": 10.0,
+              "actual": 8.0,
               "injury": null
             },
             {
@@ -2513,7 +2513,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "PIT",
               "proj": 8.1,
-              "actual": 0.0,
+              "actual": 7.0,
               "injury": null
             },
             {
@@ -2550,10 +2550,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 70.8,
+        "margin": 72.8,
         "winner": "spencer glynn",
         "phase": "recap",
-        "blurb": "Final: spencer glynn 113.6 - Owen Koslosku 42.8. spencer glynn won by 70.8. Top scorers for spencer glynn: Ja'Marr Chase (29.2), Caleb Williams (21.0)."
+        "blurb": "Final: spencer glynn 118.6 - Owen Koslosku 45.8. spencer glynn won by 72.8. Top scorers for spencer glynn: Ja'Marr Chase (29.2), Caleb Williams (21.0)."
       },
       {
         "home": {
@@ -2758,8 +2758,8 @@ window.MATCHUPS_DATA = {
           "team": "Cream in my Jeantys",
           "owner": "Mitch Wiese",
           "record": "7-5",
-          "actual": 75.6,
-          "projected": 100.4,
+          "actual": 91.5,
+          "projected": 91.5,
           "starters": [
             {
               "name": "Drake London",
@@ -2776,7 +2776,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "HOU",
               "proj": 12.6,
-              "actual": 0.0,
+              "actual": 4.5,
               "injury": null
             },
             {
@@ -2803,7 +2803,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "PIT",
               "proj": 13.9,
-              "actual": 0.3,
+              "actual": 11.7,
               "injury": null
             },
             {
@@ -2852,8 +2852,8 @@ window.MATCHUPS_DATA = {
           "team": "Cee Deez Ballz",
           "owner": "Brady Schuster",
           "record": "4-8",
-          "actual": 55.2,
-          "projected": 89.4,
+          "actual": 66.3,
+          "projected": 86.7,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2924,7 +2924,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "HOU",
               "proj": 14.8,
-              "actual": 0.4,
+              "actual": 11.5,
               "injury": null
             },
             {
@@ -2961,10 +2961,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 20.4,
+        "margin": 25.2,
         "winner": "Mitch Wiese",
         "phase": "recap",
-        "blurb": "Final: Brady Schuster 55.2 - Mitch Wiese 75.6. Mitch Wiese won by 20.4. Top scorers for Mitch Wiese: Drake London (22.8), Josh Allen (21.4)."
+        "blurb": "Final: Brady Schuster 66.3 - Mitch Wiese 91.5. Mitch Wiese won by 25.2. Top scorers for Mitch Wiese: Drake London (22.8), Josh Allen (21.4)."
       }
     ],
     "14": [
@@ -3002,8 +3002,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
-          "season_avg": 119.5,
-          "recent_avg": 105.0,
+          "season_avg": 119.8,
+          "recent_avg": 106.0,
           "streak": 1,
           "streak_type": "L",
           "trend": "down"
@@ -3069,8 +3069,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 115.6,
-          "recent_avg": 91.6,
+          "season_avg": 116.8,
+          "recent_avg": 96.9,
           "streak": 1,
           "streak_type": "W",
           "trend": "down"
@@ -3136,8 +3136,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "0-3",
           "games_considered": 3,
-          "season_avg": 112.6,
-          "recent_avg": 86.3,
+          "season_avg": 113.4,
+          "recent_avg": 90.0,
           "streak": 4,
           "streak_type": "L",
           "trend": "down"
@@ -3203,8 +3203,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
-          "season_avg": 123.3,
-          "recent_avg": 133.3,
+          "season_avg": 123.7,
+          "recent_avg": 135.0,
           "streak": 1,
           "streak_type": "W",
           "trend": "up"
@@ -3212,8 +3212,8 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
-          "season_avg": 121.4,
-          "recent_avg": 119.1,
+          "season_avg": 121.9,
+          "recent_avg": 121.3,
           "streak": 1,
           "streak_type": "L",
           "trend": "steady"
