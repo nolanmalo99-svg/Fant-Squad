@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-07T14:19:02+00:00",
+  "generated_at": "2026-12-08T04:40:37+00:00",
   "current_week": 13,
   "standings": [
     {
@@ -693,7 +693,7 @@
           "games_played": 6,
           "preseason_proj_total": 141.7,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4239993,
@@ -3917,7 +3917,7 @@
           "pos": "WR",
           "pro": "DAL",
           "proj": 20.4,
-          "actual": 0.0,
+          "actual": 20.9,
           "season_ppg": 22.7,
           "season_total": 272.6,
           "games_played": 12,
@@ -10602,7 +10602,7 @@
           "pos": "RB",
           "pro": "DAL",
           "proj": 14.9,
-          "actual": 0.0,
+          "actual": 7.6,
           "season_ppg": 18.7,
           "season_total": 224.7,
           "games_played": 12,
@@ -13967,7 +13967,7 @@
           "pos": "WR",
           "pro": "SEA",
           "proj": 24.9,
-          "actual": 0.0,
+          "actual": 5.2,
           "season_ppg": 26.3,
           "season_total": 289.8,
           "games_played": 11,
@@ -14042,7 +14042,7 @@
           "pos": "K",
           "pro": "DAL",
           "proj": 10.0,
-          "actual": 0.0,
+          "actual": 4.0,
           "season_ppg": 9.2,
           "season_total": 110.0,
           "games_played": 12,
@@ -14078,7 +14078,7 @@
           "games_played": 11,
           "preseason_proj_total": 167.3,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 5083076,
@@ -18562,7 +18562,7 @@
           "games_played": 11,
           "preseason_proj_total": 284.0,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4262921,
@@ -22030,7 +22030,7 @@
           "name": "J.K. Dobbins",
           "slot": "BE",
           "pos": "RB",
-          "pro": "FA",
+          "pro": "JAX",
           "proj": 0.0,
           "actual": 0.0,
           "season_ppg": 5.7,
@@ -22068,7 +22068,7 @@
           "games_played": 8,
           "preseason_proj_total": 138.6,
           "starter": false,
-          "injury": "OUT"
+          "injury": null
         },
         {
           "player_id": 4430539,
@@ -22246,7 +22246,7 @@
           {
             "name": "J.K. Dobbins",
             "pos": "RB",
-            "pro": "FA",
+            "pro": "JAX",
             "round": 9,
             "pick_in_round": 4,
             "overall_pick": 84,
@@ -24054,7 +24054,7 @@
             {
               "name": "J.K. Dobbins",
               "pos": "RB",
-              "pro": "FA",
+              "pro": "JAX",
               "round": 9,
               "pick_in_round": 4,
               "overall_pick": 84,
@@ -32124,7 +32124,7 @@
           "pos": "QB",
           "pro": "DAL",
           "proj": 16.9,
-          "actual": 0.0,
+          "actual": 7.7,
           "season_ppg": 21.7,
           "season_total": 260.9,
           "games_played": 12,
@@ -32160,7 +32160,7 @@
           "games_played": 8,
           "preseason_proj_total": 84.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4595348,
@@ -32184,7 +32184,7 @@
           "pos": "WR",
           "pro": "DAL",
           "proj": 14.9,
-          "actual": 0.0,
+          "actual": 5.3,
           "season_ppg": 15.3,
           "season_total": 183.3,
           "games_played": 12,
@@ -32214,7 +32214,7 @@
           "pos": "RB",
           "pro": "SEA",
           "proj": 16.1,
-          "actual": 0.0,
+          "actual": 26.5,
           "season_ppg": 3.2,
           "season_total": 34.9,
           "games_played": 11,
