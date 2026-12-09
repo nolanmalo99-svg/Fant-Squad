@@ -2434,7 +2434,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "8-5",
           "actual": 0.0,
-          "projected": 123.8,
+          "projected": 121.8,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2482,20 +2482,20 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Jameson Williams",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "DET",
-              "proj": 13.8,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
               "name": "Jaylen Warren",
               "slot": "RB",
               "pos": "RB",
               "pro": "PIT",
               "proj": 12.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "KC Concepcion",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "CLE",
+              "proj": 11.7,
               "actual": 0.0,
               "injury": null
             },
@@ -2518,7 +2518,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 63.0,
+          "bench_proj": 65.1,
           "injuries": [
             {
               "name": "Brock Bowers",
@@ -2630,7 +2630,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Zach Mensink (6-7) at Mitch Wiese (8-5). Projected: Zach Mensink 110.0 - Mitch Wiese 123.8. Mitch Wiese favored by 13.8.",
+        "blurb": "Zach Mensink (6-7) at Mitch Wiese (8-5). Projected: Zach Mensink 110.0 - Mitch Wiese 121.8. Mitch Wiese favored by 11.8.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -2724,7 +2724,7 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "WR",
-            "home_proj": 41.2,
+            "home_proj": 39.1,
             "away_proj": 46.7,
             "edge": "away"
           }
@@ -2760,7 +2760,7 @@ window.MATCHUPS_DATA = {
               "pro": "DAL",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Chase Brown",
@@ -2838,6 +2838,15 @@ window.MATCHUPS_DATA = {
           "bench_proj": 78.7,
           "injuries": [
             {
+              "name": "CeeDee Lamb",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "DAL",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
               "name": "Cam Skattebo",
               "slot": "RB",
               "pos": "RB",
@@ -2900,7 +2909,7 @@ window.MATCHUPS_DATA = {
               "pro": "DAL",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Joe Burrow",
@@ -2949,7 +2958,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 58.7,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Javonte Williams",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "DAL",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": false,

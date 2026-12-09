@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-08T19:49:59+00:00",
+  "generated_at": "2026-12-09T04:22:14+00:00",
   "current_week": 14,
   "standings": [
     {
@@ -3938,7 +3938,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 317.5,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 3121023,
@@ -10608,7 +10608,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 217.2,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4374302,
@@ -14123,7 +14123,7 @@ window.SITE_DATA = {
           "games_played": 12,
           "preseason_proj_total": 167.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4569682,
@@ -29780,17 +29780,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4426388,
-          "name": "Jameson Williams",
+          "player_id": 4870653,
+          "name": "KC Concepcion",
           "slot": "WR",
           "pos": "WR",
-          "pro": "DET",
-          "proj": 13.8,
+          "pro": "CLE",
+          "proj": 11.7,
           "actual": 0.0,
-          "season_ppg": 12.6,
-          "season_total": 151.4,
+          "season_ppg": 10.7,
+          "season_total": 128.8,
           "games_played": 12,
-          "preseason_proj_total": 218.6,
+          "preseason_proj_total": 161.3,
           "starter": true,
           "injury": null
         },
@@ -29870,17 +29870,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4870653,
-          "name": "KC Concepcion",
+          "player_id": 4426388,
+          "name": "Jameson Williams",
           "slot": "BE",
           "pos": "WR",
-          "pro": "CLE",
-          "proj": 11.7,
+          "pro": "DET",
+          "proj": 13.8,
           "actual": 0.0,
-          "season_ppg": 10.7,
-          "season_total": 128.8,
+          "season_ppg": 12.6,
+          "season_total": 151.4,
           "games_played": 12,
-          "preseason_proj_total": 161.3,
+          "preseason_proj_total": 218.6,
           "starter": false,
           "injury": null
         },
