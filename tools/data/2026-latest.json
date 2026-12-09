@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-09T04:22:14+00:00",
+  "generated_at": "2026-12-09T22:48:17+00:00",
   "current_week": 14,
   "standings": [
     {
@@ -501,17 +501,17 @@
       "winning_seasons": 8,
       "roster": [
         {
-          "player_id": 4360698,
-          "name": "Joe Milton III",
+          "player_id": 4688380,
+          "name": "Cam Ward",
           "slot": "QB",
           "pos": "QB",
-          "pro": "PHI",
-          "proj": 17.2,
+          "pro": "TEN",
+          "proj": 16.2,
           "actual": 0.0,
-          "season_ppg": 9.6,
-          "season_total": 9.6,
+          "season_ppg": 25.9,
+          "season_total": 25.9,
           "games_played": 1,
-          "preseason_proj_total": 2.5,
+          "preseason_proj_total": 257.1,
           "starter": true,
           "injury": null
         },
@@ -558,35 +558,35 @@
           "games_played": 12,
           "preseason_proj_total": 50.0,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
-          "player_id": 4366031,
-          "name": "Tank Dell",
+          "player_id": 4239993,
+          "name": "Tee Higgins",
           "slot": "WR",
           "pos": "WR",
-          "pro": "HOU",
-          "proj": 8.0,
+          "pro": "CIN",
+          "proj": 13.3,
           "actual": 0.0,
-          "season_ppg": 4.5,
-          "season_total": 53.7,
+          "season_ppg": 15.3,
+          "season_total": 183.7,
           "games_played": 12,
-          "preseason_proj_total": 0.0,
+          "preseason_proj_total": 265.4,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
-          "player_id": 3116164,
-          "name": "Mike Gesicki",
+          "player_id": 4243331,
+          "name": "Cade Otton",
           "slot": "TE",
           "pos": "TE",
-          "pro": "CIN",
-          "proj": 6.6,
+          "pro": "TB",
+          "proj": 7.7,
           "actual": 0.0,
-          "season_ppg": 5.0,
-          "season_total": 14.9,
-          "games_played": 3,
-          "preseason_proj_total": 115.8,
+          "season_ppg": 9.8,
+          "season_total": 9.8,
+          "games_played": 1,
+          "preseason_proj_total": 138.3,
           "starter": true,
           "injury": null
         },
@@ -606,17 +606,17 @@
           "injury": null
         },
         {
-          "player_id": -16004,
-          "name": "Bengals D/ST",
+          "player_id": -16030,
+          "name": "Jaguars D/ST",
           "slot": "D/ST",
           "pos": "D/ST",
-          "pro": "CIN",
-          "proj": 3.4,
+          "pro": "JAX",
+          "proj": 6.8,
           "actual": 0.0,
-          "season_ppg": 3.7,
-          "season_total": 22.0,
-          "games_played": 6,
-          "preseason_proj_total": 61.7,
+          "season_ppg": 7.0,
+          "season_total": 63.0,
+          "games_played": 9,
+          "preseason_proj_total": 87.3,
           "starter": true,
           "injury": null
         },
@@ -636,21 +636,6 @@
           "injury": null
         },
         {
-          "player_id": 4239993,
-          "name": "Tee Higgins",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "CIN",
-          "proj": 13.3,
-          "actual": 0.0,
-          "season_ppg": 15.3,
-          "season_total": 183.7,
-          "games_played": 12,
-          "preseason_proj_total": 265.4,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
           "player_id": 4832800,
           "name": "Denzel Boston",
           "slot": "BE",
@@ -663,7 +648,7 @@
           "games_played": 11,
           "preseason_proj_total": 159.9,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4427095,
@@ -677,6 +662,21 @@
           "season_total": 74.7,
           "games_played": 7,
           "preseason_proj_total": 141.7,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 4366031,
+          "name": "Tank Dell",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "HOU",
+          "proj": 8.0,
+          "actual": 0.0,
+          "season_ppg": 4.5,
+          "season_total": 53.7,
+          "games_played": 12,
+          "preseason_proj_total": 0.0,
           "starter": false,
           "injury": "QUESTIONABLE"
         },
@@ -738,7 +738,7 @@
           "games_played": 12,
           "preseason_proj_total": 0.0,
           "starter": false,
-          "injury": "OUT"
+          "injury": "INJURY_RESERVE"
         },
         {
           "player_id": 4047646,
@@ -892,32 +892,32 @@
             "overall_pick": 85,
             "bid_amount": null,
             "points": 8.4,
-            "value_diff": -6,
+            "value_diff": -7,
             "dropped": false
           },
           {
             "name": "Woody Marks",
-            "pos": "RB",
-            "pro": "HOU",
+            "pos": "?",
+            "pro": "?",
             "round": 10,
             "pick_in_round": 6,
             "overall_pick": 96,
             "bid_amount": null,
-            "points": 7.3,
-            "value_diff": -3,
-            "dropped": false
+            "points": 0.0,
+            "value_diff": -38,
+            "dropped": true
           },
           {
             "name": "Makai Lemon",
-            "pos": "WR",
-            "pro": "PHI",
+            "pos": "?",
+            "pro": "?",
             "round": 11,
             "pick_in_round": 5,
             "overall_pick": 105,
             "bid_amount": null,
-            "points": 6.9,
-            "value_diff": 3,
-            "dropped": false
+            "points": 0.0,
+            "value_diff": -33,
+            "dropped": true
           },
           {
             "name": "Justin Herbert",
@@ -928,7 +928,7 @@
             "overall_pick": 116,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -24,
+            "value_diff": -25,
             "dropped": true
           },
           {
@@ -940,7 +940,7 @@
             "overall_pick": 125,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -17,
+            "value_diff": -18,
             "dropped": true
           },
           {
@@ -952,20 +952,20 @@
             "overall_pick": 136,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -10,
+            "value_diff": -11,
             "dropped": true
           },
           {
             "name": "Seahawks D/ST",
-            "pos": "?",
-            "pro": "?",
+            "pos": "D/ST",
+            "pro": "SEA",
             "round": 15,
             "pick_in_round": 5,
             "overall_pick": 145,
             "bid_amount": null,
-            "points": 0.0,
-            "value_diff": -6,
-            "dropped": true
+            "points": 8.9,
+            "value_diff": 60,
+            "dropped": false
           },
           {
             "name": "Trey Smack",
@@ -3604,32 +3604,32 @@
               "overall_pick": 85,
               "bid_amount": null,
               "points": 8.4,
-              "value_diff": -6,
+              "value_diff": -7,
               "dropped": false
             },
             {
               "name": "Woody Marks",
-              "pos": "RB",
-              "pro": "HOU",
+              "pos": "?",
+              "pro": "?",
               "round": 10,
               "pick_in_round": 6,
               "overall_pick": 96,
               "bid_amount": null,
-              "points": 7.3,
-              "value_diff": -3,
-              "dropped": false
+              "points": 0.0,
+              "value_diff": -38,
+              "dropped": true
             },
             {
               "name": "Makai Lemon",
-              "pos": "WR",
-              "pro": "PHI",
+              "pos": "?",
+              "pro": "?",
               "round": 11,
               "pick_in_round": 5,
               "overall_pick": 105,
               "bid_amount": null,
-              "points": 6.9,
-              "value_diff": 3,
-              "dropped": false
+              "points": 0.0,
+              "value_diff": -33,
+              "dropped": true
             },
             {
               "name": "Justin Herbert",
@@ -3640,7 +3640,7 @@
               "overall_pick": 116,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -24,
+              "value_diff": -25,
               "dropped": true
             },
             {
@@ -3652,7 +3652,7 @@
               "overall_pick": 125,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -17,
+              "value_diff": -18,
               "dropped": true
             },
             {
@@ -3664,20 +3664,20 @@
               "overall_pick": 136,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -10,
+              "value_diff": -11,
               "dropped": true
             },
             {
               "name": "Seahawks D/ST",
-              "pos": "?",
-              "pro": "?",
+              "pos": "D/ST",
+              "pro": "SEA",
               "round": 15,
               "pick_in_round": 5,
               "overall_pick": 145,
               "bid_amount": null,
-              "points": 0.0,
-              "value_diff": -6,
-              "dropped": true
+              "points": 8.9,
+              "value_diff": 60,
+              "dropped": false
             },
             {
               "name": "Trey Smack",
@@ -3871,7 +3871,7 @@
           "slot": "QB",
           "pos": "QB",
           "pro": "HOU",
-          "proj": 18.7,
+          "proj": 18.8,
           "actual": 0.0,
           "season_ppg": 21.3,
           "season_total": 128.1,
@@ -3923,7 +3923,7 @@
           "games_played": 12,
           "preseason_proj_total": 203.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4241389,
@@ -4021,7 +4021,7 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "SF",
-          "proj": 12.2,
+          "proj": 12.3,
           "actual": 0.0,
           "season_ppg": 9.2,
           "season_total": 110.9,
@@ -4266,7 +4266,7 @@
             "overall_pick": 101,
             "bid_amount": null,
             "points": 6.7,
-            "value_diff": -3,
+            "value_diff": -2,
             "dropped": false
           },
           {
@@ -4302,7 +4302,7 @@
             "overall_pick": 140,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -8,
+            "value_diff": -9,
             "dropped": true
           },
           {
@@ -4314,7 +4314,7 @@
             "overall_pick": 141,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -8,
+            "value_diff": -9,
             "dropped": true
           },
           {
@@ -6978,7 +6978,7 @@
               "overall_pick": 101,
               "bid_amount": null,
               "points": 6.7,
-              "value_diff": -3,
+              "value_diff": -2,
               "dropped": false
             },
             {
@@ -7014,7 +7014,7 @@
               "overall_pick": 140,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -8,
+              "value_diff": -9,
               "dropped": true
             },
             {
@@ -7026,7 +7026,7 @@
               "overall_pick": 141,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -8,
+              "value_diff": -9,
               "dropped": true
             },
             {
@@ -7228,7 +7228,7 @@
           "games_played": 12,
           "preseason_proj_total": 279.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4241416,
@@ -7303,7 +7303,7 @@
           "games_played": 8,
           "preseason_proj_total": 143.1,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4429096,
@@ -7443,7 +7443,7 @@
         {
           "player_id": 4723086,
           "name": "Colston Loveland",
-          "slot": "BE",
+          "slot": "IR",
           "pos": "TE",
           "pro": "CHI",
           "proj": 0.0,
@@ -7457,8 +7457,8 @@
         }
       ],
       "draft": {
-        "grade": "A+",
-        "league_rank": 2,
+        "grade": "A",
+        "league_rank": 3,
         "league_size": 10,
         "draft_type": "SNAKE",
         "mode": "actual",
@@ -7544,7 +7544,7 @@
             "overall_pick": 46,
             "bid_amount": null,
             "points": 7.9,
-            "value_diff": -50,
+            "value_diff": -51,
             "dropped": false
           },
           {
@@ -7640,7 +7640,7 @@
             "overall_pick": 126,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -17,
+            "value_diff": -18,
             "dropped": true
           },
           {
@@ -7664,7 +7664,7 @@
             "overall_pick": 146,
             "bid_amount": null,
             "points": 8.9,
-            "value_diff": 61,
+            "value_diff": 60,
             "dropped": false
           },
           {
@@ -10169,8 +10169,8 @@
           "season": 2025
         },
         {
-          "grade": "A+",
-          "league_rank": 2,
+          "grade": "A",
+          "league_rank": 3,
           "league_size": 10,
           "draft_type": "SNAKE",
           "mode": "actual",
@@ -10256,7 +10256,7 @@
               "overall_pick": 46,
               "bid_amount": null,
               "points": 7.9,
-              "value_diff": -50,
+              "value_diff": -51,
               "dropped": false
             },
             {
@@ -10352,7 +10352,7 @@
               "overall_pick": 126,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -17,
+              "value_diff": -18,
               "dropped": true
             },
             {
@@ -10376,7 +10376,7 @@
               "overall_pick": 146,
               "bid_amount": null,
               "points": 8.9,
-              "value_diff": 61,
+              "value_diff": 60,
               "dropped": false
             },
             {
@@ -10578,7 +10578,7 @@
           "games_played": 12,
           "preseason_proj_total": 330.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4379399,
@@ -10638,7 +10638,7 @@
           "games_played": 12,
           "preseason_proj_total": 235.1,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4361050,
@@ -10716,6 +10716,21 @@
           "injury": null
         },
         {
+          "player_id": 4600981,
+          "name": "Pat Bryant",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "DEN",
+          "proj": 9.8,
+          "actual": 0.0,
+          "season_ppg": 31.5,
+          "season_total": 31.5,
+          "games_played": 1,
+          "preseason_proj_total": 95.5,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4682648,
           "name": "Malachi Fields",
           "slot": "BE",
@@ -10746,21 +10761,6 @@
           "injury": null
         },
         {
-          "player_id": 4429059,
-          "name": "Woody Marks",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "HOU",
-          "proj": 8.3,
-          "actual": 0.0,
-          "season_ppg": 7.3,
-          "season_total": 65.3,
-          "games_played": 9,
-          "preseason_proj_total": 73.3,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 4880281,
           "name": "Jordyn Tyson",
           "slot": "BE",
@@ -10776,21 +10776,6 @@
           "injury": null
         },
         {
-          "player_id": 4870795,
-          "name": "Makai Lemon",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "PHI",
-          "proj": 7.8,
-          "actual": 0.0,
-          "season_ppg": 6.9,
-          "season_total": 62.3,
-          "games_played": 9,
-          "preseason_proj_total": 144.5,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 4683062,
           "name": "Xavier Worthy",
           "slot": "BE",
@@ -10802,6 +10787,21 @@
           "season_total": 72.8,
           "games_played": 11,
           "preseason_proj_total": 166.8,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 4912274,
+          "name": "Sione Vaki",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "DET",
+          "proj": 2.6,
+          "actual": 0.0,
+          "season_ppg": 6.4,
+          "season_total": 6.4,
+          "games_played": 1,
+          "preseason_proj_total": 0.0,
           "starter": false,
           "injury": null
         }
@@ -10894,7 +10894,7 @@
             "overall_pick": 49,
             "bid_amount": null,
             "points": 8.5,
-            "value_diff": -40,
+            "value_diff": -41,
             "dropped": false
           },
           {
@@ -10978,7 +10978,7 @@
             "overall_pick": 112,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -27,
+            "value_diff": -28,
             "dropped": true
           },
           {
@@ -13606,7 +13606,7 @@
               "overall_pick": 49,
               "bid_amount": null,
               "points": 8.5,
-              "value_diff": -40,
+              "value_diff": -41,
               "dropped": false
             },
             {
@@ -13690,7 +13690,7 @@
               "overall_pick": 112,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -27,
+              "value_diff": -28,
               "dropped": true
             },
             {
@@ -13943,7 +13943,7 @@
           "games_played": 12,
           "preseason_proj_total": 282.9,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4259545,
@@ -13958,7 +13958,7 @@
           "games_played": 12,
           "preseason_proj_total": 226.8,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4430878,
@@ -14093,7 +14093,7 @@
           "games_played": 12,
           "preseason_proj_total": 53.5,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4038441,
@@ -14328,7 +14328,7 @@
             "overall_pick": 113,
             "bid_amount": null,
             "points": 8.8,
-            "value_diff": 27,
+            "value_diff": 26,
             "dropped": false
           },
           {
@@ -17040,7 +17040,7 @@
               "overall_pick": 113,
               "bid_amount": null,
               "points": 8.8,
-              "value_diff": 27,
+              "value_diff": 26,
               "dropped": false
             },
             {
@@ -18562,7 +18562,7 @@
           "games_played": 12,
           "preseason_proj_total": 49.6,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4262921,
@@ -18610,32 +18610,32 @@
           "injury": null
         },
         {
-          "player_id": 4373678,
-          "name": "Khalil Shakir",
+          "player_id": 4568490,
+          "name": "RJ Harvey",
           "slot": "FLEX",
-          "pos": "WR",
-          "pro": "BUF",
-          "proj": 10.2,
+          "pos": "RB",
+          "pro": "DEN",
+          "proj": 11.0,
           "actual": 0.0,
-          "season_ppg": 10.4,
-          "season_total": 125.3,
-          "games_played": 12,
-          "preseason_proj_total": 196.4,
+          "season_ppg": 6.7,
+          "season_total": 67.4,
+          "games_played": 10,
+          "preseason_proj_total": 207.3,
           "starter": true,
           "injury": null
         },
         {
-          "player_id": -16028,
-          "name": "Commanders D/ST",
+          "player_id": -16026,
+          "name": "Seahawks D/ST",
           "slot": "D/ST",
           "pos": "D/ST",
-          "pro": "WSH",
-          "proj": 4.4,
+          "pro": "SEA",
+          "proj": 8.1,
           "actual": 0.0,
-          "season_ppg": 9.2,
-          "season_total": 37.0,
-          "games_played": 4,
-          "preseason_proj_total": 64.5,
+          "season_ppg": 8.9,
+          "season_total": 89.0,
+          "games_played": 10,
+          "preseason_proj_total": 121.2,
           "starter": true,
           "injury": null
         },
@@ -18730,17 +18730,17 @@
           "injury": null
         },
         {
-          "player_id": 5081335,
-          "name": "Drew Stevens",
+          "player_id": 4373678,
+          "name": "Khalil Shakir",
           "slot": "BE",
-          "pos": "K",
-          "pro": "WSH",
-          "proj": 9.8,
+          "pos": "WR",
+          "pro": "BUF",
+          "proj": 10.2,
           "actual": 0.0,
-          "season_ppg": 10.0,
-          "season_total": 10.0,
-          "games_played": 1,
-          "preseason_proj_total": 134.0,
+          "season_ppg": 10.4,
+          "season_total": 125.3,
+          "games_played": 12,
+          "preseason_proj_total": 196.4,
           "starter": false,
           "injury": null
         },
@@ -18772,7 +18772,7 @@
           "games_played": 6,
           "preseason_proj_total": 0.0,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         }
       ],
       "draft": {
@@ -18802,7 +18802,7 @@
           "overall_pick": 23,
           "bid_amount": null,
           "points": 8.7,
-          "value_diff": -64,
+          "value_diff": -65,
           "dropped": false
         },
         "picks": [
@@ -18839,7 +18839,7 @@
             "overall_pick": 23,
             "bid_amount": null,
             "points": 8.7,
-            "value_diff": -64,
+            "value_diff": -65,
             "dropped": false
           },
           {
@@ -18935,7 +18935,7 @@
             "overall_pick": 103,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -33,
+            "value_diff": -34,
             "dropped": true
           },
           {
@@ -18971,7 +18971,7 @@
             "overall_pick": 138,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -9,
+            "value_diff": -10,
             "dropped": true
           },
           {
@@ -21514,7 +21514,7 @@
             "overall_pick": 23,
             "bid_amount": null,
             "points": 8.7,
-            "value_diff": -64,
+            "value_diff": -65,
             "dropped": false
           },
           "picks": [
@@ -21551,7 +21551,7 @@
               "overall_pick": 23,
               "bid_amount": null,
               "points": 8.7,
-              "value_diff": -64,
+              "value_diff": -65,
               "dropped": false
             },
             {
@@ -21647,7 +21647,7 @@
               "overall_pick": 103,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -33,
+              "value_diff": -34,
               "dropped": true
             },
             {
@@ -21683,7 +21683,7 @@
               "overall_pick": 138,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -9,
+              "value_diff": -10,
               "dropped": true
             },
             {
@@ -22131,7 +22131,7 @@
           "overall_pick": 157,
           "bid_amount": null,
           "points": 8.4,
-          "value_diff": 65,
+          "value_diff": 64,
           "dropped": false
         },
         "worst_pick": {
@@ -22192,7 +22192,7 @@
             "overall_pick": 37,
             "bid_amount": null,
             "points": 8.5,
-            "value_diff": -51,
+            "value_diff": -52,
             "dropped": false
           },
           {
@@ -22204,7 +22204,7 @@
             "overall_pick": 44,
             "bid_amount": null,
             "points": 7.9,
-            "value_diff": -51,
+            "value_diff": -52,
             "dropped": false
           },
           {
@@ -22264,7 +22264,7 @@
             "overall_pick": 97,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -37,
+            "value_diff": -38,
             "dropped": true
           },
           {
@@ -22288,7 +22288,7 @@
             "overall_pick": 117,
             "bid_amount": null,
             "points": 8.2,
-            "value_diff": 24,
+            "value_diff": 23,
             "dropped": false
           },
           {
@@ -22300,7 +22300,7 @@
             "overall_pick": 124,
             "bid_amount": null,
             "points": 6.9,
-            "value_diff": 21,
+            "value_diff": 22,
             "dropped": false
           },
           {
@@ -22324,7 +22324,7 @@
             "overall_pick": 144,
             "bid_amount": null,
             "points": 8.5,
-            "value_diff": 54,
+            "value_diff": 53,
             "dropped": false
           },
           {
@@ -22336,7 +22336,7 @@
             "overall_pick": 157,
             "bid_amount": null,
             "points": 8.4,
-            "value_diff": 65,
+            "value_diff": 64,
             "dropped": false
           }
         ]
@@ -23939,7 +23939,7 @@
             "overall_pick": 157,
             "bid_amount": null,
             "points": 8.4,
-            "value_diff": 65,
+            "value_diff": 64,
             "dropped": false
           },
           "worst_pick": {
@@ -24000,7 +24000,7 @@
               "overall_pick": 37,
               "bid_amount": null,
               "points": 8.5,
-              "value_diff": -51,
+              "value_diff": -52,
               "dropped": false
             },
             {
@@ -24012,7 +24012,7 @@
               "overall_pick": 44,
               "bid_amount": null,
               "points": 7.9,
-              "value_diff": -51,
+              "value_diff": -52,
               "dropped": false
             },
             {
@@ -24072,7 +24072,7 @@
               "overall_pick": 97,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -37,
+              "value_diff": -38,
               "dropped": true
             },
             {
@@ -24096,7 +24096,7 @@
               "overall_pick": 117,
               "bid_amount": null,
               "points": 8.2,
-              "value_diff": 24,
+              "value_diff": 23,
               "dropped": false
             },
             {
@@ -24108,7 +24108,7 @@
               "overall_pick": 124,
               "bid_amount": null,
               "points": 6.9,
-              "value_diff": 21,
+              "value_diff": 22,
               "dropped": false
             },
             {
@@ -24132,7 +24132,7 @@
               "overall_pick": 144,
               "bid_amount": null,
               "points": 8.5,
-              "value_diff": 54,
+              "value_diff": 53,
               "dropped": false
             },
             {
@@ -24144,7 +24144,7 @@
               "overall_pick": 157,
               "bid_amount": null,
               "points": 8.4,
-              "value_diff": 65,
+              "value_diff": 64,
               "dropped": false
             }
           ],
@@ -26662,17 +26662,17 @@
           "injury": null
         },
         {
-          "player_id": 4608686,
-          "name": "Kyle Monangai",
+          "player_id": 3929630,
+          "name": "Saquon Barkley",
           "slot": "RB",
           "pos": "RB",
-          "pro": "CHI",
-          "proj": 9.9,
+          "pro": "PHI",
+          "proj": 13.3,
           "actual": 0.0,
-          "season_ppg": 7.1,
-          "season_total": 84.8,
+          "season_ppg": 8.1,
+          "season_total": 96.7,
           "games_played": 12,
-          "preseason_proj_total": 51.6,
+          "preseason_proj_total": 326.0,
           "starter": true,
           "injury": null
         },
@@ -26689,7 +26689,7 @@
           "games_played": 12,
           "preseason_proj_total": 223.0,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4871023,
@@ -26707,17 +26707,17 @@
           "injury": null
         },
         {
-          "player_id": 4361307,
-          "name": "Trey McBride",
+          "player_id": 4576297,
+          "name": "AJ Barner",
           "slot": "TE",
           "pos": "TE",
-          "pro": "ARI",
-          "proj": 0.0,
+          "pro": "SEA",
+          "proj": 8.6,
           "actual": 0.0,
-          "season_ppg": 16.8,
-          "season_total": 218.4,
-          "games_played": 13,
-          "preseason_proj_total": 259.2,
+          "season_ppg": 16.6,
+          "season_total": 16.6,
+          "games_played": 1,
+          "preseason_proj_total": 81.8,
           "starter": true,
           "injury": null
         },
@@ -26782,17 +26782,17 @@
           "injury": "QUESTIONABLE"
         },
         {
-          "player_id": 3929630,
-          "name": "Saquon Barkley",
+          "player_id": 4608686,
+          "name": "Kyle Monangai",
           "slot": "BE",
           "pos": "RB",
-          "pro": "PHI",
-          "proj": 13.3,
+          "pro": "CHI",
+          "proj": 9.9,
           "actual": 0.0,
-          "season_ppg": 8.1,
-          "season_total": 96.7,
+          "season_ppg": 7.1,
+          "season_total": 84.8,
           "games_played": 12,
-          "preseason_proj_total": 326.0,
+          "preseason_proj_total": 51.6,
           "starter": false,
           "injury": null
         },
@@ -26842,21 +26842,6 @@
           "injury": null
         },
         {
-          "player_id": 4360797,
-          "name": "Tutu Atwell",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "LAR",
-          "proj": 3.4,
-          "actual": 0.0,
-          "season_ppg": 2.1,
-          "season_total": 6.2,
-          "games_played": 3,
-          "preseason_proj_total": 114.3,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 4040761,
           "name": "Devin Singletary",
           "slot": "BE",
@@ -26870,11 +26855,26 @@
           "preseason_proj_total": 20.0,
           "starter": false,
           "injury": null
+        },
+        {
+          "player_id": 4361307,
+          "name": "Trey McBride",
+          "slot": "BE",
+          "pos": "TE",
+          "pro": "ARI",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 16.8,
+          "season_total": 218.4,
+          "games_played": 13,
+          "preseason_proj_total": 259.2,
+          "starter": false,
+          "injury": null
         }
       ],
       "draft": {
-        "grade": "A",
-        "league_rank": 3,
+        "grade": "A+",
+        "league_rank": 2,
         "league_size": 10,
         "draft_type": "SNAKE",
         "mode": "actual",
@@ -26899,7 +26899,7 @@
           "overall_pick": 14,
           "bid_amount": null,
           "points": 8.1,
-          "value_diff": -80,
+          "value_diff": -81,
           "dropped": false
         },
         "picks": [
@@ -26924,7 +26924,7 @@
             "overall_pick": 14,
             "bid_amount": null,
             "points": 8.1,
-            "value_diff": -80,
+            "value_diff": -81,
             "dropped": false
           },
           {
@@ -27025,15 +27025,15 @@
           },
           {
             "name": "RJ Harvey",
-            "pos": "?",
-            "pro": "?",
+            "pos": "RB",
+            "pro": "DEN",
             "round": 11,
             "pick_in_round": 7,
             "overall_pick": 107,
             "bid_amount": null,
-            "points": 0.0,
-            "value_diff": -30,
-            "dropped": true
+            "points": 6.7,
+            "value_diff": 3,
+            "dropped": false
           },
           {
             "name": "Jacory Croskey-Merritt",
@@ -27056,7 +27056,7 @@
             "overall_pick": 127,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -17,
+            "value_diff": -18,
             "dropped": true
           },
           {
@@ -27068,7 +27068,7 @@
             "overall_pick": 134,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -11,
+            "value_diff": -12,
             "dropped": true
           },
           {
@@ -27080,7 +27080,7 @@
             "overall_pick": 147,
             "bid_amount": null,
             "points": 7.6,
-            "value_diff": 50,
+            "value_diff": 49,
             "dropped": false
           },
           {
@@ -29359,8 +29359,8 @@
           "season": 2025
         },
         {
-          "grade": "A",
-          "league_rank": 3,
+          "grade": "A+",
+          "league_rank": 2,
           "league_size": 10,
           "draft_type": "SNAKE",
           "mode": "actual",
@@ -29385,7 +29385,7 @@
             "overall_pick": 14,
             "bid_amount": null,
             "points": 8.1,
-            "value_diff": -80,
+            "value_diff": -81,
             "dropped": false
           },
           "picks": [
@@ -29410,7 +29410,7 @@
               "overall_pick": 14,
               "bid_amount": null,
               "points": 8.1,
-              "value_diff": -80,
+              "value_diff": -81,
               "dropped": false
             },
             {
@@ -29511,15 +29511,15 @@
             },
             {
               "name": "RJ Harvey",
-              "pos": "?",
-              "pro": "?",
+              "pos": "RB",
+              "pro": "DEN",
               "round": 11,
               "pick_in_round": 7,
               "overall_pick": 107,
               "bid_amount": null,
-              "points": 0.0,
-              "value_diff": -30,
-              "dropped": true
+              "points": 6.7,
+              "value_diff": 3,
+              "dropped": false
             },
             {
               "name": "Jacory Croskey-Merritt",
@@ -29542,7 +29542,7 @@
               "overall_pick": 127,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -17,
+              "value_diff": -18,
               "dropped": true
             },
             {
@@ -29554,7 +29554,7 @@
               "overall_pick": 134,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -11,
+              "value_diff": -12,
               "dropped": true
             },
             {
@@ -29566,7 +29566,7 @@
               "overall_pick": 147,
               "bid_amount": null,
               "points": 7.6,
-              "value_diff": 50,
+              "value_diff": 49,
               "dropped": false
             },
             {
@@ -29792,7 +29792,7 @@
           "games_played": 12,
           "preseason_proj_total": 161.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4432665,
@@ -29815,7 +29815,7 @@
           "slot": "FLEX",
           "pos": "WR",
           "pro": "ATL",
-          "proj": 13.4,
+          "proj": 13.5,
           "actual": 0.0,
           "season_ppg": 14.8,
           "season_total": 178.1,
@@ -30108,7 +30108,7 @@
             "overall_pick": 99,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -36,
+            "value_diff": -37,
             "dropped": true
           },
           {
@@ -30132,7 +30132,7 @@
             "overall_pick": 119,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -22,
+            "value_diff": -23,
             "dropped": true
           },
           {
@@ -30168,7 +30168,7 @@
             "overall_pick": 142,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -8,
+            "value_diff": -9,
             "dropped": true
           },
           {
@@ -31916,7 +31916,7 @@
               "overall_pick": 99,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -36,
+              "value_diff": -37,
               "dropped": true
             },
             {
@@ -31940,7 +31940,7 @@
               "overall_pick": 119,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -22,
+              "value_diff": -23,
               "dropped": true
             },
             {
@@ -31976,7 +31976,7 @@
               "overall_pick": 142,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -8,
+              "value_diff": -9,
               "dropped": true
             },
             {
@@ -32175,7 +32175,7 @@
           "games_played": 12,
           "preseason_proj_total": 301.4,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4597500,
@@ -32283,21 +32283,6 @@
           "injury": null
         },
         {
-          "player_id": 4035538,
-          "name": "David Montgomery",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "HOU",
-          "proj": 10.3,
-          "actual": 0.0,
-          "season_ppg": 6.3,
-          "season_total": 75.7,
-          "games_played": 12,
-          "preseason_proj_total": 213.4,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 4372016,
           "name": "Jaylen Waddle",
           "slot": "BE",
@@ -32341,6 +32326,21 @@
           "preseason_proj_total": 221.4,
           "starter": false,
           "injury": null
+        },
+        {
+          "player_id": 4035538,
+          "name": "David Montgomery",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "HOU",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 6.3,
+          "season_total": 75.7,
+          "games_played": 12,
+          "preseason_proj_total": 213.4,
+          "starter": false,
+          "injury": "INJURY_RESERVE"
         },
         {
           "player_id": 5081432,
@@ -32400,7 +32400,7 @@
           "overall_pick": 31,
           "bid_amount": null,
           "points": 7.5,
-          "value_diff": -67,
+          "value_diff": -68,
           "dropped": false
         },
         "picks": [
@@ -32449,7 +32449,7 @@
             "overall_pick": 31,
             "bid_amount": null,
             "points": 7.5,
-            "value_diff": -67,
+            "value_diff": -68,
             "dropped": false
           },
           {
@@ -32545,7 +32545,7 @@
             "overall_pick": 111,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -27,
+            "value_diff": -28,
             "dropped": true
           },
           {
@@ -33982,7 +33982,7 @@
             "overall_pick": 31,
             "bid_amount": null,
             "points": 7.5,
-            "value_diff": -67,
+            "value_diff": -68,
             "dropped": false
           },
           "picks": [
@@ -34031,7 +34031,7 @@
               "overall_pick": 31,
               "bid_amount": null,
               "points": 7.5,
-              "value_diff": -67,
+              "value_diff": -68,
               "dropped": false
             },
             {
@@ -34127,7 +34127,7 @@
               "overall_pick": 111,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -27,
+              "value_diff": -28,
               "dropped": true
             },
             {
