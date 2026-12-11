@@ -2116,15 +2116,15 @@ window.MATCHUPS_DATA = {
           "team": "Puka Hawk-Tuah",
           "owner": "Owen Koslosku",
           "record": "8-5",
-          "actual": 0.0,
-          "projected": 103.0,
+          "actual": 13.0,
+          "projected": 124.0,
           "starters": [
             {
-              "name": "Dak Prescott",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "DAL",
-              "proj": 0.0,
+              "name": "Breece Hall",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "NYJ",
+              "proj": 12.6,
               "actual": 0.0,
               "injury": null
             },
@@ -2139,7 +2139,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Zach Charbonnet",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "SEA",
               "proj": 17.5,
@@ -2160,18 +2160,9 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "MIN",
-              "proj": 7.6,
-              "actual": 0.0,
+              "proj": 7.5,
+              "actual": 13.0,
               "injury": null
-            },
-            {
-              "name": "Ollie Gordon II",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "MIA",
-              "proj": 13.8,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
             },
             {
               "name": "Adonai Mitchell",
@@ -2199,19 +2190,19 @@ window.MATCHUPS_DATA = {
               "proj": 13.8,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Bo Nix",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "DEN",
+              "proj": 16.8,
+              "actual": 0.0,
+              "injury": null
             }
           ],
-          "bench_proj": 45.0,
+          "bench_proj": 15.6,
           "injuries": [
-            {
-              "name": "Ollie Gordon II",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "MIA",
-              "proj": 13.8,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
             {
               "name": "Malik Nabers",
               "slot": "WR",
@@ -2314,126 +2305,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 20.8,
+          "bench_proj": 20.9,
           "injuries": []
         },
-        "played": false,
+        "played": true,
         "playoff": false,
-        "margin": null,
-        "winner": null,
-        "phase": "preview",
-        "blurb": "Andy Jensen (4-9) at Owen Koslosku (8-5). Projected: Andy Jensen 115.7 - Owen Koslosku 103.0. Andy Jensen favored by 12.7.",
-        "home_form": {
-          "record_last_n": "2-1",
-          "games_considered": 3,
-          "season_avg": 122.8,
-          "recent_avg": 119.2,
-          "streak": 1,
-          "streak_type": "L",
-          "trend": "down"
-        },
-        "away_form": {
-          "record_last_n": "1-2",
-          "games_considered": 3,
-          "season_avg": 109.6,
-          "recent_avg": 115.3,
-          "streak": 1,
-          "streak_type": "W",
-          "trend": "up"
-        },
-        "players_to_watch": [
-          {
-            "name": "Bijan Robinson",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "ATL",
-            "proj": 18.0,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Andy Jensen"
-          },
-          {
-            "name": "Zach Charbonnet",
-            "slot": "FLEX",
-            "pos": "RB",
-            "pro": "SEA",
-            "proj": 17.5,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Owen Koslosku"
-          },
-          {
-            "name": "Bryce Young",
-            "slot": "QB",
-            "pos": "QB",
-            "pro": "CAR",
-            "proj": 17.4,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Andy Jensen"
-          },
-          {
-            "name": "Jonathan Taylor",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "IND",
-            "proj": 17.1,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Andy Jensen"
-          }
-        ],
-        "positional_edges": [
-          {
-            "pos": "D/ST",
-            "home_proj": 7.6,
-            "away_proj": 5.3,
-            "edge": "home"
-          },
-          {
-            "pos": "K",
-            "home_proj": 10.1,
-            "away_proj": 10.0,
-            "edge": "even"
-          },
-          {
-            "pos": "QB",
-            "home_proj": 0.0,
-            "away_proj": 17.4,
-            "edge": "away"
-          },
-          {
-            "pos": "RB",
-            "home_proj": 48.3,
-            "away_proj": 51.7,
-            "edge": "away"
-          },
-          {
-            "pos": "TE",
-            "home_proj": 13.4,
-            "away_proj": 10.9,
-            "edge": "home"
-          },
-          {
-            "pos": "WR",
-            "home_proj": 23.6,
-            "away_proj": 20.4,
-            "edge": "home"
-          }
-        ],
-        "revenge": {
-          "week": 1,
-          "home_won": false,
-          "home_pts": 89.7,
-          "away_pts": 151.0
-        },
-        "fun_facts": [
-          "This is their 2nd meeting this season."
-        ],
-        "head_to_head": {
-          "home_w": 5,
-          "home_l": 3
-        }
+        "margin": 13.0,
+        "winner": "Owen Koslosku",
+        "phase": "recap",
+        "blurb": "Final: Andy Jensen 0.0 - Owen Koslosku 13.0. Owen Koslosku won by 13.0. Top scorers for Owen Koslosku: Vikings D/ST (13.0), Breece Hall (0.0)."
       },
       {
         "home": {
@@ -2443,7 +2323,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "8-5",
           "actual": 0.0,
-          "projected": 121.8,
+          "projected": 121.9,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2468,7 +2348,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "HOU",
-              "proj": 14.0,
+              "proj": 14.1,
               "actual": 0.0,
               "injury": null
             },
@@ -2527,7 +2407,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 65.1,
+          "bench_proj": 65.8,
           "injuries": [
             {
               "name": "Brock Bowers",
@@ -2555,8 +2435,8 @@ window.MATCHUPS_DATA = {
           "team": "Christian Mingle",
           "owner": "Zach Mensink",
           "record": "6-7",
-          "actual": 0.0,
-          "projected": 110.0,
+          "actual": 9.8,
+          "projected": 108.2,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2627,7 +2507,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "MIN",
               "proj": 11.6,
-              "actual": 0.0,
+              "actual": 9.8,
               "injury": null
             },
             {
@@ -2662,123 +2542,12 @@ window.MATCHUPS_DATA = {
             }
           ]
         },
-        "played": false,
+        "played": true,
         "playoff": false,
-        "margin": null,
-        "winner": null,
-        "phase": "preview",
-        "blurb": "Zach Mensink (6-7) at Mitch Wiese (8-5). Projected: Zach Mensink 110.0 - Mitch Wiese 121.8. Mitch Wiese favored by 11.8.",
-        "home_form": {
-          "record_last_n": "1-2",
-          "games_considered": 3,
-          "season_avg": 116.8,
-          "recent_avg": 96.9,
-          "streak": 1,
-          "streak_type": "W",
-          "trend": "down"
-        },
-        "away_form": {
-          "record_last_n": "1-2",
-          "games_considered": 3,
-          "season_avg": 117.2,
-          "recent_avg": 114.4,
-          "streak": 2,
-          "streak_type": "L",
-          "trend": "steady"
-        },
-        "players_to_watch": [
-          {
-            "name": "Jaxon Smith-Njigba",
-            "slot": "WR",
-            "pos": "WR",
-            "pro": "SEA",
-            "proj": 19.8,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Zach Mensink"
-          },
-          {
-            "name": "Josh Allen",
-            "slot": "QB",
-            "pos": "QB",
-            "pro": "BUF",
-            "proj": 18.9,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Mitch Wiese"
-          },
-          {
-            "name": "Ashton Jeanty",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "LV",
-            "proj": 16.5,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Mitch Wiese"
-          },
-          {
-            "name": "Brock Bowers",
-            "slot": "TE",
-            "pos": "TE",
-            "pro": "LV",
-            "proj": 15.7,
-            "actual": 0.0,
-            "injury": "QUESTIONABLE",
-            "owner": "Mitch Wiese"
-          }
-        ],
-        "positional_edges": [
-          {
-            "pos": "D/ST",
-            "home_proj": 8.2,
-            "away_proj": 5.7,
-            "edge": "home"
-          },
-          {
-            "pos": "K",
-            "home_proj": 10.4,
-            "away_proj": 0.0,
-            "edge": "home"
-          },
-          {
-            "pos": "QB",
-            "home_proj": 18.9,
-            "away_proj": 15.2,
-            "edge": "home"
-          },
-          {
-            "pos": "RB",
-            "home_proj": 29.4,
-            "away_proj": 30.8,
-            "edge": "away"
-          },
-          {
-            "pos": "TE",
-            "home_proj": 15.7,
-            "away_proj": 11.6,
-            "edge": "home"
-          },
-          {
-            "pos": "WR",
-            "home_proj": 39.2,
-            "away_proj": 46.7,
-            "edge": "away"
-          }
-        ],
-        "revenge": {
-          "week": 2,
-          "home_won": true,
-          "home_pts": 120.6,
-          "away_pts": 118.9
-        },
-        "fun_facts": [
-          "This is their 2nd meeting this season."
-        ],
-        "head_to_head": {
-          "home_w": 6,
-          "home_l": 8
-        }
+        "margin": 9.8,
+        "winner": "Zach Mensink",
+        "phase": "recap",
+        "blurb": "Final: Zach Mensink 9.8 - Mitch Wiese 0.0. Zach Mensink won by 9.8. Top scorers for Zach Mensink: T.J. Hockenson (9.8), Jaxon Smith-Njigba (0.0)."
       },
       {
         "home": {
@@ -2787,8 +2556,8 @@ window.MATCHUPS_DATA = {
           "team": "Cee Deez Ballz",
           "owner": "Brady Schuster",
           "record": "4-9",
-          "actual": 0.0,
-          "projected": 91.6,
+          "actual": 6.0,
+          "projected": 87.5,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2850,7 +2619,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "MIN",
               "proj": 10.0,
-              "actual": 0.0,
+              "actual": 6.0,
               "injury": null
             },
             {
@@ -2926,7 +2695,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "DET",
-              "proj": 20.2,
+              "proj": 20.3,
               "actual": 0.0,
               "injury": null
             },
@@ -2964,7 +2733,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 18.4,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Mike Evans",
@@ -3003,7 +2772,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 55.0,
+          "bench_proj": 58.4,
           "injuries": [
             {
               "name": "Javonte Williams",
@@ -3011,15 +2780,6 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "DAL",
               "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Joe Burrow",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "CIN",
-              "proj": 18.4,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
@@ -3034,123 +2794,12 @@ window.MATCHUPS_DATA = {
             }
           ]
         },
-        "played": false,
+        "played": true,
         "playoff": false,
-        "margin": null,
-        "winner": null,
-        "phase": "preview",
-        "blurb": "Nolan Malo (9-4) at Brady Schuster (4-9). Projected: Nolan Malo 111.8 - Brady Schuster 91.6. Nolan Malo favored by 20.2.",
-        "home_form": {
-          "record_last_n": "0-3",
-          "games_considered": 3,
-          "season_avg": 115.0,
-          "recent_avg": 97.0,
-          "streak": 4,
-          "streak_type": "L",
-          "trend": "down"
-        },
-        "away_form": {
-          "record_last_n": "2-1",
-          "games_considered": 3,
-          "season_avg": 128.2,
-          "recent_avg": 124.2,
-          "streak": 1,
-          "streak_type": "L",
-          "trend": "down"
-        },
-        "players_to_watch": [
-          {
-            "name": "Amon-Ra St. Brown",
-            "slot": "WR",
-            "pos": "WR",
-            "pro": "DET",
-            "proj": 20.2,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Nolan Malo"
-          },
-          {
-            "name": "C.J. Stroud",
-            "slot": "QB",
-            "pos": "QB",
-            "pro": "HOU",
-            "proj": 18.8,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Brady Schuster"
-          },
-          {
-            "name": "Joe Burrow",
-            "slot": "QB",
-            "pos": "QB",
-            "pro": "CIN",
-            "proj": 18.4,
-            "actual": 0.0,
-            "injury": "QUESTIONABLE",
-            "owner": "Nolan Malo"
-          },
-          {
-            "name": "James Cook III",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "BUF",
-            "proj": 17.5,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Nolan Malo"
-          }
-        ],
-        "positional_edges": [
-          {
-            "pos": "D/ST",
-            "home_proj": 3.6,
-            "away_proj": 5.7,
-            "edge": "away"
-          },
-          {
-            "pos": "K",
-            "home_proj": 10.0,
-            "away_proj": 10.1,
-            "edge": "even"
-          },
-          {
-            "pos": "QB",
-            "home_proj": 18.8,
-            "away_proj": 18.4,
-            "edge": "even"
-          },
-          {
-            "pos": "RB",
-            "home_proj": 20.9,
-            "away_proj": 17.5,
-            "edge": "home"
-          },
-          {
-            "pos": "TE",
-            "home_proj": 7.7,
-            "away_proj": 11.3,
-            "edge": "away"
-          },
-          {
-            "pos": "WR",
-            "home_proj": 30.6,
-            "away_proj": 48.7,
-            "edge": "away"
-          }
-        ],
-        "revenge": {
-          "week": 3,
-          "home_won": false,
-          "home_pts": 93.0,
-          "away_pts": 108.9
-        },
-        "fun_facts": [
-          "This is their 2nd meeting this season."
-        ],
-        "head_to_head": {
-          "home_w": 4,
-          "home_l": 14
-        }
+        "margin": 6.0,
+        "winner": "Brady Schuster",
+        "phase": "recap",
+        "blurb": "Final: Nolan Malo 0.0 - Brady Schuster 6.0. Brady Schuster won by 6.0. Top scorers for Brady Schuster: Will Reichard (6.0), CeeDee Lamb (0.0)."
       },
       {
         "home": {
@@ -3160,7 +2809,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "4-9",
           "actual": 0.0,
-          "projected": 122.6,
+          "projected": 131.6,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3170,6 +2819,15 @@ window.MATCHUPS_DATA = {
               "proj": 20.4,
               "actual": 0.0,
               "injury": null
+            },
+            {
+              "name": "Parker Washington",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "JAX",
+              "proj": 14.6,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Caleb Williams",
@@ -3194,13 +2852,13 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PIT",
-              "proj": 6.1,
+              "proj": 6.0,
               "actual": 0.0,
               "injury": null
             },
             {
               "name": "Blake Corum",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "LAR",
               "proj": 17.2,
@@ -3209,7 +2867,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Jonah Coleman",
-              "slot": "RB",
+              "slot": "FLEX",
               "pos": "RB",
               "pro": "DEN",
               "proj": 16.5,
@@ -3226,15 +2884,6 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Josh Cameron",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "JAX",
-              "proj": 5.4,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
               "name": "Kyle Pitts Sr.",
               "slot": "TE",
               "pos": "TE",
@@ -3244,8 +2893,17 @@ window.MATCHUPS_DATA = {
               "injury": "QUESTIONABLE"
             }
           ],
-          "bench_proj": 79.8,
+          "bench_proj": 57.4,
           "injuries": [
+            {
+              "name": "Parker Washington",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "JAX",
+              "proj": 14.6,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
             {
               "name": "Kyle Pitts Sr.",
               "slot": "TE",
@@ -3264,14 +2922,14 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-6",
           "actual": 0.0,
-          "projected": 135.4,
+          "projected": 131.9,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
               "slot": "RB",
               "pos": "RB",
               "pro": "DET",
-              "proj": 29.9,
+              "proj": 26.4,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
@@ -3300,7 +2958,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 13.3,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Christian Watson",
@@ -3348,23 +3006,14 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 43.0,
+          "bench_proj": 43.7,
           "injuries": [
             {
               "name": "Jahmyr Gibbs",
               "slot": "RB",
               "pos": "RB",
               "pro": "DET",
-              "proj": 29.9,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Tee Higgins",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CIN",
-              "proj": 13.3,
+              "proj": 26.4,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
@@ -3384,7 +3033,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "alex raichle (7-6) at spencer glynn (4-9). Projected: alex raichle 135.4 - spencer glynn 122.6. alex raichle favored by 12.8.",
+        "blurb": "alex raichle (7-6) at spencer glynn (4-9). Projected: alex raichle 131.9 - spencer glynn 131.6. alex raichle favored by 0.3.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3409,7 +3058,7 @@ window.MATCHUPS_DATA = {
             "slot": "RB",
             "pos": "RB",
             "pro": "DET",
-            "proj": 29.9,
+            "proj": 26.4,
             "actual": 0.0,
             "injury": "QUESTIONABLE",
             "owner": "alex raichle"
@@ -3448,7 +3097,7 @@ window.MATCHUPS_DATA = {
         "positional_edges": [
           {
             "pos": "D/ST",
-            "home_proj": 6.1,
+            "home_proj": 6.0,
             "away_proj": 6.8,
             "edge": "even"
           },
@@ -3467,7 +3116,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "RB",
             "home_proj": 56.2,
-            "away_proj": 66.0,
+            "away_proj": 62.5,
             "edge": "away"
           },
           {
@@ -3478,9 +3127,9 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "WR",
-            "home_proj": 25.8,
+            "home_proj": 35.0,
             "away_proj": 27.6,
-            "edge": "away"
+            "edge": "home"
           }
         ],
         "revenge": {
@@ -3504,8 +3153,8 @@ window.MATCHUPS_DATA = {
           "team": "This Just In",
           "owner": "Dawson Leer",
           "record": "9-4",
-          "actual": 0.0,
-          "projected": 126.4,
+          "actual": 15.3,
+          "projected": 121.9,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -3513,7 +3162,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "MIN",
               "proj": 19.8,
-              "actual": 0.0,
+              "actual": 15.3,
               "injury": null
             },
             {
@@ -3693,7 +3342,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 48.2,
+          "bench_proj": 51.9,
           "injuries": [
             {
               "name": "DeVonta Smith",
@@ -3706,124 +3355,12 @@ window.MATCHUPS_DATA = {
             }
           ]
         },
-        "played": false,
+        "played": true,
         "playoff": false,
-        "margin": null,
-        "winner": null,
-        "phase": "preview",
-        "blurb": "Noah Budach (6-7) at Dawson Leer (9-4). Projected: Noah Budach 120.8 - Dawson Leer 126.4. Dawson Leer favored by 5.6.",
-        "home_form": {
-          "record_last_n": "2-1",
-          "games_considered": 3,
-          "season_avg": 122.1,
-          "recent_avg": 112.8,
-          "streak": 2,
-          "streak_type": "W",
-          "trend": "down"
-        },
-        "away_form": {
-          "record_last_n": "2-1",
-          "games_considered": 3,
-          "season_avg": 113.5,
-          "recent_avg": 131.0,
-          "streak": 2,
-          "streak_type": "W",
-          "trend": "up"
-        },
-        "players_to_watch": [
-          {
-            "name": "Kenneth Walker III",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "KC",
-            "proj": 22.0,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Dawson Leer"
-          },
-          {
-            "name": "Justin Jefferson",
-            "slot": "WR",
-            "pos": "WR",
-            "pro": "MIN",
-            "proj": 19.8,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Dawson Leer"
-          },
-          {
-            "name": "Brock Purdy",
-            "slot": "QB",
-            "pos": "QB",
-            "pro": "SF",
-            "proj": 19.8,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Noah Budach"
-          },
-          {
-            "name": "Christian McCaffrey",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "SF",
-            "proj": 18.7,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Noah Budach"
-          }
-        ],
-        "positional_edges": [
-          {
-            "pos": "D/ST",
-            "home_proj": 8.1,
-            "away_proj": 6.2,
-            "edge": "home"
-          },
-          {
-            "pos": "K",
-            "home_proj": 10.1,
-            "away_proj": 8.4,
-            "edge": "home"
-          },
-          {
-            "pos": "QB",
-            "home_proj": 17.2,
-            "away_proj": 19.8,
-            "edge": "away"
-          },
-          {
-            "pos": "RB",
-            "home_proj": 47.5,
-            "away_proj": 32.0,
-            "edge": "home"
-          },
-          {
-            "pos": "TE",
-            "home_proj": 11.1,
-            "away_proj": 8.6,
-            "edge": "home"
-          },
-          {
-            "pos": "WR",
-            "home_proj": 32.4,
-            "away_proj": 45.9,
-            "edge": "away"
-          }
-        ],
-        "revenge": {
-          "week": 5,
-          "home_won": true,
-          "home_pts": 118.7,
-          "away_pts": 83.7
-        },
-        "fun_facts": [
-          "This is their 2nd meeting this season.",
-          "Dawson Leer owns the league's longest active winning streak at 2 games."
-        ],
-        "head_to_head": {
-          "home_w": 9,
-          "home_l": 9
-        }
+        "margin": 15.3,
+        "winner": "Dawson Leer",
+        "phase": "recap",
+        "blurb": "Final: Noah Budach 0.0 - Dawson Leer 15.3. Dawson Leer won by 15.3. Top scorers for Dawson Leer: Justin Jefferson (15.3), Kenneth Walker III (0.0)."
       }
     ]
   }
