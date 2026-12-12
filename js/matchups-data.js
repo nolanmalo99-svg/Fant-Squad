@@ -2211,7 +2211,7 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "4-9",
           "actual": 0.0,
-          "projected": 115.7,
+          "projected": 115.6,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -2227,7 +2227,7 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "RB",
               "pro": "BAL",
-              "proj": 16.6,
+              "proj": 16.5,
               "actual": 0.0,
               "injury": null
             },
@@ -2295,7 +2295,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 20.9,
+          "bench_proj": 23.6,
           "injuries": []
         },
         "played": true,
@@ -2417,7 +2417,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-7",
           "actual": 9.8,
-          "projected": 108.2,
+          "projected": 108.3,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2469,7 +2469,7 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "JAX",
-              "proj": 15.2,
+              "proj": 15.3,
               "actual": 0.0,
               "injury": null
             },
@@ -2538,7 +2538,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-9",
           "actual": 6.0,
-          "projected": 79.9,
+          "projected": 80.0,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2581,7 +2581,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "GB",
-              "proj": 16.6,
+              "proj": 16.7,
               "actual": 0.0,
               "injury": null
             },
@@ -2617,7 +2617,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "LAR",
-              "proj": 3.6,
+              "proj": 3.7,
               "actual": 0.0,
               "injury": null
             }
@@ -2651,7 +2651,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "9-4",
           "actual": 0.0,
-          "projected": 117.9,
+          "projected": 117.8,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2676,7 +2676,7 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "BAL",
-              "proj": 14.1,
+              "proj": 14.0,
               "actual": 0.0,
               "injury": null
             },
@@ -2763,7 +2763,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "4-9",
           "actual": 0.0,
-          "projected": 131.6,
+          "projected": 131.7,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -2806,7 +2806,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PIT",
-              "proj": 6.0,
+              "proj": 6.1,
               "actual": 0.0,
               "injury": null
             },
@@ -2876,7 +2876,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-6",
           "actual": 0.0,
-          "projected": 132.0,
+          "projected": 131.9,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2919,7 +2919,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "GB",
-              "proj": 14.4,
+              "proj": 14.3,
               "actual": 0.0,
               "injury": null
             },
@@ -2978,7 +2978,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "alex raichle (7-6) at spencer glynn (4-9). Projected: alex raichle 132.0 - spencer glynn 131.6. alex raichle favored by 0.4.",
+        "blurb": "alex raichle (7-6) at spencer glynn (4-9). Projected: alex raichle 131.9 - spencer glynn 131.7. alex raichle favored by 0.2.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3042,7 +3042,7 @@ window.MATCHUPS_DATA = {
         "positional_edges": [
           {
             "pos": "D/ST",
-            "home_proj": 6.0,
+            "home_proj": 6.1,
             "away_proj": 6.8,
             "edge": "even"
           },
@@ -3073,7 +3073,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "WR",
             "home_proj": 35.0,
-            "away_proj": 27.7,
+            "away_proj": 27.6,
             "edge": "home"
           }
         ],
@@ -3099,7 +3099,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "9-4",
           "actual": 15.3,
-          "projected": 117.7,
+          "projected": 117.6,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -3169,7 +3169,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "SEA",
-              "proj": 8.1,
+              "proj": 8.0,
               "actual": 0.0,
               "injury": null
             },
@@ -3193,7 +3193,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-7",
           "actual": 0.0,
-          "projected": 120.8,
+          "projected": 120.7,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3263,7 +3263,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "TB",
-              "proj": 6.2,
+              "proj": 6.1,
               "actual": 0.0,
               "injury": null
             },
@@ -3277,7 +3277,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 51.9,
+          "bench_proj": 50.6,
           "injuries": []
         },
         "played": true,
