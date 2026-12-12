@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-11T04:49:15+00:00",
+  "generated_at": "2026-12-12T00:52:49+00:00",
   "current_week": 14,
   "standings": [
     {
@@ -551,14 +551,14 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "GB",
-          "proj": 14.3,
+          "proj": 14.4,
           "actual": 0.0,
           "season_ppg": 18.4,
           "season_total": 220.4,
           "games_played": 12,
           "preseason_proj_total": 50.0,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4239993,
@@ -641,14 +641,14 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "CLE",
-          "proj": 11.0,
+          "proj": 11.2,
           "actual": 0.0,
           "season_ppg": 8.6,
           "season_total": 94.3,
           "games_played": 11,
           "preseason_proj_total": 159.9,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4366031,
@@ -3908,7 +3908,7 @@
           "games_played": 12,
           "preseason_proj_total": 139.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4701936,
@@ -3923,7 +3923,7 @@
           "games_played": 12,
           "preseason_proj_total": 203.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4241389,
@@ -3946,14 +3946,14 @@
           "slot": "TE",
           "pos": "TE",
           "pro": "PHI",
-          "proj": 7.7,
+          "proj": 0.0,
           "actual": 0.0,
           "season_ppg": 6.7,
           "season_total": 80.7,
           "games_played": 12,
           "preseason_proj_total": 156.9,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4361370,
@@ -4016,6 +4016,21 @@
           "injury": null
         },
         {
+          "player_id": 5081397,
+          "name": "Dylan Sampson",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "CLE",
+          "proj": 13.4,
+          "actual": 0.0,
+          "season_ppg": 8.0,
+          "season_total": 23.9,
+          "games_played": 3,
+          "preseason_proj_total": 199.2,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 3126486,
           "name": "Deebo Samuel Sr.",
           "slot": "BE",
@@ -4036,7 +4051,7 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "TB",
-          "proj": 11.7,
+          "proj": 11.8,
           "actual": 0.0,
           "season_ppg": 9.4,
           "season_total": 112.9,
@@ -4072,21 +4087,6 @@
           "season_total": 117.0,
           "games_played": 12,
           "preseason_proj_total": 240.5,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 5081397,
-          "name": "Dylan Sampson",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "CLE",
-          "proj": 8.9,
-          "actual": 0.0,
-          "season_ppg": 8.0,
-          "season_total": 23.9,
-          "games_played": 3,
-          "preseason_proj_total": 199.2,
           "starter": false,
           "injury": null
         },
@@ -10596,19 +10596,19 @@
           "injury": null
         },
         {
-          "player_id": 4361579,
-          "name": "Javonte Williams",
+          "player_id": 4912274,
+          "name": "Sione Vaki",
           "slot": "RB",
           "pos": "RB",
-          "pro": "DAL",
-          "proj": 0.0,
+          "pro": "DET",
+          "proj": 6.1,
           "actual": 0.0,
-          "season_ppg": 17.9,
-          "season_total": 232.3,
-          "games_played": 13,
-          "preseason_proj_total": 217.2,
+          "season_ppg": 6.4,
+          "season_total": 6.4,
+          "games_played": 1,
+          "preseason_proj_total": 0.0,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4374302,
@@ -10776,21 +10776,6 @@
           "injury": null
         },
         {
-          "player_id": 4912274,
-          "name": "Sione Vaki",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "DET",
-          "proj": 6.1,
-          "actual": 0.0,
-          "season_ppg": 6.4,
-          "season_total": 6.4,
-          "games_played": 1,
-          "preseason_proj_total": 0.0,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 4683062,
           "name": "Xavier Worthy",
           "slot": "BE",
@@ -10804,6 +10789,21 @@
           "preseason_proj_total": 166.8,
           "starter": false,
           "injury": null
+        },
+        {
+          "player_id": 4361579,
+          "name": "Javonte Williams",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "DAL",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 17.9,
+          "season_total": 232.3,
+          "games_played": 13,
+          "preseason_proj_total": 217.2,
+          "starter": false,
+          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {
@@ -14066,6 +14066,21 @@
           "injury": null
         },
         {
+          "player_id": 5083076,
+          "name": "Harold Fannin Jr.",
+          "slot": "BE",
+          "pos": "TE",
+          "pro": "CLE",
+          "proj": 11.1,
+          "actual": 0.0,
+          "season_ppg": 11.7,
+          "season_total": 140.4,
+          "games_played": 12,
+          "preseason_proj_total": 53.5,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4688813,
           "name": "Josh Downs",
           "slot": "BE",
@@ -14079,21 +14094,6 @@
           "preseason_proj_total": 179.1,
           "starter": false,
           "injury": null
-        },
-        {
-          "player_id": 5083076,
-          "name": "Harold Fannin Jr.",
-          "slot": "BE",
-          "pos": "TE",
-          "pro": "CLE",
-          "proj": 10.8,
-          "actual": 0.0,
-          "season_ppg": 11.7,
-          "season_total": 140.4,
-          "games_played": 12,
-          "preseason_proj_total": 53.5,
-          "starter": false,
-          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4038441,
@@ -18550,19 +18550,19 @@
           "injury": null
         },
         {
-          "player_id": 4685702,
-          "name": "Quinshon Judkins",
+          "player_id": 4568490,
+          "name": "RJ Harvey",
           "slot": "RB",
           "pos": "RB",
-          "pro": "CLE",
-          "proj": 14.5,
+          "pro": "DEN",
+          "proj": 11.0,
           "actual": 0.0,
-          "season_ppg": 10.6,
-          "season_total": 127.2,
-          "games_played": 12,
-          "preseason_proj_total": 49.6,
+          "season_ppg": 6.7,
+          "season_total": 67.4,
+          "games_played": 10,
+          "preseason_proj_total": 207.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4262921,
@@ -18610,17 +18610,17 @@
           "injury": null
         },
         {
-          "player_id": 4568490,
-          "name": "RJ Harvey",
+          "player_id": 4575131,
+          "name": "Jacory Croskey-Merritt",
           "slot": "FLEX",
           "pos": "RB",
-          "pro": "DEN",
-          "proj": 11.0,
+          "pro": "WSH",
+          "proj": 10.3,
           "actual": 0.0,
-          "season_ppg": 6.7,
-          "season_total": 67.4,
-          "games_played": 10,
-          "preseason_proj_total": 207.3,
+          "season_ppg": 9.1,
+          "season_total": 72.5,
+          "games_played": 8,
+          "preseason_proj_total": 163.8,
           "starter": true,
           "injury": null
         },
@@ -18682,7 +18682,7 @@
           "games_played": 12,
           "preseason_proj_total": 284.0,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 2976212,
@@ -18715,21 +18715,6 @@
           "injury": null
         },
         {
-          "player_id": 4575131,
-          "name": "Jacory Croskey-Merritt",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "WSH",
-          "proj": 10.3,
-          "actual": 0.0,
-          "season_ppg": 9.1,
-          "season_total": 72.5,
-          "games_played": 8,
-          "preseason_proj_total": 163.8,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 4373678,
           "name": "Khalil Shakir",
           "slot": "BE",
@@ -18758,6 +18743,21 @@
           "preseason_proj_total": 100.5,
           "starter": false,
           "injury": null
+        },
+        {
+          "player_id": 4685702,
+          "name": "Quinshon Judkins",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "CLE",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 10.6,
+          "season_total": 127.2,
+          "games_played": 12,
+          "preseason_proj_total": 49.6,
+          "starter": false,
+          "injury": "OUT"
         },
         {
           "player_id": 4723820,
@@ -26689,7 +26689,7 @@
           "games_played": 12,
           "preseason_proj_total": 223.0,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4871023,
@@ -29785,14 +29785,14 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "CLE",
-          "proj": 11.7,
+          "proj": 12.0,
           "actual": 0.0,
           "season_ppg": 10.7,
           "season_total": 128.8,
           "games_played": 12,
           "preseason_proj_total": 161.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4432665,
@@ -32175,7 +32175,7 @@
           "games_played": 12,
           "preseason_proj_total": 301.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4597500,
@@ -32253,6 +32253,21 @@
           "injury": null
         },
         {
+          "player_id": 4682745,
+          "name": "Jaylen Wright",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "MIA",
+          "proj": 11.9,
+          "actual": 0.0,
+          "season_ppg": 2.4,
+          "season_total": 2.4,
+          "games_played": 1,
+          "preseason_proj_total": 45.4,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4372016,
           "name": "Jaylen Waddle",
           "slot": "BE",
@@ -32264,21 +32279,6 @@
           "season_total": 112.0,
           "games_played": 12,
           "preseason_proj_total": 226.5,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4685261,
-          "name": "Germie Bernard",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "PIT",
-          "proj": 6.0,
-          "actual": 0.0,
-          "season_ppg": 8.4,
-          "season_total": 58.5,
-          "games_played": 7,
-          "preseason_proj_total": 13.3,
           "starter": false,
           "injury": null
         },
@@ -32340,7 +32340,7 @@
           "games_played": 9,
           "preseason_proj_total": 84.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "DOUBTFUL"
         },
         {
           "player_id": 5081432,
