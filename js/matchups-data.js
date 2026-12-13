@@ -2295,7 +2295,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 23.6,
+          "bench_proj": 24.5,
           "injuries": []
         },
         "played": true,
@@ -2469,7 +2469,7 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "JAX",
-              "proj": 15.3,
+              "proj": 15.2,
               "actual": 0.0,
               "injury": null
             },
@@ -2501,7 +2501,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 61.6,
+          "bench_proj": 61.5,
           "injuries": [
             {
               "name": "Josh Jacobs",
@@ -2763,7 +2763,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "4-9",
           "actual": 0.0,
-          "projected": 131.7,
+          "projected": 130.1,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -2775,13 +2775,13 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Parker Washington",
+              "name": "Garrett Wilson",
               "slot": "WR",
               "pos": "WR",
-              "pro": "JAX",
-              "proj": 14.6,
+              "pro": "NYJ",
+              "proj": 13.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Caleb Williams",
@@ -2806,7 +2806,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PIT",
-              "proj": 6.1,
+              "proj": 5.9,
               "actual": 0.0,
               "injury": null
             },
@@ -2847,17 +2847,8 @@ window.MATCHUPS_DATA = {
               "injury": "QUESTIONABLE"
             }
           ],
-          "bench_proj": 57.4,
+          "bench_proj": 48.6,
           "injuries": [
-            {
-              "name": "Parker Washington",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "JAX",
-              "proj": 14.6,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
             {
               "name": "Kyle Pitts Sr.",
               "slot": "TE",
@@ -2876,7 +2867,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-6",
           "actual": 0.0,
-          "projected": 131.9,
+          "projected": 131.8,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2942,20 +2933,20 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Cade Otton",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "TB",
-              "proj": 7.7,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
               "name": "Jaguars D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "JAX",
               "proj": 6.8,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Dalton Kincaid",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "BUF",
+              "proj": 7.5,
               "actual": 0.0,
               "injury": null
             }
@@ -2978,7 +2969,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "alex raichle (7-6) at spencer glynn (4-9). Projected: alex raichle 131.9 - spencer glynn 131.7. alex raichle favored by 0.2.",
+        "blurb": "alex raichle (7-6) at spencer glynn (4-9). Projected: alex raichle 131.8 - spencer glynn 130.1. alex raichle favored by 1.7.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3042,7 +3033,7 @@ window.MATCHUPS_DATA = {
         "positional_edges": [
           {
             "pos": "D/ST",
-            "home_proj": 6.1,
+            "home_proj": 5.9,
             "away_proj": 6.8,
             "edge": "even"
           },
@@ -3067,12 +3058,12 @@ window.MATCHUPS_DATA = {
           {
             "pos": "TE",
             "home_proj": 7.1,
-            "away_proj": 7.7,
+            "away_proj": 7.5,
             "edge": "even"
           },
           {
             "pos": "WR",
-            "home_proj": 35.0,
+            "home_proj": 33.4,
             "away_proj": 27.6,
             "edge": "home"
           }
@@ -3277,7 +3268,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 50.6,
+          "bench_proj": 53.6,
           "injuries": []
         },
         "played": true,
