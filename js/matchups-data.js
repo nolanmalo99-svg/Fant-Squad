@@ -2312,8 +2312,8 @@ window.MATCHUPS_DATA = {
           "team": "Cream in my Jeantys",
           "owner": "Mitch Wiese",
           "record": "8-5",
-          "actual": 83.1,
-          "projected": 117.3,
+          "actual": 113.5,
+          "projected": 136.8,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2348,7 +2348,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "BUF",
               "proj": 18.9,
-              "actual": 4.5,
+              "actual": 34.9,
               "injury": null
             },
             {
@@ -2406,8 +2406,8 @@ window.MATCHUPS_DATA = {
           "team": "Christian Mingle",
           "owner": "Zach Mensink",
           "record": "6-7",
-          "actual": 97.2,
-          "projected": 128.4,
+          "actual": 124.0,
+          "projected": 139.3,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2424,7 +2424,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "GB",
               "proj": 15.6,
-              "actual": 11.3,
+              "actual": 18.1,
               "injury": null
             },
             {
@@ -2442,7 +2442,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "BUF",
               "proj": 12.1,
-              "actual": 0.0,
+              "actual": 20.0,
               "injury": null
             },
             {
@@ -2496,10 +2496,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 14.1,
+        "margin": 10.5,
         "winner": "Zach Mensink",
         "phase": "recap",
-        "blurb": "Final: Zach Mensink 97.2 - Mitch Wiese 83.1. Zach Mensink won by 14.1. Top scorers for Zach Mensink: Jaxon Smith-Njigba (42.1), Tetairoa McMillan (18.1)."
+        "blurb": "Final: Zach Mensink 124.0 - Mitch Wiese 113.5. Zach Mensink won by 10.5. Top scorers for Zach Mensink: Jaxon Smith-Njigba (42.1), DJ Moore (20.0)."
       },
       {
         "home": {
@@ -2508,8 +2508,8 @@ window.MATCHUPS_DATA = {
           "team": "Cee Deez Ballz",
           "owner": "Brady Schuster",
           "record": "4-9",
-          "actual": 91.1,
-          "projected": 100.7,
+          "actual": 113.5,
+          "projected": 113.5,
           "starters": [
             {
               "name": "Chase Brown",
@@ -2544,7 +2544,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "GB",
               "proj": 16.7,
-              "actual": 3.0,
+              "actual": 25.4,
               "injury": null
             },
             {
@@ -2612,8 +2612,8 @@ window.MATCHUPS_DATA = {
           "team": "Amon-Ra Doggin",
           "owner": "Nolan Malo",
           "record": "9-4",
-          "actual": 110.7,
-          "projected": 126.5,
+          "actual": 128.9,
+          "projected": 128.9,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2630,7 +2630,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "BUF",
               "proj": 17.5,
-              "actual": 11.5,
+              "actual": 26.7,
               "injury": null
             },
             {
@@ -2675,7 +2675,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "BUF",
               "proj": 10.1,
-              "actual": 1.0,
+              "actual": 4.0,
               "injury": null
             },
             {
@@ -2712,10 +2712,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 19.6,
+        "margin": 15.4,
         "winner": "Nolan Malo",
         "phase": "recap",
-        "blurb": "Final: Nolan Malo 110.7 - Brady Schuster 91.1. Nolan Malo won by 19.6. Top scorers for Nolan Malo: Amon-Ra St. Brown (25.2), Isaiah Likely (19.6)."
+        "blurb": "Final: Nolan Malo 128.9 - Brady Schuster 113.5. Nolan Malo won by 15.4. Top scorers for Nolan Malo: James Cook III (26.7), Amon-Ra St. Brown (25.2)."
       },
       {
         "home": {
@@ -2818,8 +2818,8 @@ window.MATCHUPS_DATA = {
           "team": "Double D Kupps",
           "owner": "alex raichle",
           "record": "7-6",
-          "actual": 71.1,
-          "projected": 90.5,
+          "actual": 88.4,
+          "projected": 95.2,
           "starters": [
             {
               "name": "Omarion Hampton",
@@ -2854,7 +2854,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "GB",
               "proj": 14.3,
-              "actual": 3.3,
+              "actual": 16.8,
               "injury": null
             },
             {
@@ -2899,7 +2899,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "BUF",
               "proj": 7.5,
-              "actual": 4.0,
+              "actual": 7.8,
               "injury": null
             }
           ],
@@ -2918,10 +2918,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 39.6,
+        "margin": 22.3,
         "winner": "spencer glynn",
         "phase": "recap",
-        "blurb": "Final: alex raichle 71.1 - spencer glynn 110.7. spencer glynn won by 39.6. Top scorers for spencer glynn: Chuba Hubbard (39.5), Caleb Williams (16.8)."
+        "blurb": "Final: alex raichle 88.4 - spencer glynn 110.7. spencer glynn won by 22.3. Top scorers for spencer glynn: Chuba Hubbard (39.5), Caleb Williams (16.8)."
       },
       {
         "home": {
