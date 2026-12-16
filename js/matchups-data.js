@@ -2619,7 +2619,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Zay Flowers",
-              "slot": "FLEX",
+              "slot": "WR",
               "pos": "WR",
               "pro": "BAL",
               "proj": 14.0,
@@ -2646,7 +2646,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Mike Evans",
-              "slot": "WR",
+              "slot": "FLEX",
               "pos": "WR",
               "pro": "SF",
               "proj": 14.4,
@@ -2681,7 +2681,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 59.8,
+          "bench_proj": 85.9,
           "injuries": [
             {
               "name": "Javonte Williams",
@@ -2694,7 +2694,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Mike Evans",
-              "slot": "WR",
+              "slot": "FLEX",
               "pos": "WR",
               "pro": "SF",
               "proj": 14.4,
@@ -2923,7 +2923,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 0.0,
-          "projected": 116.0,
+          "projected": 94.3,
           "starters": [
             {
               "name": "Omarion Hampton",
@@ -2939,9 +2939,9 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "TB",
-              "proj": 21.7,
+              "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Tee Higgins",
@@ -3010,6 +3010,15 @@ window.MATCHUPS_DATA = {
           "bench_proj": 44.5,
           "injuries": [
             {
+              "name": "Bucky Irving",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "TB",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
               "name": "Denzel Boston",
               "slot": "FLEX",
               "pos": "WR",
@@ -3034,7 +3043,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "SEA",
-              "proj": 21.0,
+              "proj": 21.1,
               "actual": 0.0,
               "injury": null
             },
@@ -3090,7 +3099,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIN",
               "proj": 11.7,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Justice Hill",
@@ -3121,6 +3130,15 @@ window.MATCHUPS_DATA = {
               "proj": 16.4,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "T.J. Hockenson",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "MIN",
+              "proj": 11.7,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
             }
           ]
         },
@@ -3129,7 +3147,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Zach Mensink (6-8) at alex raichle (7-7). Projected: Zach Mensink 119.3 - alex raichle 116.0. Zach Mensink favored by 3.3.",
+        "blurb": "Zach Mensink (6-8) at alex raichle (7-7). Projected: Zach Mensink 119.3 - alex raichle 94.3. Zach Mensink favored by 25.0.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -3150,21 +3168,11 @@ window.MATCHUPS_DATA = {
         },
         "players_to_watch": [
           {
-            "name": "Bucky Irving",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "TB",
-            "proj": 21.7,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "alex raichle"
-          },
-          {
             "name": "Jaxon Smith-Njigba",
             "slot": "WR",
             "pos": "WR",
             "pro": "SEA",
-            "proj": 21.0,
+            "proj": 21.1,
             "actual": 0.0,
             "injury": null,
             "owner": "Zach Mensink"
@@ -3188,6 +3196,16 @@ window.MATCHUPS_DATA = {
             "actual": 0.0,
             "injury": null,
             "owner": "Zach Mensink"
+          },
+          {
+            "name": "Christian Watson",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "GB",
+            "proj": 16.6,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "alex raichle"
           }
         ],
         "positional_edges": [
@@ -3211,9 +3229,9 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "RB",
-            "home_proj": 32.7,
+            "home_proj": 11.0,
             "away_proj": 25.8,
-            "edge": "home"
+            "edge": "away"
           },
           {
             "pos": "TE",
@@ -3224,7 +3242,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "WR",
             "home_proj": 42.6,
-            "away_proj": 48.6,
+            "away_proj": 48.7,
             "edge": "away"
           }
         ],
@@ -3735,7 +3753,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 84.1,
+          "bench_proj": 84.2,
           "injuries": [
             {
               "name": "Dallas Goedert",

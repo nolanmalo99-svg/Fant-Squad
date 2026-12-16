@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-16T09:00:07+00:00",
+  "generated_at": "2026-12-16T20:27:05+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -516,21 +516,6 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4596448,
-          "name": "Bucky Irving",
-          "slot": "RB",
-          "pos": "RB",
-          "pro": "TB",
-          "proj": 21.7,
-          "actual": 0.0,
-          "season_ppg": 18.3,
-          "season_total": 238.4,
-          "games_played": 13,
-          "preseason_proj_total": 283.5,
-          "starter": true,
-          "injury": null
-        },
-        {
           "player_id": 4685382,
           "name": "Omarion Hampton",
           "slot": "RB",
@@ -544,6 +529,21 @@ window.SITE_DATA = {
           "preseason_proj_total": 259.4,
           "starter": true,
           "injury": null
+        },
+        {
+          "player_id": 4596448,
+          "name": "Bucky Irving",
+          "slot": "RB",
+          "pos": "RB",
+          "pro": "TB",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 18.3,
+          "season_total": 238.4,
+          "games_played": 13,
+          "preseason_proj_total": 283.5,
+          "starter": true,
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4248528,
@@ -768,7 +768,7 @@ window.SITE_DATA = {
           "overall_pick": 25,
           "bid_amount": null,
           "points": 1.8,
-          "value_diff": -95,
+          "value_diff": -94,
           "dropped": false
         },
         "picks": [
@@ -805,7 +805,7 @@ window.SITE_DATA = {
             "overall_pick": 25,
             "bid_amount": null,
             "points": 1.8,
-            "value_diff": -95,
+            "value_diff": -94,
             "dropped": false
           },
           {
@@ -853,7 +853,7 @@ window.SITE_DATA = {
             "overall_pick": 65,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -60,
+            "value_diff": -59,
             "dropped": true
           },
           {
@@ -889,7 +889,7 @@ window.SITE_DATA = {
             "overall_pick": 96,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -39,
+            "value_diff": -38,
             "dropped": true
           },
           {
@@ -901,7 +901,7 @@ window.SITE_DATA = {
             "overall_pick": 105,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -34,
+            "value_diff": -33,
             "dropped": true
           },
           {
@@ -913,7 +913,7 @@ window.SITE_DATA = {
             "overall_pick": 116,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -26,
+            "value_diff": -25,
             "dropped": true
           },
           {
@@ -3480,7 +3480,7 @@ window.SITE_DATA = {
             "overall_pick": 25,
             "bid_amount": null,
             "points": 1.8,
-            "value_diff": -95,
+            "value_diff": -94,
             "dropped": false
           },
           "picks": [
@@ -3517,7 +3517,7 @@ window.SITE_DATA = {
               "overall_pick": 25,
               "bid_amount": null,
               "points": 1.8,
-              "value_diff": -95,
+              "value_diff": -94,
               "dropped": false
             },
             {
@@ -3565,7 +3565,7 @@ window.SITE_DATA = {
               "overall_pick": 65,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -60,
+              "value_diff": -59,
               "dropped": true
             },
             {
@@ -3601,7 +3601,7 @@ window.SITE_DATA = {
               "overall_pick": 96,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -39,
+              "value_diff": -38,
               "dropped": true
             },
             {
@@ -3613,7 +3613,7 @@ window.SITE_DATA = {
               "overall_pick": 105,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -34,
+              "value_diff": -33,
               "dropped": true
             },
             {
@@ -3625,7 +3625,7 @@ window.SITE_DATA = {
               "overall_pick": 116,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -26,
+              "value_diff": -25,
               "dropped": true
             },
             {
@@ -4021,7 +4021,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "WR",
           "pro": "TB",
-          "proj": 11.8,
+          "proj": 11.9,
           "actual": 0.0,
           "season_ppg": 9.4,
           "season_total": 121.8,
@@ -4118,7 +4118,7 @@ window.SITE_DATA = {
           "overall_pick": 60,
           "bid_amount": null,
           "points": 0.0,
-          "value_diff": -62,
+          "value_diff": -61,
           "dropped": true
         },
         "picks": [
@@ -4191,7 +4191,7 @@ window.SITE_DATA = {
             "overall_pick": 60,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -62,
+            "value_diff": -61,
             "dropped": true
           },
           {
@@ -4256,15 +4256,15 @@ window.SITE_DATA = {
           },
           {
             "name": "Xavier Worthy",
-            "pos": "WR",
-            "pro": "KC",
+            "pos": "?",
+            "pro": "?",
             "round": 12,
             "pick_in_round": 10,
             "overall_pick": 120,
             "bid_amount": null,
-            "points": 6.1,
-            "value_diff": 11,
-            "dropped": false
+            "points": 0.0,
+            "value_diff": -23,
+            "dropped": true
           },
           {
             "name": "Deebo Samuel Sr.",
@@ -6830,7 +6830,7 @@ window.SITE_DATA = {
             "overall_pick": 60,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -62,
+            "value_diff": -61,
             "dropped": true
           },
           "picks": [
@@ -6903,7 +6903,7 @@ window.SITE_DATA = {
               "overall_pick": 60,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -62,
+              "value_diff": -61,
               "dropped": true
             },
             {
@@ -6968,15 +6968,15 @@ window.SITE_DATA = {
             },
             {
               "name": "Xavier Worthy",
-              "pos": "WR",
-              "pro": "KC",
+              "pos": "?",
+              "pro": "?",
               "round": 12,
               "pick_in_round": 10,
               "overall_pick": 120,
               "bid_amount": null,
-              "points": 6.1,
-              "value_diff": 11,
-              "dropped": false
+              "points": 0.0,
+              "value_diff": -23,
+              "dropped": true
             },
             {
               "name": "Deebo Samuel Sr.",
@@ -7565,7 +7565,7 @@ window.SITE_DATA = {
             "overall_pick": 75,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -53,
+            "value_diff": -52,
             "dropped": true
           },
           {
@@ -7577,7 +7577,7 @@ window.SITE_DATA = {
             "overall_pick": 86,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -46,
+            "value_diff": -45,
             "dropped": true
           },
           {
@@ -10277,7 +10277,7 @@ window.SITE_DATA = {
               "overall_pick": 75,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -53,
+              "value_diff": -52,
               "dropped": true
             },
             {
@@ -10289,7 +10289,7 @@ window.SITE_DATA = {
               "overall_pick": 86,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -46,
+              "value_diff": -45,
               "dropped": true
             },
             {
@@ -10611,19 +10611,19 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 16737,
-          "name": "Mike Evans",
+          "player_id": 4429615,
+          "name": "Zay Flowers",
           "slot": "WR",
           "pos": "WR",
-          "pro": "SF",
-          "proj": 14.4,
+          "pro": "BAL",
+          "proj": 14.0,
           "actual": 0.0,
-          "season_ppg": 10.0,
-          "season_total": 130.0,
+          "season_ppg": 15.1,
+          "season_total": 196.1,
           "games_played": 13,
-          "preseason_proj_total": 235.1,
+          "preseason_proj_total": 232.5,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4361050,
@@ -10641,19 +10641,19 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4429615,
-          "name": "Zay Flowers",
+          "player_id": 16737,
+          "name": "Mike Evans",
           "slot": "FLEX",
           "pos": "WR",
-          "pro": "BAL",
-          "proj": 14.0,
+          "pro": "SF",
+          "proj": 14.4,
           "actual": 0.0,
-          "season_ppg": 15.1,
-          "season_total": 196.1,
+          "season_ppg": 10.0,
+          "season_total": 130.0,
           "games_played": 13,
-          "preseason_proj_total": 232.5,
+          "preseason_proj_total": 235.1,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": -16025,
@@ -10683,6 +10683,36 @@ window.SITE_DATA = {
           "games_played": 1,
           "preseason_proj_total": 108.1,
           "starter": true,
+          "injury": null
+        },
+        {
+          "player_id": 4429084,
+          "name": "Anthony Richardson Sr.",
+          "slot": "BE",
+          "pos": "QB",
+          "pro": "IND",
+          "proj": 19.7,
+          "actual": 0.0,
+          "season_ppg": 26.5,
+          "season_total": 26.5,
+          "games_played": 1,
+          "preseason_proj_total": 70.0,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 4430871,
+          "name": "Sean Tucker",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "TB",
+          "proj": 14.2,
+          "actual": 0.0,
+          "season_ppg": 2.4,
+          "season_total": 2.4,
+          "games_played": 1,
+          "preseason_proj_total": 28.3,
+          "starter": false,
           "injury": null
         },
         {
@@ -10759,36 +10789,6 @@ window.SITE_DATA = {
           "preseason_proj_total": 104.8,
           "starter": false,
           "injury": null
-        },
-        {
-          "player_id": 4683062,
-          "name": "Xavier Worthy",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "KC",
-          "proj": 5.3,
-          "actual": 0.0,
-          "season_ppg": 6.1,
-          "season_total": 72.8,
-          "games_played": 12,
-          "preseason_proj_total": 166.8,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4912274,
-          "name": "Sione Vaki",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "DET",
-          "proj": 2.5,
-          "actual": 0.0,
-          "season_ppg": 6.4,
-          "season_total": 6.4,
-          "games_played": 1,
-          "preseason_proj_total": 0.0,
-          "starter": false,
-          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {
@@ -10818,7 +10818,7 @@ window.SITE_DATA = {
           "overall_pick": 52,
           "bid_amount": null,
           "points": 0.0,
-          "value_diff": -69,
+          "value_diff": -68,
           "dropped": true
         },
         "picks": [
@@ -10891,7 +10891,7 @@ window.SITE_DATA = {
             "overall_pick": 52,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -69,
+            "value_diff": -68,
             "dropped": true
           },
           {
@@ -10927,7 +10927,7 @@ window.SITE_DATA = {
             "overall_pick": 89,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -44,
+            "value_diff": -43,
             "dropped": true
           },
           {
@@ -10939,7 +10939,7 @@ window.SITE_DATA = {
             "overall_pick": 92,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -42,
+            "value_diff": -41,
             "dropped": true
           },
           {
@@ -10963,7 +10963,7 @@ window.SITE_DATA = {
             "overall_pick": 112,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -29,
+            "value_diff": -28,
             "dropped": true
           },
           {
@@ -10975,7 +10975,7 @@ window.SITE_DATA = {
             "overall_pick": 129,
             "bid_amount": null,
             "points": 4.6,
-            "value_diff": 12,
+            "value_diff": 13,
             "dropped": false
           },
           {
@@ -13530,7 +13530,7 @@ window.SITE_DATA = {
             "overall_pick": 52,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -69,
+            "value_diff": -68,
             "dropped": true
           },
           "picks": [
@@ -13603,7 +13603,7 @@ window.SITE_DATA = {
               "overall_pick": 52,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -69,
+              "value_diff": -68,
               "dropped": true
             },
             {
@@ -13639,7 +13639,7 @@ window.SITE_DATA = {
               "overall_pick": 89,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -44,
+              "value_diff": -43,
               "dropped": true
             },
             {
@@ -13651,7 +13651,7 @@ window.SITE_DATA = {
               "overall_pick": 92,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -42,
+              "value_diff": -41,
               "dropped": true
             },
             {
@@ -13675,7 +13675,7 @@ window.SITE_DATA = {
               "overall_pick": 112,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -29,
+              "value_diff": -28,
               "dropped": true
             },
             {
@@ -13687,7 +13687,7 @@ window.SITE_DATA = {
               "overall_pick": 129,
               "bid_amount": null,
               "points": 4.6,
-              "value_diff": 12,
+              "value_diff": 13,
               "dropped": false
             },
             {
@@ -13951,7 +13951,7 @@ window.SITE_DATA = {
           "slot": "WR",
           "pos": "WR",
           "pro": "SEA",
-          "proj": 21.0,
+          "proj": 21.1,
           "actual": 0.0,
           "season_ppg": 25.9,
           "season_total": 337.1,
@@ -13988,7 +13988,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 184.5,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 3915416,
@@ -14168,7 +14168,7 @@ window.SITE_DATA = {
           "overall_pick": 13,
           "bid_amount": null,
           "points": 1.9,
-          "value_diff": -105,
+          "value_diff": -104,
           "dropped": false
         },
         "picks": [
@@ -14193,7 +14193,7 @@ window.SITE_DATA = {
             "overall_pick": 13,
             "bid_amount": null,
             "points": 1.9,
-            "value_diff": -105,
+            "value_diff": -104,
             "dropped": false
           },
           {
@@ -14205,7 +14205,7 @@ window.SITE_DATA = {
             "overall_pick": 28,
             "bid_amount": null,
             "points": 5.6,
-            "value_diff": -86,
+            "value_diff": -85,
             "dropped": false
           },
           {
@@ -14277,7 +14277,7 @@ window.SITE_DATA = {
             "overall_pick": 88,
             "bid_amount": null,
             "points": 5.4,
-            "value_diff": -27,
+            "value_diff": -26,
             "dropped": false
           },
           {
@@ -16880,7 +16880,7 @@ window.SITE_DATA = {
             "overall_pick": 13,
             "bid_amount": null,
             "points": 1.9,
-            "value_diff": -105,
+            "value_diff": -104,
             "dropped": false
           },
           "picks": [
@@ -16905,7 +16905,7 @@ window.SITE_DATA = {
               "overall_pick": 13,
               "bid_amount": null,
               "points": 1.9,
-              "value_diff": -105,
+              "value_diff": -104,
               "dropped": false
             },
             {
@@ -16917,7 +16917,7 @@ window.SITE_DATA = {
               "overall_pick": 28,
               "bid_amount": null,
               "points": 5.6,
-              "value_diff": -86,
+              "value_diff": -85,
               "dropped": false
             },
             {
@@ -16989,7 +16989,7 @@ window.SITE_DATA = {
               "overall_pick": 88,
               "bid_amount": null,
               "points": 5.4,
-              "value_diff": -27,
+              "value_diff": -26,
               "dropped": false
             },
             {
@@ -18884,7 +18884,7 @@ window.SITE_DATA = {
             "overall_pick": 78,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -51,
+            "value_diff": -50,
             "dropped": true
           },
           {
@@ -18896,7 +18896,7 @@ window.SITE_DATA = {
             "overall_pick": 83,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -48,
+            "value_diff": -47,
             "dropped": true
           },
           {
@@ -18920,7 +18920,7 @@ window.SITE_DATA = {
             "overall_pick": 103,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -35,
+            "value_diff": -34,
             "dropped": true
           },
           {
@@ -21596,7 +21596,7 @@ window.SITE_DATA = {
               "overall_pick": 78,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -51,
+              "value_diff": -50,
               "dropped": true
             },
             {
@@ -21608,7 +21608,7 @@ window.SITE_DATA = {
               "overall_pick": 83,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -48,
+              "value_diff": -47,
               "dropped": true
             },
             {
@@ -21632,7 +21632,7 @@ window.SITE_DATA = {
               "overall_pick": 103,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -35,
+              "value_diff": -34,
               "dropped": true
             },
             {
@@ -22120,16 +22120,16 @@ window.SITE_DATA = {
           "dropped": false
         },
         "worst_pick": {
-          "name": "Courtland Sutton",
-          "pos": "?",
-          "pro": "?",
-          "round": 7,
-          "pick_in_round": 4,
-          "overall_pick": 64,
+          "name": "Davante Adams",
+          "pos": "WR",
+          "pro": "LAR",
+          "round": 4,
+          "pick_in_round": 7,
+          "overall_pick": 37,
           "bid_amount": null,
-          "points": 0.0,
-          "value_diff": -60,
-          "dropped": true
+          "points": 7.8,
+          "value_diff": -59,
+          "dropped": false
         },
         "picks": [
           {
@@ -22201,7 +22201,7 @@ window.SITE_DATA = {
             "overall_pick": 57,
             "bid_amount": null,
             "points": 6.0,
-            "value_diff": -53,
+            "value_diff": -52,
             "dropped": false
           },
           {
@@ -22213,7 +22213,7 @@ window.SITE_DATA = {
             "overall_pick": 64,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -60,
+            "value_diff": -59,
             "dropped": true
           },
           {
@@ -22249,7 +22249,7 @@ window.SITE_DATA = {
             "overall_pick": 97,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -39,
+            "value_diff": -38,
             "dropped": true
           },
           {
@@ -23928,16 +23928,16 @@ window.SITE_DATA = {
             "dropped": false
           },
           "worst_pick": {
-            "name": "Courtland Sutton",
-            "pos": "?",
-            "pro": "?",
-            "round": 7,
-            "pick_in_round": 4,
-            "overall_pick": 64,
+            "name": "Davante Adams",
+            "pos": "WR",
+            "pro": "LAR",
+            "round": 4,
+            "pick_in_round": 7,
+            "overall_pick": 37,
             "bid_amount": null,
-            "points": 0.0,
-            "value_diff": -60,
-            "dropped": true
+            "points": 7.8,
+            "value_diff": -59,
+            "dropped": false
           },
           "picks": [
             {
@@ -24009,7 +24009,7 @@ window.SITE_DATA = {
               "overall_pick": 57,
               "bid_amount": null,
               "points": 6.0,
-              "value_diff": -53,
+              "value_diff": -52,
               "dropped": false
             },
             {
@@ -24021,7 +24021,7 @@ window.SITE_DATA = {
               "overall_pick": 64,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -60,
+              "value_diff": -59,
               "dropped": true
             },
             {
@@ -24057,7 +24057,7 @@ window.SITE_DATA = {
               "overall_pick": 97,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -39,
+              "value_diff": -38,
               "dropped": true
             },
             {
@@ -26981,7 +26981,7 @@ window.SITE_DATA = {
             "overall_pick": 74,
             "bid_amount": null,
             "points": 1.9,
-            "value_diff": -45,
+            "value_diff": -44,
             "dropped": false
           },
           {
@@ -29467,7 +29467,7 @@ window.SITE_DATA = {
               "overall_pick": 74,
               "bid_amount": null,
               "points": 1.9,
-              "value_diff": -45,
+              "value_diff": -44,
               "dropped": false
             },
             {
@@ -29972,7 +29972,7 @@ window.SITE_DATA = {
           "overall_pick": 62,
           "bid_amount": null,
           "points": 0.0,
-          "value_diff": -61,
+          "value_diff": -60,
           "dropped": true
         },
         "picks": [
@@ -30057,7 +30057,7 @@ window.SITE_DATA = {
             "overall_pick": 62,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -61,
+            "value_diff": -60,
             "dropped": true
           },
           {
@@ -30069,7 +30069,7 @@ window.SITE_DATA = {
             "overall_pick": 79,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -51,
+            "value_diff": -50,
             "dropped": true
           },
           {
@@ -30093,7 +30093,7 @@ window.SITE_DATA = {
             "overall_pick": 99,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -38,
+            "value_diff": -37,
             "dropped": true
           },
           {
@@ -30105,7 +30105,7 @@ window.SITE_DATA = {
             "overall_pick": 102,
             "bid_amount": null,
             "points": 5.7,
-            "value_diff": -11,
+            "value_diff": -10,
             "dropped": false
           },
           {
@@ -30117,7 +30117,7 @@ window.SITE_DATA = {
             "overall_pick": 119,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -24,
+            "value_diff": -23,
             "dropped": true
           },
           {
@@ -31780,7 +31780,7 @@ window.SITE_DATA = {
             "overall_pick": 62,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -61,
+            "value_diff": -60,
             "dropped": true
           },
           "picks": [
@@ -31865,7 +31865,7 @@ window.SITE_DATA = {
               "overall_pick": 62,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -61,
+              "value_diff": -60,
               "dropped": true
             },
             {
@@ -31877,7 +31877,7 @@ window.SITE_DATA = {
               "overall_pick": 79,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -51,
+              "value_diff": -50,
               "dropped": true
             },
             {
@@ -31901,7 +31901,7 @@ window.SITE_DATA = {
               "overall_pick": 99,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -38,
+              "value_diff": -37,
               "dropped": true
             },
             {
@@ -31913,7 +31913,7 @@ window.SITE_DATA = {
               "overall_pick": 102,
               "bid_amount": null,
               "points": 5.7,
-              "value_diff": -11,
+              "value_diff": -10,
               "dropped": false
             },
             {
@@ -31925,7 +31925,7 @@ window.SITE_DATA = {
               "overall_pick": 119,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -24,
+              "value_diff": -23,
               "dropped": true
             },
             {
@@ -32265,7 +32265,7 @@ window.SITE_DATA = {
           "games_played": 10,
           "preseason_proj_total": 84.3,
           "starter": false,
-          "injury": "DOUBTFUL"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4597500,
@@ -32458,7 +32458,7 @@ window.SITE_DATA = {
             "overall_pick": 51,
             "bid_amount": null,
             "points": 5.8,
-            "value_diff": -61,
+            "value_diff": -60,
             "dropped": false
           },
           {
@@ -32470,7 +32470,7 @@ window.SITE_DATA = {
             "overall_pick": 70,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -56,
+            "value_diff": -55,
             "dropped": true
           },
           {
@@ -32482,7 +32482,7 @@ window.SITE_DATA = {
             "overall_pick": 71,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -56,
+            "value_diff": -55,
             "dropped": true
           },
           {
@@ -32494,7 +32494,7 @@ window.SITE_DATA = {
             "overall_pick": 90,
             "bid_amount": null,
             "points": 5.1,
-            "value_diff": -26,
+            "value_diff": -25,
             "dropped": false
           },
           {
@@ -32530,7 +32530,7 @@ window.SITE_DATA = {
             "overall_pick": 111,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -29,
+            "value_diff": -28,
             "dropped": true
           },
           {
@@ -32554,7 +32554,7 @@ window.SITE_DATA = {
             "overall_pick": 131,
             "bid_amount": null,
             "points": 6.0,
-            "value_diff": 20,
+            "value_diff": 21,
             "dropped": false
           },
           {
@@ -34040,7 +34040,7 @@ window.SITE_DATA = {
               "overall_pick": 51,
               "bid_amount": null,
               "points": 5.8,
-              "value_diff": -61,
+              "value_diff": -60,
               "dropped": false
             },
             {
@@ -34052,7 +34052,7 @@ window.SITE_DATA = {
               "overall_pick": 70,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -56,
+              "value_diff": -55,
               "dropped": true
             },
             {
@@ -34064,7 +34064,7 @@ window.SITE_DATA = {
               "overall_pick": 71,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -56,
+              "value_diff": -55,
               "dropped": true
             },
             {
@@ -34076,7 +34076,7 @@ window.SITE_DATA = {
               "overall_pick": 90,
               "bid_amount": null,
               "points": 5.1,
-              "value_diff": -26,
+              "value_diff": -25,
               "dropped": false
             },
             {
@@ -34112,7 +34112,7 @@ window.SITE_DATA = {
               "overall_pick": 111,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -29,
+              "value_diff": -28,
               "dropped": true
             },
             {
@@ -34136,7 +34136,7 @@ window.SITE_DATA = {
               "overall_pick": 131,
               "bid_amount": null,
               "points": 6.0,
-              "value_diff": 20,
+              "value_diff": 21,
               "dropped": false
             },
             {
