@@ -2337,7 +2337,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Jacory Croskey-Merritt",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "WSH",
               "proj": 13.6,
@@ -2355,7 +2355,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "RJ Harvey",
-              "slot": "RB",
+              "slot": "FLEX",
               "pos": "RB",
               "pro": "DEN",
               "proj": 12.1,
@@ -2597,7 +2597,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 132.0,
+          "projected": 135.7,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2663,15 +2663,6 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Tyler Bass",
-              "slot": "K",
-              "pos": "K",
-              "pro": "BUF",
-              "proj": 9.5,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
               "name": "49ers D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
@@ -2679,9 +2670,18 @@ window.MATCHUPS_DATA = {
               "proj": 8.9,
               "actual": 0.0,
               "injury": null
+            },
+            {
+              "name": "Jason Sanders",
+              "slot": "K",
+              "pos": "K",
+              "pro": "NYJ",
+              "proj": 13.2,
+              "actual": 0.0,
+              "injury": null
             }
           ],
-          "bench_proj": 57.2,
+          "bench_proj": 59.8,
           "injuries": [
             {
               "name": "Javonte Williams",
@@ -2802,7 +2802,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Mitch Wiese (9-5) at Nolan Malo (10-4). Projected: Mitch Wiese 119.0 - Nolan Malo 132.0. Nolan Malo favored by 13.0.",
+        "blurb": "Mitch Wiese (9-5) at Nolan Malo (10-4). Projected: Mitch Wiese 119.0 - Nolan Malo 135.7. Nolan Malo favored by 16.7.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -2872,9 +2872,9 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "K",
-            "home_proj": 9.5,
+            "home_proj": 13.2,
             "away_proj": 10.2,
-            "edge": "even"
+            "edge": "home"
           },
           {
             "pos": "QB",
@@ -3696,7 +3696,7 @@ window.MATCHUPS_DATA = {
               "pro": "PHI",
               "proj": 6.9,
               "actual": 0.0,
-              "injury": "DOUBTFUL"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Deebo Samuel Sr.",
@@ -3744,7 +3744,7 @@ window.MATCHUPS_DATA = {
               "pro": "PHI",
               "proj": 6.9,
               "actual": 0.0,
-              "injury": "DOUBTFUL"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Deebo Samuel Sr.",
