@@ -2720,7 +2720,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 0.0,
-          "projected": 121.8,
+          "projected": 121.9,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2822,7 +2822,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Mitch Wiese (9-5) at Nolan Malo (10-4). Projected: Mitch Wiese 121.8 - Nolan Malo 135.7. Nolan Malo favored by 13.9.",
+        "blurb": "Mitch Wiese (9-5) at Nolan Malo (10-4). Projected: Mitch Wiese 121.9 - Nolan Malo 135.7. Nolan Malo favored by 13.8.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -2943,14 +2943,14 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 0.0,
-          "projected": 94.3,
+          "projected": 95.0,
           "starters": [
             {
               "name": "Omarion Hampton",
               "slot": "RB",
               "pos": "RB",
               "pro": "LAC",
-              "proj": 11.0,
+              "proj": 11.6,
               "actual": 0.0,
               "injury": null
             },
@@ -3176,7 +3176,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Zach Mensink (6-8) at alex raichle (7-7). Projected: Zach Mensink 119.3 - alex raichle 94.3. Zach Mensink favored by 25.0.",
+        "blurb": "Zach Mensink (6-8) at alex raichle (7-7). Projected: Zach Mensink 119.3 - alex raichle 95.0. Zach Mensink favored by 24.3.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -3258,7 +3258,7 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "RB",
-            "home_proj": 11.0,
+            "home_proj": 11.6,
             "away_proj": 25.8,
             "edge": "away"
           },
@@ -3297,7 +3297,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 120.9,
+          "projected": 129.2,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3309,11 +3309,11 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Saquon Barkley",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "PHI",
-              "proj": 8.3,
+              "name": "Trey McBride",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "ARI",
+              "proj": 15.2,
               "actual": 0.0,
               "injury": null
             },
@@ -3345,6 +3345,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
+              "name": "Kyle Monangai",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "CHI",
+              "proj": 9.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
               "name": "Brock Purdy",
               "slot": "QB",
               "pos": "QB",
@@ -3370,18 +3379,9 @@ window.MATCHUPS_DATA = {
               "proj": 7.9,
               "actual": 0.0,
               "injury": null
-            },
-            {
-              "name": "AJ Barner",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "SEA",
-              "proj": 8.2,
-              "actual": 0.0,
-              "injury": null
             }
           ],
-          "bench_proj": 57.8,
+          "bench_proj": 49.5,
           "injuries": []
         },
         "away": {
@@ -3502,7 +3502,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "spencer glynn (5-9) at Noah Budach (6-8). Projected: spencer glynn 136.3 - Noah Budach 120.9. spencer glynn favored by 15.4.",
+        "blurb": "spencer glynn (5-9) at Noah Budach (6-8). Projected: spencer glynn 136.3 - Noah Budach 129.2. spencer glynn favored by 7.1.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3584,15 +3584,15 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "RB",
-            "home_proj": 29.7,
+            "home_proj": 31.0,
             "away_proj": 59.7,
             "edge": "away"
           },
           {
             "pos": "TE",
-            "home_proj": 8.2,
+            "home_proj": 15.2,
             "away_proj": 7.9,
-            "edge": "even"
+            "edge": "home"
           },
           {
             "pos": "WR",
@@ -3623,7 +3623,7 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 0.0,
-          "projected": 118.2,
+          "projected": 119.2,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3648,7 +3648,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "LAC",
-              "proj": 13.0,
+              "proj": 12.9,
               "actual": 0.0,
               "injury": null
             },
@@ -3702,7 +3702,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "IND",
-              "proj": 19.6,
+              "proj": 20.6,
               "actual": 0.0,
               "injury": null
             }
@@ -3828,7 +3828,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Brady Schuster (4-10) at Andy Jensen (5-9). Projected: Brady Schuster 109.9 - Andy Jensen 118.2. Andy Jensen favored by 8.3.",
+        "blurb": "Brady Schuster (4-10) at Andy Jensen (5-9). Projected: Brady Schuster 109.9 - Andy Jensen 119.2. Andy Jensen favored by 9.3.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3853,7 +3853,7 @@ window.MATCHUPS_DATA = {
             "slot": "RB",
             "pos": "RB",
             "pro": "IND",
-            "proj": 19.6,
+            "proj": 20.6,
             "actual": 0.0,
             "injury": null,
             "owner": "Andy Jensen"
@@ -3910,7 +3910,7 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "RB",
-            "home_proj": 52.4,
+            "home_proj": 53.4,
             "away_proj": 25.3,
             "edge": "home"
           },
@@ -3922,7 +3922,7 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "WR",
-            "home_proj": 20.5,
+            "home_proj": 20.4,
             "away_proj": 47.0,
             "edge": "away"
           }
