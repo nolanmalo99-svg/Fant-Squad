@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-17T17:21:35+00:00",
+  "generated_at": "2026-12-17T23:11:06+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -596,7 +596,7 @@
           "slot": "FLEX",
           "pos": "WR",
           "pro": "CLE",
-          "proj": 11.0,
+          "proj": 0.0,
           "actual": 0.0,
           "season_ppg": 8.1,
           "season_total": 97.5,
@@ -641,7 +641,7 @@
           "slot": "BE",
           "pos": "RB",
           "pro": "DET",
-          "proj": 22.2,
+          "proj": 22.1,
           "actual": 0.0,
           "season_ppg": 27.1,
           "season_total": 352.9,
@@ -663,7 +663,7 @@
           "games_played": 3,
           "preseason_proj_total": 62.7,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4427095,
@@ -678,7 +678,7 @@
           "games_played": 8,
           "preseason_proj_total": 141.7,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4366031,
@@ -3931,14 +3931,14 @@
           "slot": "TE",
           "pos": "TE",
           "pro": "PHI",
-          "proj": 6.9,
+          "proj": 0.0,
           "actual": 0.0,
           "season_ppg": 6.2,
           "season_total": 80.7,
           "games_played": 13,
           "preseason_proj_total": 156.9,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4361370,
@@ -4013,7 +4013,7 @@
           "games_played": 13,
           "preseason_proj_total": 173.1,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4567750,
@@ -4027,6 +4027,21 @@
           "season_total": 121.8,
           "games_played": 13,
           "preseason_proj_total": 176.0,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 5081397,
+          "name": "Dylan Sampson",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "CLE",
+          "proj": 11.7,
+          "actual": 0.0,
+          "season_ppg": 10.0,
+          "season_total": 40.0,
+          "games_played": 4,
+          "preseason_proj_total": 199.2,
           "starter": false,
           "injury": null
         },
@@ -4057,21 +4072,6 @@
           "season_total": 147.2,
           "games_played": 13,
           "preseason_proj_total": 216.3,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 5081397,
-          "name": "Dylan Sampson",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "CLE",
-          "proj": 8.8,
-          "actual": 0.0,
-          "season_ppg": 10.0,
-          "season_total": 40.0,
-          "games_played": 4,
-          "preseason_proj_total": 199.2,
           "starter": false,
           "injury": null
         },
@@ -7221,7 +7221,7 @@
           "slot": "RB",
           "pos": "RB",
           "pro": "CAR",
-          "proj": 21.9,
+          "proj": 22.0,
           "actual": 0.0,
           "season_ppg": 23.3,
           "season_total": 303.5,
@@ -7378,7 +7378,22 @@
           "games_played": 13,
           "preseason_proj_total": 44.4,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
+        },
+        {
+          "player_id": 4695883,
+          "name": "Jalen Coker",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "CAR",
+          "proj": 12.8,
+          "actual": 0.0,
+          "season_ppg": 10.9,
+          "season_total": 142.2,
+          "games_played": 13,
+          "preseason_proj_total": 108.6,
+          "starter": false,
+          "injury": null
         },
         {
           "player_id": 4239996,
@@ -7392,21 +7407,6 @@
           "season_total": 85.1,
           "games_played": 13,
           "preseason_proj_total": 188.1,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4695883,
-          "name": "Jalen Coker",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "CAR",
-          "proj": 12.7,
-          "actual": 0.0,
-          "season_ppg": 10.9,
-          "season_total": 142.2,
-          "games_played": 13,
-          "preseason_proj_total": 108.6,
           "starter": false,
           "injury": null
         },
@@ -10563,7 +10563,7 @@
           "games_played": 13,
           "preseason_proj_total": 330.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4379399,
@@ -10601,7 +10601,7 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "DET",
-          "proj": 17.6,
+          "proj": 17.5,
           "actual": 0.0,
           "season_ppg": 19.8,
           "season_total": 257.0,
@@ -10691,7 +10691,7 @@
           "slot": "BE",
           "pos": "QB",
           "pro": "IND",
-          "proj": 19.7,
+          "proj": 19.6,
           "actual": 0.0,
           "season_ppg": 26.5,
           "season_total": 26.5,
@@ -10758,7 +10758,7 @@
           "games_played": 8,
           "preseason_proj_total": 152.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4431459,
@@ -13966,7 +13966,7 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "CAR",
-          "proj": 14.6,
+          "proj": 14.7,
           "actual": 0.0,
           "season_ppg": 15.7,
           "season_total": 204.3,
@@ -14071,7 +14071,7 @@
           "slot": "BE",
           "pos": "TE",
           "pro": "CLE",
-          "proj": 11.7,
+          "proj": 13.2,
           "actual": 0.0,
           "season_ppg": 12.1,
           "season_total": 156.9,
@@ -18517,7 +18517,7 @@
           "games_played": 13,
           "preseason_proj_total": 324.6,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4567048,
@@ -18585,7 +18585,7 @@
           "slot": "TE",
           "pos": "TE",
           "pro": "DET",
-          "proj": 9.6,
+          "proj": 9.5,
           "actual": 0.0,
           "season_ppg": 10.0,
           "season_total": 130.4,
@@ -18651,21 +18651,6 @@
           "season_total": 186.8,
           "games_played": 13,
           "preseason_proj_total": 284.0,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
-          "player_id": 4685702,
-          "name": "Quinshon Judkins",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "CLE",
-          "proj": 14.1,
-          "actual": 0.0,
-          "season_ppg": 9.8,
-          "season_total": 127.2,
-          "games_played": 13,
-          "preseason_proj_total": 49.6,
           "starter": false,
           "injury": "QUESTIONABLE"
         },
@@ -18743,6 +18728,21 @@
           "preseason_proj_total": 100.5,
           "starter": false,
           "injury": null
+        },
+        {
+          "player_id": 4685702,
+          "name": "Quinshon Judkins",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "CLE",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 9.8,
+          "season_total": 127.2,
+          "games_played": 13,
+          "preseason_proj_total": 49.6,
+          "starter": false,
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4723820,
@@ -21866,7 +21866,7 @@
           "slot": "RB",
           "pos": "RB",
           "pro": "IND",
-          "proj": 20.6,
+          "proj": 20.2,
           "actual": 0.0,
           "season_ppg": 17.6,
           "season_total": 229.0,
@@ -22053,7 +22053,7 @@
           "games_played": 13,
           "preseason_proj_total": 266.7,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 3916387,
@@ -29750,6 +29750,21 @@
           "injury": null
         },
         {
+          "player_id": 4870653,
+          "name": "KC Concepcion",
+          "slot": "WR",
+          "pos": "WR",
+          "pro": "CLE",
+          "proj": 13.6,
+          "actual": 0.0,
+          "season_ppg": 11.2,
+          "season_total": 145.7,
+          "games_played": 13,
+          "preseason_proj_total": 161.3,
+          "starter": true,
+          "injury": null
+        },
+        {
           "player_id": 4258173,
           "name": "Nico Collins",
           "slot": "WR",
@@ -29761,21 +29776,6 @@
           "season_total": 166.8,
           "games_played": 13,
           "preseason_proj_total": 289.1,
-          "starter": true,
-          "injury": null
-        },
-        {
-          "player_id": 4870653,
-          "name": "KC Concepcion",
-          "slot": "WR",
-          "pos": "WR",
-          "pro": "CLE",
-          "proj": 12.1,
-          "actual": 0.0,
-          "season_ppg": 11.2,
-          "season_total": 145.7,
-          "games_played": 13,
-          "preseason_proj_total": 161.3,
           "starter": true,
           "injury": null
         },
@@ -29860,7 +29860,7 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "DET",
-          "proj": 12.3,
+          "proj": 12.2,
           "actual": 0.0,
           "season_ppg": 14.1,
           "season_total": 182.9,
@@ -32130,7 +32130,7 @@
           "games_played": 13,
           "preseason_proj_total": 222.1,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4426385,
@@ -32145,7 +32145,7 @@
           "games_played": 13,
           "preseason_proj_total": 137.0,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4426354,
@@ -32280,7 +32280,7 @@
           "games_played": 8,
           "preseason_proj_total": 84.4,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4372016,
