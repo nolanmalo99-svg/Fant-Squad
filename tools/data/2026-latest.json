@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-17T03:35:22+00:00",
+  "generated_at": "2026-12-17T10:38:34+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -29810,17 +29810,17 @@
           "injury": null
         },
         {
-          "player_id": -16003,
-          "name": "Bears D/ST",
+          "player_id": -16009,
+          "name": "Packers D/ST",
           "slot": "D/ST",
           "pos": "D/ST",
-          "pro": "CHI",
-          "proj": 4.1,
+          "pro": "GB",
+          "proj": 6.9,
           "actual": 0.0,
-          "season_ppg": 5.9,
-          "season_total": 47.0,
-          "games_played": 8,
-          "preseason_proj_total": 90.6,
+          "season_ppg": 4.0,
+          "season_total": 16.0,
+          "games_played": 4,
+          "preseason_proj_total": 100.8,
           "starter": true,
           "injury": null
         },
@@ -29930,17 +29930,17 @@
           "injury": "QUESTIONABLE"
         },
         {
-          "player_id": -16009,
-          "name": "Packers D/ST",
+          "player_id": -16003,
+          "name": "Bears D/ST",
           "slot": "BE",
           "pos": "D/ST",
-          "pro": "GB",
-          "proj": 6.9,
+          "pro": "CHI",
+          "proj": 4.1,
           "actual": 0.0,
-          "season_ppg": 4.0,
-          "season_total": 16.0,
-          "games_played": 4,
-          "preseason_proj_total": 100.8,
+          "season_ppg": 5.9,
+          "season_total": 47.0,
+          "games_played": 8,
+          "preseason_proj_total": 90.6,
           "starter": false,
           "injury": null
         }

@@ -2720,7 +2720,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 0.0,
-          "projected": 119.0,
+          "projected": 121.8,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2786,6 +2786,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
+              "name": "Packers D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "GB",
+              "proj": 6.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
               "name": "Cam Little",
               "slot": "K",
               "pos": "K",
@@ -2793,18 +2802,9 @@ window.MATCHUPS_DATA = {
               "proj": 10.2,
               "actual": 0.0,
               "injury": null
-            },
-            {
-              "name": "Bears D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "CHI",
-              "proj": 4.1,
-              "actual": 0.0,
-              "injury": null
             }
           ],
-          "bench_proj": 70.1,
+          "bench_proj": 67.3,
           "injuries": [
             {
               "name": "Brock Bowers",
@@ -2822,7 +2822,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Mitch Wiese (9-5) at Nolan Malo (10-4). Projected: Mitch Wiese 119.0 - Nolan Malo 135.7. Nolan Malo favored by 16.7.",
+        "blurb": "Mitch Wiese (9-5) at Nolan Malo (10-4). Projected: Mitch Wiese 121.8 - Nolan Malo 135.7. Nolan Malo favored by 13.9.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -2887,7 +2887,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "D/ST",
             "home_proj": 8.9,
-            "away_proj": 4.1,
+            "away_proj": 6.9,
             "edge": "home"
           },
           {
