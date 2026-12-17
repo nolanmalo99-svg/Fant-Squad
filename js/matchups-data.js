@@ -2437,7 +2437,7 @@ window.MATCHUPS_DATA = {
               "pro": "TEN",
               "proj": 19.9,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Vikings D/ST",
@@ -2468,7 +2468,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 55.6,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Tony Pollard",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "TEN",
+              "proj": 19.9,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": true,
@@ -2522,7 +2532,7 @@ window.MATCHUPS_DATA = {
             "pro": "TEN",
             "proj": 19.9,
             "actual": 0.0,
-            "injury": null,
+            "injury": "QUESTIONABLE",
             "owner": "Owen Koslosku"
           },
           {
@@ -2624,7 +2634,7 @@ window.MATCHUPS_DATA = {
               "pro": "BAL",
               "proj": 14.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Javonte Williams",
@@ -2633,7 +2643,7 @@ window.MATCHUPS_DATA = {
               "pro": "DAL",
               "proj": 15.5,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Joe Burrow",
@@ -2684,11 +2694,11 @@ window.MATCHUPS_DATA = {
           "bench_proj": 85.9,
           "injuries": [
             {
-              "name": "Javonte Williams",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "DAL",
-              "proj": 15.5,
+              "name": "Zay Flowers",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "BAL",
+              "proj": 14.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
@@ -2719,7 +2729,7 @@ window.MATCHUPS_DATA = {
               "pro": "LV",
               "proj": 13.4,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Drake London",
@@ -2795,7 +2805,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 70.1,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Brock Bowers",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "LV",
+              "proj": 13.4,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": true,
@@ -3054,7 +3074,7 @@ window.MATCHUPS_DATA = {
               "pro": "GB",
               "proj": 17.7,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Tetairoa McMillan",
@@ -3122,6 +3142,15 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 65.4,
           "injuries": [
+            {
+              "name": "Josh Jacobs",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "GB",
+              "proj": 17.7,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
             {
               "name": "Trevor Lawrence",
               "slot": "QB",
@@ -3194,7 +3223,7 @@ window.MATCHUPS_DATA = {
             "pro": "GB",
             "proj": 17.7,
             "actual": 0.0,
-            "injury": null,
+            "injury": "QUESTIONABLE",
             "owner": "Zach Mensink"
           },
           {
@@ -3434,7 +3463,7 @@ window.MATCHUPS_DATA = {
               "pro": "PIT",
               "proj": 9.9,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Kyle Pitts Sr.",
@@ -3443,11 +3472,30 @@ window.MATCHUPS_DATA = {
               "pro": "ATL",
               "proj": 7.9,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             }
           ],
           "bench_proj": 80.7,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Chris Boswell",
+              "slot": "K",
+              "pos": "K",
+              "pro": "PIT",
+              "proj": 9.9,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Kyle Pitts Sr.",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "ATL",
+              "proj": 7.9,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": true,
