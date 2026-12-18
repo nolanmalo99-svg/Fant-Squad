@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 129.4,
+          "projected": 129.3,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2349,7 +2349,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "SEA",
-              "proj": 9.3,
+              "proj": 9.2,
               "actual": 0.0,
               "injury": null
             },
@@ -2719,8 +2719,17 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 8.6,
-          "projected": 80.9,
+          "projected": 110.4,
           "starters": [
+            {
+              "name": "Jahmyr Gibbs",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "DET",
+              "proj": 22.1,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
             {
               "name": "Omarion Hampton",
               "slot": "RB",
@@ -2729,15 +2738,6 @@ window.MATCHUPS_DATA = {
               "proj": 11.6,
               "actual": 8.6,
               "injury": null
-            },
-            {
-              "name": "Bucky Irving",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "TB",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
             },
             {
               "name": "Tee Higgins",
@@ -2758,11 +2758,11 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Denzel Boston",
+              "name": "DeMario Douglas",
               "slot": "FLEX",
               "pos": "WR",
-              "pro": "CLE",
-              "proj": 0.0,
+              "pro": "NE",
+              "proj": 7.3,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
@@ -2803,23 +2803,23 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 44.4,
+          "bench_proj": 15.0,
           "injuries": [
             {
-              "name": "Bucky Irving",
+              "name": "Jahmyr Gibbs",
               "slot": "RB",
               "pos": "RB",
-              "pro": "TB",
-              "proj": 0.0,
+              "pro": "DET",
+              "proj": 22.1,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
-              "name": "Denzel Boston",
+              "name": "DeMario Douglas",
               "slot": "FLEX",
               "pos": "WR",
-              "pro": "CLE",
-              "proj": 0.0,
+              "pro": "NE",
+              "proj": 7.3,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
@@ -2832,7 +2832,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 119.4,
+          "projected": 103.0,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2877,7 +2877,7 @@ window.MATCHUPS_DATA = {
               "pro": "JAX",
               "proj": 16.4,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Brandon Aubrey",
@@ -2934,7 +2934,7 @@ window.MATCHUPS_DATA = {
               "pro": "JAX",
               "proj": 16.4,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "T.J. Hockenson",
@@ -2952,7 +2952,7 @@ window.MATCHUPS_DATA = {
         "margin": 8.6,
         "winner": "alex raichle",
         "phase": "recap",
-        "blurb": "Final: Zach Mensink 0.0 - alex raichle 8.6. alex raichle won by 8.6. Top scorers for alex raichle: Omarion Hampton (8.6), Bucky Irving (0.0)."
+        "blurb": "Final: Zach Mensink 0.0 - alex raichle 8.6. alex raichle won by 8.6. Top scorers for alex raichle: Omarion Hampton (8.6), Jahmyr Gibbs (0.0)."
       },
       {
         "home": {
@@ -2962,7 +2962,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 50.5,
-          "projected": 135.3,
+          "projected": 136.0,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2987,7 +2987,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "PHI",
-              "proj": 14.1,
+              "proj": 14.7,
               "actual": 0.0,
               "injury": null
             },
@@ -3202,7 +3202,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "LAC",
-              "proj": 12.9,
+              "proj": 12.8,
               "actual": 4.3,
               "injury": null
             },
