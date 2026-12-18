@@ -2372,8 +2372,8 @@ window.MATCHUPS_DATA = {
           "team": "Puka Hawk-Tuah",
           "owner": "Owen Koslosku",
           "record": "8-6",
-          "actual": 10.4,
-          "projected": 130.2,
+          "actual": 13.8,
+          "projected": 126.6,
           "starters": [
             {
               "name": "George Pickens",
@@ -2408,7 +2408,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "SF",
               "proj": 14.1,
-              "actual": 10.4,
+              "actual": 13.8,
               "injury": null
             },
             {
@@ -2472,10 +2472,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 10.4,
+        "margin": 13.8,
         "winner": "Owen Koslosku",
         "phase": "recap",
-        "blurb": "Final: Owen Koslosku 10.4 - Dawson Leer 0.0. Owen Koslosku won by 10.4. Top scorers for Owen Koslosku: George Kittle (10.4), George Pickens (0.0)."
+        "blurb": "Final: Owen Koslosku 13.8 - Dawson Leer 0.0. Owen Koslosku won by 13.8. Top scorers for Owen Koslosku: George Kittle (13.8), George Pickens (0.0)."
       },
       {
         "home": {
@@ -2484,8 +2484,8 @@ window.MATCHUPS_DATA = {
           "team": "Amon-Ra Doggin",
           "owner": "Nolan Malo",
           "record": "10-4",
-          "actual": 18.3,
-          "projected": 137.4,
+          "actual": 23.6,
+          "projected": 136.0,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2538,8 +2538,8 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "SF",
               "proj": 14.4,
-              "actual": 8.3,
-              "injury": null
+              "actual": 15.6,
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Isaiah Likely",
@@ -2556,7 +2556,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "SF",
               "proj": 8.9,
-              "actual": 10.0,
+              "actual": 8.0,
               "injury": null
             },
             {
@@ -2587,6 +2587,15 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 21.9,
               "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Mike Evans",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "SF",
+              "proj": 14.4,
+              "actual": 15.6,
               "injury": "QUESTIONABLE"
             }
           ]
@@ -2697,10 +2706,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 18.3,
+        "margin": 23.6,
         "winner": "Nolan Malo",
         "phase": "recap",
-        "blurb": "Final: Mitch Wiese 0.0 - Nolan Malo 18.3. Nolan Malo won by 18.3. Top scorers for Nolan Malo: 49ers D/ST (10.0), Mike Evans (8.3)."
+        "blurb": "Final: Mitch Wiese 0.0 - Nolan Malo 23.6. Nolan Malo won by 23.6. Top scorers for Nolan Malo: Mike Evans (15.6), 49ers D/ST (8.0)."
       },
       {
         "home": {
@@ -2709,8 +2718,8 @@ window.MATCHUPS_DATA = {
           "team": "Double D Kupps",
           "owner": "alex raichle",
           "record": "7-7",
-          "actual": 2.1,
-          "projected": 80.2,
+          "actual": 8.6,
+          "projected": 80.9,
           "starters": [
             {
               "name": "Omarion Hampton",
@@ -2718,7 +2727,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "LAC",
               "proj": 11.6,
-              "actual": 2.1,
+              "actual": 8.6,
               "injury": null
             },
             {
@@ -2940,10 +2949,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 2.1,
+        "margin": 8.6,
         "winner": "alex raichle",
         "phase": "recap",
-        "blurb": "Final: Zach Mensink 0.0 - alex raichle 2.1. alex raichle won by 2.1. Top scorers for alex raichle: Omarion Hampton (2.1), Bucky Irving (0.0)."
+        "blurb": "Final: Zach Mensink 0.0 - alex raichle 8.6. alex raichle won by 8.6. Top scorers for alex raichle: Omarion Hampton (8.6), Bucky Irving (0.0)."
       },
       {
         "home": {
@@ -2952,8 +2961,8 @@ window.MATCHUPS_DATA = {
           "team": "Give CMC the ball",
           "owner": "Noah Budach",
           "record": "6-8",
-          "actual": 38.4,
-          "projected": 145.4,
+          "actual": 50.5,
+          "projected": 135.3,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2961,7 +2970,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "SF",
               "proj": 21.4,
-              "actual": 24.0,
+              "actual": 28.2,
               "injury": null
             },
             {
@@ -3015,7 +3024,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "SF",
               "proj": 22.9,
-              "actual": 14.4,
+              "actual": 22.3,
               "injury": null
             },
             {
@@ -3155,10 +3164,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 38.4,
+        "margin": 50.5,
         "winner": "Noah Budach",
         "phase": "recap",
-        "blurb": "Final: spencer glynn 0.0 - Noah Budach 38.4. Noah Budach won by 38.4. Top scorers for Noah Budach: Christian McCaffrey (24.0), Brock Purdy (14.4)."
+        "blurb": "Final: spencer glynn 0.0 - Noah Budach 50.5. Noah Budach won by 50.5. Top scorers for Noah Budach: Christian McCaffrey (28.2), Brock Purdy (22.3)."
       },
       {
         "home": {
@@ -3167,8 +3176,8 @@ window.MATCHUPS_DATA = {
           "team": "Derrick Me Softly",
           "owner": "Andy Jensen",
           "record": "5-9",
-          "actual": 1.5,
-          "projected": 105.7,
+          "actual": 7.6,
+          "projected": 97.3,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3194,7 +3203,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "LAC",
               "proj": 12.9,
-              "actual": 0.0,
+              "actual": 4.3,
               "injury": null
             },
             {
@@ -3221,7 +3230,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "SF",
               "proj": 7.5,
-              "actual": 1.5,
+              "actual": 3.3,
               "injury": null
             },
             {
@@ -3261,8 +3270,8 @@ window.MATCHUPS_DATA = {
           "team": "Cee Deez Ballz",
           "owner": "Brady Schuster",
           "record": "4-10",
-          "actual": 5.7,
-          "projected": 101.5,
+          "actual": 9.5,
+          "projected": 98.2,
           "starters": [
             {
               "name": "Chase Brown",
@@ -3315,8 +3324,8 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "SF",
               "proj": 14.3,
-              "actual": 5.7,
-              "injury": null
+              "actual": 9.5,
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Will Reichard",
@@ -3356,15 +3365,24 @@ window.MATCHUPS_DATA = {
               "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT"
+            },
+            {
+              "name": "Deebo Samuel Sr.",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "SF",
+              "proj": 14.3,
+              "actual": 9.5,
+              "injury": "QUESTIONABLE"
             }
           ]
         },
         "played": true,
         "playoff": true,
-        "margin": 4.2,
+        "margin": 1.9,
         "winner": "Brady Schuster",
         "phase": "recap",
-        "blurb": "Final: Brady Schuster 5.7 - Andy Jensen 1.5. Brady Schuster won by 4.2. Top scorers for Brady Schuster: Deebo Samuel Sr. (5.7), Chase Brown (0.0)."
+        "blurb": "Final: Brady Schuster 9.5 - Andy Jensen 7.6. Brady Schuster won by 1.9. Top scorers for Brady Schuster: Deebo Samuel Sr. (9.5), Chase Brown (0.0)."
       }
     ]
   }
