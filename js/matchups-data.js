@@ -2373,7 +2373,7 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 13.8,
-          "projected": 126.5,
+          "projected": 126.4,
           "starters": [
             {
               "name": "George Pickens",
@@ -2434,7 +2434,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "MIN",
-              "proj": 4.9,
+              "proj": 5.0,
               "actual": 0.0,
               "injury": null
             },
@@ -2452,7 +2452,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "NYG",
-              "proj": 13.7,
+              "proj": 13.6,
               "actual": 0.0,
               "injury": null
             }
@@ -2492,7 +2492,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "DET",
-              "proj": 17.5,
+              "proj": 17.6,
               "actual": 0.0,
               "injury": null
             },
@@ -2546,7 +2546,7 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "NYG",
-              "proj": 12.5,
+              "proj": 12.4,
               "actual": 0.0,
               "injury": null
             },
@@ -2673,7 +2673,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 67.1,
+          "bench_proj": 67.0,
           "injuries": []
         },
         "played": true,
@@ -2691,14 +2691,14 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 8.6,
-          "projected": 110.3,
+          "projected": 111.3,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
               "slot": "RB",
               "pos": "RB",
               "pro": "DET",
-              "proj": 22.1,
+              "proj": 23.1,
               "actual": 0.0,
               "injury": null
             },
@@ -2865,7 +2865,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "BAL",
-              "proj": 8.1,
+              "proj": 8.2,
               "actual": 0.0,
               "injury": null
             },
@@ -3201,7 +3201,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "IND",
-              "proj": 20.2,
+              "proj": 20.1,
               "actual": 0.0,
               "injury": null
             }
@@ -3295,7 +3295,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "LAR",
-              "proj": 5.3,
+              "proj": 5.4,
               "actual": 0.0,
               "injury": null
             }
