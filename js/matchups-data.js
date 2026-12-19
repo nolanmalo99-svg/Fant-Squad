@@ -3010,7 +3010,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 0.0,
-          "projected": 136.3,
+          "projected": 139.7,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3031,15 +3031,6 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Caleb Williams",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "CHI",
-              "proj": 16.6,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
               "name": "Chuba Hubbard",
               "slot": "RB",
               "pos": "RB",
@@ -3054,6 +3045,15 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "PIT",
               "proj": 7.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jordan Love",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "GB",
+              "proj": 20.0,
               "actual": 0.0,
               "injury": null
             },
@@ -3094,7 +3094,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 78.6,
+          "bench_proj": 75.2,
           "injuries": [
             {
               "name": "Chris Boswell",
