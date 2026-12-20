@@ -2278,8 +2278,8 @@ window.MATCHUPS_DATA = {
           "team": "This Just In",
           "owner": "Dawson Leer",
           "record": "10-4",
-          "actual": 10.3,
-          "projected": 125.7,
+          "actual": 27.2,
+          "projected": 135.0,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2305,7 +2305,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "CHI",
               "proj": 12.4,
-              "actual": 4.3,
+              "actual": 21.2,
               "injury": null
             },
             {
@@ -2472,10 +2472,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 11.2,
-        "winner": "Owen Koslosku",
+        "margin": 5.7,
+        "winner": "Dawson Leer",
         "phase": "recap",
-        "blurb": "Final: Owen Koslosku 21.5 - Dawson Leer 10.3. Owen Koslosku won by 11.2. Top scorers for Owen Koslosku: George Kittle (13.8), Zach Charbonnet (7.7)."
+        "blurb": "Final: Owen Koslosku 21.5 - Dawson Leer 27.2. Dawson Leer won by 5.7. Top scorers for Dawson Leer: Luther Burden III (21.2), Seahawks D/ST (6.0)."
       },
       {
         "home": {
@@ -2484,8 +2484,8 @@ window.MATCHUPS_DATA = {
           "team": "Amon-Ra Doggin",
           "owner": "Nolan Malo",
           "record": "10-4",
-          "actual": 26.3,
-          "projected": 131.8,
+          "actual": 35.1,
+          "projected": 129.6,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2502,7 +2502,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "BUF",
               "proj": 17.8,
-              "actual": 2.7,
+              "actual": 11.5,
               "injury": null
             },
             {
@@ -2588,8 +2588,8 @@ window.MATCHUPS_DATA = {
           "team": "Cream in my Jeantys",
           "owner": "Mitch Wiese",
           "record": "9-5",
-          "actual": 10.5,
-          "projected": 124.2,
+          "actual": 32.3,
+          "projected": 133.0,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2624,7 +2624,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "BUF",
               "proj": 21.1,
-              "actual": 10.5,
+              "actual": 32.3,
               "injury": null
             },
             {
@@ -2678,10 +2678,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 15.8,
+        "margin": 2.8,
         "winner": "Nolan Malo",
         "phase": "recap",
-        "blurb": "Final: Mitch Wiese 10.5 - Nolan Malo 26.3. Nolan Malo won by 15.8. Top scorers for Nolan Malo: Mike Evans (15.6), 49ers D/ST (8.0)."
+        "blurb": "Final: Mitch Wiese 32.3 - Nolan Malo 35.1. Nolan Malo won by 2.8. Top scorers for Nolan Malo: Mike Evans (15.6), James Cook III (11.5)."
       },
       {
         "home": {
@@ -2691,7 +2691,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 10.2,
-          "projected": 109.8,
+          "projected": 105.0,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2794,8 +2794,8 @@ window.MATCHUPS_DATA = {
           "team": "Christian Mingle",
           "owner": "Zach Mensink",
           "record": "6-8",
-          "actual": 39.4,
-          "projected": 116.3,
+          "actual": 46.8,
+          "projected": 115.7,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2830,7 +2830,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "BUF",
               "proj": 13.0,
-              "actual": 21.9,
+              "actual": 29.3,
               "injury": null
             },
             {
@@ -2903,10 +2903,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 29.2,
+        "margin": 36.6,
         "winner": "Zach Mensink",
         "phase": "recap",
-        "blurb": "Final: Zach Mensink 39.4 - alex raichle 10.2. Zach Mensink won by 29.2. Top scorers for Zach Mensink: DJ Moore (21.9), Jaxon Smith-Njigba (17.5)."
+        "blurb": "Final: Zach Mensink 46.8 - alex raichle 10.2. Zach Mensink won by 36.6. Top scorers for Zach Mensink: DJ Moore (29.3), Jaxon Smith-Njigba (17.5)."
       },
       {
         "home": {
@@ -2915,8 +2915,8 @@ window.MATCHUPS_DATA = {
           "team": "Give CMC the ball",
           "owner": "Noah Budach",
           "record": "6-8",
-          "actual": 88.4,
-          "projected": 150.5,
+          "actual": 98.5,
+          "projected": 146.8,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2951,7 +2951,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "CHI",
               "proj": 12.8,
-              "actual": 6.7,
+              "actual": 15.2,
               "injury": null
             },
             {
@@ -2969,7 +2969,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "CHI",
               "proj": 9.6,
-              "actual": 11.3,
+              "actual": 12.9,
               "injury": null
             },
             {
@@ -3109,10 +3109,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 88.4,
+        "margin": 98.5,
         "winner": "Noah Budach",
         "phase": "recap",
-        "blurb": "Final: spencer glynn 0.0 - Noah Budach 88.4. Noah Budach won by 88.4. Top scorers for Noah Budach: Christian McCaffrey (28.2), Brock Purdy (22.3)."
+        "blurb": "Final: spencer glynn 0.0 - Noah Budach 98.5. Noah Budach won by 98.5. Top scorers for Noah Budach: Christian McCaffrey (28.2), Brock Purdy (22.3)."
       },
       {
         "home": {
