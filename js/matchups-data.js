@@ -2457,7 +2457,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 65.0,
+          "bench_proj": 55.3,
           "injuries": [
             {
               "name": "Zach Charbonnet",
@@ -2569,7 +2569,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 76.0,
+          "bench_proj": 75.9,
           "injuries": [
             {
               "name": "Mike Evans",
@@ -2589,7 +2589,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 32.3,
-          "projected": 133.0,
+          "projected": 133.1,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2659,7 +2659,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "GB",
-              "proj": 6.9,
+              "proj": 7.1,
               "actual": 0.0,
               "injury": null
             },
@@ -2916,7 +2916,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 98.5,
-          "projected": 146.8,
+          "projected": 146.7,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2995,7 +2995,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "TB",
-              "proj": 7.9,
+              "proj": 7.8,
               "actual": 0.0,
               "injury": null
             }
@@ -3082,7 +3082,7 @@ window.MATCHUPS_DATA = {
               "pro": "PIT",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Kyle Pitts Sr.",
@@ -3103,7 +3103,7 @@ window.MATCHUPS_DATA = {
               "pro": "PIT",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             }
           ]
         },

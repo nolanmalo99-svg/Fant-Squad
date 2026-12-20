@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-20T09:46:50+00:00",
+  "generated_at": "2026-12-20T16:22:40+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -7333,7 +7333,7 @@
           "games_played": 13,
           "preseason_proj_total": 138.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4431611,
@@ -10736,7 +10736,7 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "MIA",
-          "proj": 10.9,
+          "proj": 10.8,
           "actual": 0.0,
           "season_ppg": 8.9,
           "season_total": 71.6,
@@ -26727,7 +26727,7 @@
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "TB",
-          "proj": 7.9,
+          "proj": 7.8,
           "actual": 0.0,
           "season_ppg": 8.0,
           "season_total": 24.0,
@@ -29815,7 +29815,7 @@
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "GB",
-          "proj": 6.9,
+          "proj": 7.1,
           "actual": 0.0,
           "season_ppg": 4.0,
           "season_total": 16.0,
@@ -32253,21 +32253,6 @@
           "injury": null
         },
         {
-          "player_id": 4711533,
-          "name": "Ollie Gordon II",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "MIA",
-          "proj": 13.6,
-          "actual": 0.0,
-          "season_ppg": 11.2,
-          "season_total": 112.5,
-          "games_played": 10,
-          "preseason_proj_total": 84.3,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
           "player_id": 4597500,
           "name": "Adonai Mitchell",
           "slot": "BE",
@@ -32318,7 +32303,7 @@
           "slot": "BE",
           "pos": "RB",
           "pro": "MIA",
-          "proj": 4.2,
+          "proj": 8.1,
           "actual": 0.0,
           "season_ppg": 14.7,
           "season_total": 14.7,
@@ -32341,6 +32326,21 @@
           "preseason_proj_total": 213.4,
           "starter": false,
           "injury": "INJURY_RESERVE"
+        },
+        {
+          "player_id": 4711533,
+          "name": "Ollie Gordon II",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "MIA",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 11.2,
+          "season_total": 112.5,
+          "games_played": 10,
+          "preseason_proj_total": 84.3,
+          "starter": false,
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4426515,
