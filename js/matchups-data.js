@@ -2278,8 +2278,8 @@ window.MATCHUPS_DATA = {
           "team": "This Just In",
           "owner": "Dawson Leer",
           "record": "10-4",
-          "actual": 35.0,
-          "projected": 111.6,
+          "actual": 54.4,
+          "projected": 110.1,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2287,7 +2287,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "MIN",
               "proj": 20.3,
-              "actual": 0.0,
+              "actual": 9.4,
               "injury": null
             },
             {
@@ -2314,7 +2314,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "DET",
               "proj": 9.5,
-              "actual": 0.0,
+              "actual": 2.7,
               "injury": null
             },
             {
@@ -2359,7 +2359,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "DEN",
               "proj": 12.1,
-              "actual": 4.4,
+              "actual": 11.7,
               "injury": null
             }
           ],
@@ -2372,8 +2372,8 @@ window.MATCHUPS_DATA = {
           "team": "Puka Hawk-Tuah",
           "owner": "Owen Koslosku",
           "record": "8-6",
-          "actual": 96.9,
-          "projected": 123.4,
+          "actual": 120.6,
+          "projected": 120.1,
           "starters": [
             {
               "name": "George Pickens",
@@ -2381,7 +2381,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "DAL",
               "proj": 14.1,
-              "actual": 4.9,
+              "actual": 14.0,
               "injury": null
             },
             {
@@ -2390,7 +2390,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "NYJ",
               "proj": 13.8,
-              "actual": 7.3,
+              "actual": 5.9,
               "injury": null
             },
             {
@@ -2399,7 +2399,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "DAL",
               "proj": 16.2,
-              "actual": 18.0,
+              "actual": 28.0,
               "injury": null
             },
             {
@@ -2435,7 +2435,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "MIN",
               "proj": 4.9,
-              "actual": 0.0,
+              "actual": 6.0,
               "injury": null
             },
             {
@@ -2472,10 +2472,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 61.9,
+        "margin": 66.2,
         "winner": "Owen Koslosku",
         "phase": "recap",
-        "blurb": "Final: Owen Koslosku 96.9 - Dawson Leer 35.0. Owen Koslosku won by 61.9. Top scorers for Owen Koslosku: Malik Nabers (21.4), Dak Prescott (18.0)."
+        "blurb": "Final: Owen Koslosku 120.6 - Dawson Leer 54.4. Owen Koslosku won by 66.2. Top scorers for Owen Koslosku: Dak Prescott (28.0), Malik Nabers (21.4)."
       },
       {
         "home": {
@@ -2484,8 +2484,8 @@ window.MATCHUPS_DATA = {
           "team": "Amon-Ra Doggin",
           "owner": "Nolan Malo",
           "record": "10-4",
-          "actual": 76.8,
-          "projected": 108.2,
+          "actual": 90.6,
+          "projected": 99.4,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2493,7 +2493,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "DET",
               "proj": 17.6,
-              "actual": 0.0,
+              "actual": 6.4,
               "injury": null
             },
             {
@@ -2520,7 +2520,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "DAL",
               "proj": 15.5,
-              "actual": 6.4,
+              "actual": 9.8,
               "injury": null
             },
             {
@@ -2565,7 +2565,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "NYJ",
               "proj": 13.2,
-              "actual": 5.0,
+              "actual": 9.0,
               "injury": null
             }
           ],
@@ -2588,8 +2588,8 @@ window.MATCHUPS_DATA = {
           "team": "Cream in my Jeantys",
           "owner": "Mitch Wiese",
           "record": "9-5",
-          "actual": 106.9,
-          "projected": 121.2,
+          "actual": 116.0,
+          "projected": 116.0,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2597,7 +2597,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "LV",
               "proj": 13.4,
-              "actual": 13.0,
+              "actual": 20.0,
               "injury": null
             },
             {
@@ -2633,7 +2633,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "LV",
               "proj": 15.1,
-              "actual": 20.4,
+              "actual": 22.5,
               "injury": null
             },
             {
@@ -2688,10 +2688,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 30.1,
+        "margin": 25.4,
         "winner": "Mitch Wiese",
         "phase": "recap",
-        "blurb": "Final: Mitch Wiese 106.9 - Nolan Malo 76.8. Mitch Wiese won by 30.1. Top scorers for Mitch Wiese: Josh Allen (32.3), Ashton Jeanty (20.4)."
+        "blurb": "Final: Mitch Wiese 116.0 - Nolan Malo 90.6. Mitch Wiese won by 25.4. Top scorers for Mitch Wiese: Josh Allen (32.3), Ashton Jeanty (22.5)."
       },
       {
         "home": {
@@ -2700,8 +2700,8 @@ window.MATCHUPS_DATA = {
           "team": "Double D Kupps",
           "owner": "alex raichle",
           "record": "7-7",
-          "actual": 80.8,
-          "projected": 119.6,
+          "actual": 97.9,
+          "projected": 121.0,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2709,7 +2709,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "DET",
               "proj": 22.9,
-              "actual": 0.0,
+              "actual": 13.1,
               "injury": null
             },
             {
@@ -2754,7 +2754,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "DET",
               "proj": 8.6,
-              "actual": 0.0,
+              "actual": 4.0,
               "injury": null
             },
             {
@@ -2804,8 +2804,8 @@ window.MATCHUPS_DATA = {
           "team": "Christian Mingle",
           "owner": "Zach Mensink",
           "record": "6-8",
-          "actual": 115.4,
-          "projected": 133.9,
+          "actual": 125.6,
+          "projected": 131.4,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2858,7 +2858,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "DAL",
               "proj": 9.0,
-              "actual": 1.0,
+              "actual": 6.0,
               "injury": null
             },
             {
@@ -2867,8 +2867,8 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "MIN",
               "proj": 11.7,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "actual": 3.2,
+              "injury": null
             },
             {
               "name": "Justice Hill",
@@ -2885,7 +2885,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "DEN",
               "proj": 7.6,
-              "actual": 3.0,
+              "actual": 5.0,
               "injury": null
             }
           ],
@@ -2908,24 +2908,15 @@ window.MATCHUPS_DATA = {
               "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT"
-            },
-            {
-              "name": "T.J. Hockenson",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "MIN",
-              "proj": 11.7,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
             }
           ]
         },
         "played": true,
         "playoff": true,
-        "margin": 34.6,
+        "margin": 27.7,
         "winner": "Zach Mensink",
         "phase": "recap",
-        "blurb": "Final: Zach Mensink 115.4 - alex raichle 80.8. Zach Mensink won by 34.6. Top scorers for Zach Mensink: Tetairoa McMillan (34.1), DJ Moore (29.3)."
+        "blurb": "Final: Zach Mensink 125.6 - alex raichle 97.9. Zach Mensink won by 27.7. Top scorers for Zach Mensink: Tetairoa McMillan (34.1), DJ Moore (29.3)."
       },
       {
         "home": {
@@ -2934,8 +2925,8 @@ window.MATCHUPS_DATA = {
           "team": "Give CMC the ball",
           "owner": "Noah Budach",
           "record": "6-8",
-          "actual": 126.8,
-          "projected": 133.8,
+          "actual": 131.7,
+          "projected": 131.7,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2952,7 +2943,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "ARI",
               "proj": 15.2,
-              "actual": 8.2,
+              "actual": 13.1,
               "injury": null
             },
             {
@@ -3038,8 +3029,8 @@ window.MATCHUPS_DATA = {
           "team": "Hubbard's Cupboard of Sadness",
           "owner": "spencer glynn",
           "record": "5-9",
-          "actual": 143.4,
-          "projected": 168.4,
+          "actual": 167.2,
+          "projected": 167.2,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3056,7 +3047,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "NYJ",
               "proj": 13.3,
-              "actual": 8.5,
+              "actual": 17.7,
               "injury": null
             },
             {
@@ -3092,7 +3083,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "LAR",
               "proj": 19.5,
-              "actual": 14.0,
+              "actual": 23.4,
               "injury": null
             },
             {
@@ -3101,7 +3092,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "DEN",
               "proj": 18.3,
-              "actual": 13.0,
+              "actual": 18.2,
               "injury": null
             },
             {
@@ -3138,10 +3129,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 16.6,
+        "margin": 35.5,
         "winner": "spencer glynn",
         "phase": "recap",
-        "blurb": "Final: spencer glynn 143.4 - Noah Budach 126.8. spencer glynn won by 16.6. Top scorers for spencer glynn: Ja'Marr Chase (27.1), Jordan Love (27.1)."
+        "blurb": "Final: spencer glynn 167.2 - Noah Budach 131.7. spencer glynn won by 35.5. Top scorers for spencer glynn: Ja'Marr Chase (27.1), Jordan Love (27.1)."
       },
       {
         "home": {
@@ -3254,8 +3245,8 @@ window.MATCHUPS_DATA = {
           "team": "Cee Deez Ballz",
           "owner": "Brady Schuster",
           "record": "4-10",
-          "actual": 83.3,
-          "projected": 92.7,
+          "actual": 88.3,
+          "projected": 93.4,
           "starters": [
             {
               "name": "Chase Brown",
@@ -3317,7 +3308,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "MIN",
               "proj": 10.2,
-              "actual": 0.0,
+              "actual": 5.0,
               "injury": null
             },
             {
@@ -3372,10 +3363,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 10.7,
+        "margin": 15.7,
         "winner": "Brady Schuster",
         "phase": "recap",
-        "blurb": "Final: Brady Schuster 83.3 - Andy Jensen 72.6. Brady Schuster won by 10.7. Top scorers for Brady Schuster: Chris Olave (19.4), Cam Skattebo (19.2)."
+        "blurb": "Final: Brady Schuster 88.3 - Andy Jensen 72.6. Brady Schuster won by 15.7. Top scorers for Brady Schuster: Chris Olave (19.4), Cam Skattebo (19.2)."
       }
     ]
   }
