@@ -2278,8 +2278,8 @@ window.MATCHUPS_DATA = {
           "team": "This Just In",
           "owner": "Dawson Leer",
           "record": "10-4",
-          "actual": 54.4,
-          "projected": 110.1,
+          "actual": 68.0,
+          "projected": 108.7,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2287,7 +2287,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "MIN",
               "proj": 20.3,
-              "actual": 9.4,
+              "actual": 19.4,
               "injury": null
             },
             {
@@ -2314,7 +2314,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "DET",
               "proj": 9.5,
-              "actual": 2.7,
+              "actual": 6.3,
               "injury": null
             },
             {
@@ -2372,8 +2372,8 @@ window.MATCHUPS_DATA = {
           "team": "Puka Hawk-Tuah",
           "owner": "Owen Koslosku",
           "record": "8-6",
-          "actual": 120.6,
-          "projected": 120.1,
+          "actual": 117.6,
+          "projected": 117.6,
           "starters": [
             {
               "name": "George Pickens",
@@ -2435,7 +2435,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "MIN",
               "proj": 4.9,
-              "actual": 6.0,
+              "actual": 3.0,
               "injury": null
             },
             {
@@ -2472,10 +2472,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 66.2,
+        "margin": 49.6,
         "winner": "Owen Koslosku",
         "phase": "recap",
-        "blurb": "Final: Owen Koslosku 120.6 - Dawson Leer 54.4. Owen Koslosku won by 66.2. Top scorers for Owen Koslosku: Dak Prescott (28.0), Malik Nabers (21.4)."
+        "blurb": "Final: Owen Koslosku 117.6 - Dawson Leer 68.0. Owen Koslosku won by 49.6. Top scorers for Owen Koslosku: Dak Prescott (28.0), Malik Nabers (21.4)."
       },
       {
         "home": {
@@ -2485,7 +2485,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 99.4,
+          "projected": 90.6,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2494,7 +2494,7 @@ window.MATCHUPS_DATA = {
               "pro": "DET",
               "proj": 17.6,
               "actual": 6.4,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "James Cook III",
@@ -2571,6 +2571,15 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 76.0,
           "injuries": [
+            {
+              "name": "Amon-Ra St. Brown",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "DET",
+              "proj": 17.6,
+              "actual": 6.4,
+              "injury": "QUESTIONABLE"
+            },
             {
               "name": "Mike Evans",
               "slot": "WR",
@@ -2700,8 +2709,8 @@ window.MATCHUPS_DATA = {
           "team": "Double D Kupps",
           "owner": "alex raichle",
           "record": "7-7",
-          "actual": 97.9,
-          "projected": 121.0,
+          "actual": 122.0,
+          "projected": 129.3,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2709,7 +2718,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "DET",
               "proj": 22.9,
-              "actual": 13.1,
+              "actual": 30.2,
               "injury": null
             },
             {
@@ -2754,7 +2763,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "DET",
               "proj": 8.6,
-              "actual": 4.0,
+              "actual": 11.0,
               "injury": null
             },
             {
@@ -2804,8 +2813,8 @@ window.MATCHUPS_DATA = {
           "team": "Christian Mingle",
           "owner": "Zach Mensink",
           "record": "6-8",
-          "actual": 125.6,
-          "projected": 131.4,
+          "actual": 137.6,
+          "projected": 137.6,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2867,7 +2876,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "MIN",
               "proj": 11.7,
-              "actual": 3.2,
+              "actual": 15.2,
               "injury": null
             },
             {
@@ -2913,10 +2922,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 27.7,
+        "margin": 15.6,
         "winner": "Zach Mensink",
         "phase": "recap",
-        "blurb": "Final: Zach Mensink 125.6 - alex raichle 97.9. Zach Mensink won by 27.7. Top scorers for Zach Mensink: Tetairoa McMillan (34.1), DJ Moore (29.3)."
+        "blurb": "Final: Zach Mensink 137.6 - alex raichle 122.0. Zach Mensink won by 15.6. Top scorers for Zach Mensink: Tetairoa McMillan (34.1), DJ Moore (29.3)."
       },
       {
         "home": {
@@ -3245,8 +3254,8 @@ window.MATCHUPS_DATA = {
           "team": "Cee Deez Ballz",
           "owner": "Brady Schuster",
           "record": "4-10",
-          "actual": 88.3,
-          "projected": 93.4,
+          "actual": 90.3,
+          "projected": 90.3,
           "starters": [
             {
               "name": "Chase Brown",
@@ -3308,7 +3317,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "MIN",
               "proj": 10.2,
-              "actual": 5.0,
+              "actual": 7.0,
               "injury": null
             },
             {
@@ -3363,10 +3372,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 15.7,
+        "margin": 17.7,
         "winner": "Brady Schuster",
         "phase": "recap",
-        "blurb": "Final: Brady Schuster 88.3 - Andy Jensen 72.6. Brady Schuster won by 15.7. Top scorers for Brady Schuster: Chris Olave (19.4), Cam Skattebo (19.2)."
+        "blurb": "Final: Brady Schuster 90.3 - Andy Jensen 72.6. Brady Schuster won by 17.7. Top scorers for Brady Schuster: Chris Olave (19.4), Cam Skattebo (19.2)."
       }
     ]
   }
