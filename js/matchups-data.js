@@ -2278,8 +2278,8 @@ window.MATCHUPS_DATA = {
           "team": "This Just In",
           "owner": "Dawson Leer",
           "record": "10-4",
-          "actual": 68.0,
-          "projected": 108.7,
+          "actual": 98.9,
+          "projected": 98.9,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2296,7 +2296,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "KC",
               "proj": 22.6,
-              "actual": 0.0,
+              "actual": 24.8,
               "injury": null
             },
             {
@@ -2323,7 +2323,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "KC",
               "proj": 18.2,
-              "actual": 0.0,
+              "actual": 6.1,
               "injury": null
             },
             {
@@ -2472,10 +2472,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 49.6,
+        "margin": 18.7,
         "winner": "Owen Koslosku",
         "phase": "recap",
-        "blurb": "Final: Owen Koslosku 117.6 - Dawson Leer 68.0. Owen Koslosku won by 49.6. Top scorers for Owen Koslosku: Dak Prescott (28.0), Malik Nabers (21.4)."
+        "blurb": "Final: Owen Koslosku 117.6 - Dawson Leer 98.9. Owen Koslosku won by 18.7. Top scorers for Owen Koslosku: Dak Prescott (28.0), Malik Nabers (21.4)."
       },
       {
         "home": {
@@ -2709,8 +2709,8 @@ window.MATCHUPS_DATA = {
           "team": "Double D Kupps",
           "owner": "alex raichle",
           "record": "7-7",
-          "actual": 122.0,
-          "projected": 129.3,
+          "actual": 126.5,
+          "projected": 126.5,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2754,8 +2754,8 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "NE",
               "proj": 7.3,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "actual": 4.5,
+              "injury": null
             },
             {
               "name": "Jake Bates",
@@ -2795,17 +2795,7 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 26.7,
-          "injuries": [
-            {
-              "name": "DeMario Douglas",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "NE",
-              "proj": 7.3,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "away": {
           "teamId": 5,
@@ -2922,10 +2912,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 15.6,
+        "margin": 11.1,
         "winner": "Zach Mensink",
         "phase": "recap",
-        "blurb": "Final: Zach Mensink 137.6 - alex raichle 122.0. Zach Mensink won by 15.6. Top scorers for Zach Mensink: Tetairoa McMillan (34.1), DJ Moore (29.3)."
+        "blurb": "Final: Zach Mensink 137.6 - alex raichle 126.5. Zach Mensink won by 11.1. Top scorers for Zach Mensink: Tetairoa McMillan (34.1), DJ Moore (29.3)."
       },
       {
         "home": {
@@ -2962,7 +2952,7 @@ window.MATCHUPS_DATA = {
               "pro": "PHI",
               "proj": 14.7,
               "actual": 19.9,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Rome Odunze",
@@ -3021,6 +3011,15 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 48.5,
           "injuries": [
+            {
+              "name": "DeVonta Smith",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "PHI",
+              "proj": 14.7,
+              "actual": 19.9,
+              "injury": "QUESTIONABLE"
+            },
             {
               "name": "Carnell Tate",
               "slot": "WR",
@@ -3150,8 +3149,8 @@ window.MATCHUPS_DATA = {
           "team": "Derrick Me Softly",
           "owner": "Andy Jensen",
           "record": "5-9",
-          "actual": 72.6,
-          "projected": 92.5,
+          "actual": 89.8,
+          "projected": 89.8,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3186,7 +3185,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "KC",
               "proj": 11.6,
-              "actual": 0.0,
+              "actual": 11.2,
               "injury": null
             },
             {
@@ -3213,7 +3212,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "KC",
               "proj": 8.3,
-              "actual": 0.0,
+              "actual": 6.0,
               "injury": null
             },
             {
@@ -3372,10 +3371,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 17.7,
+        "margin": 0.5,
         "winner": "Brady Schuster",
         "phase": "recap",
-        "blurb": "Final: Brady Schuster 90.3 - Andy Jensen 72.6. Brady Schuster won by 17.7. Top scorers for Brady Schuster: Chris Olave (19.4), Cam Skattebo (19.2)."
+        "blurb": "Final: Brady Schuster 90.3 - Andy Jensen 89.8. Brady Schuster won by 0.5. Top scorers for Brady Schuster: Chris Olave (19.4), Cam Skattebo (19.2)."
       }
     ]
   }

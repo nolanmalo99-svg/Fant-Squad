@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-21T20:28:38+00:00",
+  "generated_at": "2026-12-22T04:27:01+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -597,13 +597,13 @@
           "pos": "WR",
           "pro": "NE",
           "proj": 7.3,
-          "actual": 0.0,
+          "actual": 4.5,
           "season_ppg": 10.3,
           "season_total": 82.8,
           "games_played": 8,
           "preseason_proj_total": 141.7,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": -16030,
@@ -678,7 +678,7 @@
           "games_played": 13,
           "preseason_proj_total": 0.0,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4596448,
@@ -4007,7 +4007,7 @@
           "pos": "RB",
           "pro": "NE",
           "proj": 13.6,
-          "actual": 0.0,
+          "actual": 16.4,
           "season_ppg": 13.9,
           "season_total": 180.3,
           "games_played": 13,
@@ -4082,7 +4082,7 @@
           "pos": "WR",
           "pro": "NE",
           "proj": 7.8,
-          "actual": 0.0,
+          "actual": 8.2,
           "season_ppg": 8.7,
           "season_total": 34.6,
           "games_played": 4,
@@ -14087,7 +14087,7 @@
           "pos": "WR",
           "pro": "KC",
           "proj": 9.7,
-          "actual": 0.0,
+          "actual": 1.6,
           "season_ppg": 8.8,
           "season_total": 122.9,
           "games_played": 14,
@@ -18511,7 +18511,7 @@
           "pos": "QB",
           "pro": "KC",
           "proj": 18.2,
-          "actual": 0.0,
+          "actual": 6.1,
           "season_ppg": 18.0,
           "season_total": 234.6,
           "games_played": 13,
@@ -18526,7 +18526,7 @@
           "pos": "RB",
           "pro": "KC",
           "proj": 22.6,
-          "actual": 0.0,
+          "actual": 24.8,
           "season_ppg": 17.4,
           "season_total": 225.9,
           "games_played": 13,
@@ -18706,7 +18706,7 @@
           "pos": "WR",
           "pro": "KC",
           "proj": 9.6,
-          "actual": 0.0,
+          "actual": 2.7,
           "season_ppg": 8.4,
           "season_total": 109.3,
           "games_played": 13,
@@ -18721,7 +18721,7 @@
           "pos": "RB",
           "pro": "KC",
           "proj": 6.1,
-          "actual": 0.0,
+          "actual": 1.9,
           "season_ppg": 17.1,
           "season_total": 85.4,
           "games_played": 5,
@@ -21927,7 +21927,7 @@
           "pos": "TE",
           "pro": "KC",
           "proj": 11.6,
-          "actual": 0.0,
+          "actual": 11.2,
           "season_ppg": 13.1,
           "season_total": 170.2,
           "games_played": 13,
@@ -21957,7 +21957,7 @@
           "pos": "D/ST",
           "pro": "KC",
           "proj": 8.3,
-          "actual": 0.0,
+          "actual": 6.0,
           "season_ppg": 7.5,
           "season_total": 75.0,
           "games_played": 10,
@@ -22083,7 +22083,7 @@
           "games_played": 10,
           "preseason_proj_total": 138.6,
           "starter": false,
-          "injury": null
+          "injury": "OUT"
         },
         {
           "player_id": 16800,
@@ -26689,7 +26689,7 @@
           "games_played": 13,
           "preseason_proj_total": 223.0,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4361307,
@@ -29927,7 +29927,7 @@
           "games_played": 4,
           "preseason_proj_total": 45.3,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": -16003,
