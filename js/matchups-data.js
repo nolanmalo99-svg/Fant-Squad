@@ -2279,15 +2279,15 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 98.9,
-          "projected": 98.9,
+          "projected": 215.1,
           "starters": [
             {
               "name": "Justin Jefferson",
               "slot": "WR",
               "pos": "WR",
               "pro": "MIN",
-              "proj": 20.3,
-              "actual": 19.4,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2295,8 +2295,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "KC",
-              "proj": 22.6,
-              "actual": 24.8,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2304,8 +2304,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "CHI",
-              "proj": 12.4,
-              "actual": 21.2,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2313,8 +2313,8 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "DET",
-              "proj": 9.5,
-              "actual": 6.3,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2322,8 +2322,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "KC",
-              "proj": 18.2,
-              "actual": 6.1,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2331,8 +2331,8 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "IND",
-              "proj": 11.5,
-              "actual": 2.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2340,8 +2340,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "WSH",
-              "proj": 13.6,
-              "actual": 1.4,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2349,8 +2349,8 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "SEA",
-              "proj": 9.2,
-              "actual": 6.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2358,12 +2358,12 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "RB",
               "pro": "DEN",
-              "proj": 12.1,
-              "actual": 11.7,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 66.7,
+          "bench_proj": 0.0,
           "injuries": []
         },
         "away": {
@@ -2373,15 +2373,15 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 117.6,
-          "projected": 117.6,
+          "projected": 245.3,
           "starters": [
             {
               "name": "George Pickens",
               "slot": "WR",
               "pos": "WR",
               "pro": "DAL",
-              "proj": 14.1,
-              "actual": 14.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2389,8 +2389,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "RB",
               "pro": "NYJ",
-              "proj": 13.8,
-              "actual": 5.9,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2398,8 +2398,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "DAL",
-              "proj": 16.2,
-              "actual": 28.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2407,8 +2407,8 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "SF",
-              "proj": 14.1,
-              "actual": 13.8,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2416,8 +2416,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "SEA",
-              "proj": 19.8,
-              "actual": 7.7,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -2425,8 +2425,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "TEN",
-              "proj": 20.0,
-              "actual": 17.8,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2434,8 +2434,8 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "MIN",
-              "proj": 4.9,
-              "actual": 3.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2443,8 +2443,8 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "HOU",
-              "proj": 10.3,
-              "actual": 6.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2452,20 +2452,20 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "NYG",
-              "proj": 13.7,
-              "actual": 21.4,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 55.3,
+          "bench_proj": 0.0,
           "injuries": [
             {
               "name": "Zach Charbonnet",
               "slot": "RB",
               "pos": "RB",
               "pro": "SEA",
-              "proj": 19.8,
-              "actual": 7.7,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
           ]
@@ -2475,7 +2475,7 @@ window.MATCHUPS_DATA = {
         "margin": 18.7,
         "winner": "Owen Koslosku",
         "phase": "recap",
-        "blurb": "Final: Owen Koslosku 117.6 - Dawson Leer 98.9. Owen Koslosku won by 18.7. Top scorers for Owen Koslosku: Dak Prescott (28.0), Malik Nabers (21.4)."
+        "blurb": "Final: Owen Koslosku 117.6 - Dawson Leer 98.9. Owen Koslosku won by 18.7. Top scorers for Owen Koslosku: George Pickens (0.0), Breece Hall (0.0)."
       },
       {
         "home": {
@@ -2485,15 +2485,15 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 90.6,
+          "projected": 224.5,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
               "slot": "WR",
               "pos": "WR",
               "pro": "DET",
-              "proj": 17.6,
-              "actual": 6.4,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -2501,17 +2501,17 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "BUF",
-              "proj": 17.8,
-              "actual": 11.5,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
               "name": "Zay Flowers",
-              "slot": "FLEX",
+              "slot": "WR",
               "pos": "WR",
               "pro": "BAL",
-              "proj": 14.0,
-              "actual": 10.4,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2519,8 +2519,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "DAL",
-              "proj": 15.5,
-              "actual": 9.8,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2528,26 +2528,17 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "CIN",
-              "proj": 21.9,
-              "actual": 15.9,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
-            },
-            {
-              "name": "Mike Evans",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "SF",
-              "proj": 14.4,
-              "actual": 15.6,
-              "injury": "QUESTIONABLE"
             },
             {
               "name": "Isaiah Likely",
               "slot": "TE",
               "pos": "TE",
               "pro": "NYG",
-              "proj": 12.5,
-              "actual": 4.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2555,8 +2546,8 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "SF",
-              "proj": 8.9,
-              "actual": 8.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2564,29 +2555,29 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "NYJ",
-              "proj": 13.2,
-              "actual": 9.0,
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Sean Tucker",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "TB",
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 76.0,
+          "bench_proj": 0.0,
           "injuries": [
             {
               "name": "Amon-Ra St. Brown",
               "slot": "WR",
               "pos": "WR",
               "pro": "DET",
-              "proj": 17.6,
-              "actual": 6.4,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Mike Evans",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "SF",
-              "proj": 14.4,
-              "actual": 15.6,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
           ]
@@ -2598,15 +2589,15 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 116.0,
+          "projected": 242.9,
           "starters": [
             {
               "name": "Brock Bowers",
               "slot": "TE",
               "pos": "TE",
               "pro": "LV",
-              "proj": 13.4,
-              "actual": 20.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2614,7 +2605,7 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "ATL",
-              "proj": 15.0,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
@@ -2623,8 +2614,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "HOU",
-              "proj": 12.7,
-              "actual": 8.7,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2632,8 +2623,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "BUF",
-              "proj": 21.1,
-              "actual": 32.3,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2641,8 +2632,17 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "LV",
-              "proj": 15.1,
-              "actual": 22.5,
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jameson Williams",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "DET",
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2650,17 +2650,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "PIT",
-              "proj": 15.6,
-              "actual": 4.9,
-              "injury": null
-            },
-            {
-              "name": "KC Concepcion",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CLE",
-              "proj": 12.7,
-              "actual": 5.6,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2668,8 +2659,8 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "GB",
-              "proj": 7.1,
-              "actual": 10.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2677,19 +2668,19 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "JAX",
-              "proj": 9.7,
-              "actual": 12.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 72.6,
+          "bench_proj": 0.0,
           "injuries": [
             {
               "name": "Drake London",
               "slot": "FLEX",
               "pos": "WR",
               "pro": "ATL",
-              "proj": 15.0,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
@@ -2700,7 +2691,7 @@ window.MATCHUPS_DATA = {
         "margin": 25.4,
         "winner": "Mitch Wiese",
         "phase": "recap",
-        "blurb": "Final: Mitch Wiese 116.0 - Nolan Malo 90.6. Mitch Wiese won by 25.4. Top scorers for Mitch Wiese: Josh Allen (32.3), Ashton Jeanty (22.5)."
+        "blurb": "Final: Mitch Wiese 116.0 - Nolan Malo 90.6. Mitch Wiese won by 25.4. Top scorers for Mitch Wiese: Brock Bowers (0.0), Drake London (0.0)."
       },
       {
         "home": {
@@ -2710,15 +2701,15 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 126.5,
-          "projected": 126.5,
+          "projected": 248.1,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
               "slot": "RB",
               "pos": "RB",
               "pro": "DET",
-              "proj": 22.9,
-              "actual": 30.2,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2726,8 +2717,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "LAC",
-              "proj": 11.6,
-              "actual": 8.6,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2735,8 +2726,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "CIN",
-              "proj": 15.0,
-              "actual": 21.6,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2744,8 +2735,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "GB",
-              "proj": 16.6,
-              "actual": 17.6,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2753,8 +2744,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "NE",
-              "proj": 7.3,
-              "actual": 4.5,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2762,8 +2753,8 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "DET",
-              "proj": 8.6,
-              "actual": 11.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2771,8 +2762,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "TEN",
-              "proj": 17.9,
-              "actual": 18.4,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2780,8 +2771,8 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "JAX",
-              "proj": 6.4,
-              "actual": 13.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2789,12 +2780,12 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "BUF",
-              "proj": 7.8,
-              "actual": 1.6,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 26.7,
+          "bench_proj": 0.0,
           "injuries": []
         },
         "away": {
@@ -2804,15 +2795,15 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 137.6,
-          "projected": 137.6,
+          "projected": 253.2,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
               "slot": "WR",
               "pos": "WR",
               "pro": "SEA",
-              "proj": 21.1,
-              "actual": 17.5,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2820,8 +2811,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "GB",
-              "proj": 17.7,
-              "actual": 17.5,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -2829,8 +2820,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "CAR",
-              "proj": 14.7,
-              "actual": 34.1,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2838,8 +2829,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "BUF",
-              "proj": 13.0,
-              "actual": 29.3,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2849,15 +2840,15 @@ window.MATCHUPS_DATA = {
               "pro": "JAX",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Brandon Aubrey",
               "slot": "K",
               "pos": "K",
               "pro": "DAL",
-              "proj": 9.0,
-              "actual": 6.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2865,8 +2856,8 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "MIN",
-              "proj": 11.7,
-              "actual": 15.2,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2874,8 +2865,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "BAL",
-              "proj": 8.1,
-              "actual": 13.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2883,20 +2874,20 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "DEN",
-              "proj": 7.6,
-              "actual": 5.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 65.7,
+          "bench_proj": 0.0,
           "injuries": [
             {
               "name": "Josh Jacobs",
               "slot": "RB",
               "pos": "RB",
               "pro": "GB",
-              "proj": 17.7,
-              "actual": 17.5,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -2906,7 +2897,7 @@ window.MATCHUPS_DATA = {
               "pro": "JAX",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             }
           ]
         },
@@ -2915,7 +2906,7 @@ window.MATCHUPS_DATA = {
         "margin": 11.1,
         "winner": "Zach Mensink",
         "phase": "recap",
-        "blurb": "Final: Zach Mensink 137.6 - alex raichle 126.5. Zach Mensink won by 11.1. Top scorers for Zach Mensink: Tetairoa McMillan (34.1), DJ Moore (29.3)."
+        "blurb": "Final: Zach Mensink 137.6 - alex raichle 126.5. Zach Mensink won by 11.1. Top scorers for Zach Mensink: Jaxon Smith-Njigba (0.0), Josh Jacobs (0.0)."
       },
       {
         "home": {
@@ -2925,15 +2916,15 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 131.7,
-          "projected": 131.7,
+          "projected": 238.1,
           "starters": [
             {
               "name": "Christian McCaffrey",
               "slot": "RB",
               "pos": "RB",
               "pro": "SF",
-              "proj": 21.4,
-              "actual": 28.2,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2941,8 +2932,8 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "ARI",
-              "proj": 15.2,
-              "actual": 13.1,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2950,8 +2941,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "PHI",
-              "proj": 14.7,
-              "actual": 19.9,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -2959,8 +2950,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "CHI",
-              "proj": 12.8,
-              "actual": 15.2,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2968,8 +2959,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "TEN",
-              "proj": 16.8,
-              "actual": 5.1,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -2977,8 +2968,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "CHI",
-              "proj": 9.6,
-              "actual": 12.9,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2986,8 +2977,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "SF",
-              "proj": 22.9,
-              "actual": 22.3,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2995,8 +2986,8 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "TB",
-              "proj": 8.4,
-              "actual": 10.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3004,20 +2995,20 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "TB",
-              "proj": 7.8,
-              "actual": 5.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 48.5,
+          "bench_proj": 0.0,
           "injuries": [
             {
               "name": "DeVonta Smith",
               "slot": "WR",
               "pos": "WR",
               "pro": "PHI",
-              "proj": 14.7,
-              "actual": 19.9,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -3025,8 +3016,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "TEN",
-              "proj": 16.8,
-              "actual": 5.1,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
           ]
@@ -3038,15 +3029,15 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 167.2,
+          "projected": 291.7,
           "starters": [
             {
               "name": "Ja'Marr Chase",
               "slot": "WR",
               "pos": "WR",
               "pro": "CIN",
-              "proj": 21.5,
-              "actual": 27.1,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3054,8 +3045,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "NYJ",
-              "proj": 13.3,
-              "actual": 17.7,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3063,8 +3054,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "CAR",
-              "proj": 22.0,
-              "actual": 26.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3072,8 +3063,8 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PIT",
-              "proj": 7.4,
-              "actual": 10.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3081,8 +3072,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "GB",
-              "proj": 20.0,
-              "actual": 27.1,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3090,8 +3081,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "LAR",
-              "proj": 19.5,
-              "actual": 23.4,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3099,8 +3090,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "RB",
               "pro": "DEN",
-              "proj": 18.3,
-              "actual": 18.2,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3110,19 +3101,19 @@ window.MATCHUPS_DATA = {
               "pro": "PIT",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Kyle Pitts Sr.",
               "slot": "TE",
               "pos": "TE",
               "pro": "ATL",
-              "proj": 7.8,
-              "actual": 17.7,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 75.4,
+          "bench_proj": 0.0,
           "injuries": [
             {
               "name": "Chris Boswell",
@@ -3131,7 +3122,7 @@ window.MATCHUPS_DATA = {
               "pro": "PIT",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             }
           ]
         },
@@ -3140,7 +3131,7 @@ window.MATCHUPS_DATA = {
         "margin": 35.5,
         "winner": "spencer glynn",
         "phase": "recap",
-        "blurb": "Final: spencer glynn 167.2 - Noah Budach 131.7. spencer glynn won by 35.5. Top scorers for spencer glynn: Ja'Marr Chase (27.1), Jordan Love (27.1)."
+        "blurb": "Final: spencer glynn 167.2 - Noah Budach 131.7. spencer glynn won by 35.5. Top scorers for spencer glynn: Ja'Marr Chase (0.0), Garrett Wilson (0.0)."
       },
       {
         "home": {
@@ -3150,15 +3141,15 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 89.8,
-          "projected": 89.8,
+          "projected": 200.4,
           "starters": [
             {
               "name": "Bijan Robinson",
               "slot": "RB",
               "pos": "RB",
               "pro": "ATL",
-              "proj": 18.9,
-              "actual": 11.5,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -3166,8 +3157,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "RB",
               "pro": "BAL",
-              "proj": 13.4,
-              "actual": 13.4,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3175,8 +3166,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "LAC",
-              "proj": 12.8,
-              "actual": 4.3,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3184,8 +3175,8 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "KC",
-              "proj": 11.6,
-              "actual": 11.2,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3193,7 +3184,7 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "LAC",
-              "proj": 8.6,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": null
             },
@@ -3202,8 +3193,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "SF",
-              "proj": 7.5,
-              "actual": 3.3,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3211,8 +3202,8 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "KC",
-              "proj": 8.3,
-              "actual": 6.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3220,8 +3211,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "CAR",
-              "proj": 16.8,
-              "actual": 30.5,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3229,20 +3220,20 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "IND",
-              "proj": 20.1,
-              "actual": 9.6,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 20.4,
+          "bench_proj": 0.0,
           "injuries": [
             {
               "name": "Bijan Robinson",
               "slot": "RB",
               "pos": "RB",
               "pro": "ATL",
-              "proj": 18.9,
-              "actual": 11.5,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
           ]
@@ -3254,15 +3245,15 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 90.3,
+          "projected": 201.8,
           "starters": [
             {
               "name": "Chase Brown",
               "slot": "RB",
               "pos": "RB",
               "pro": "CIN",
-              "proj": 15.4,
-              "actual": 11.1,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -3270,8 +3261,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "NO",
-              "proj": 14.7,
-              "actual": 19.4,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3279,8 +3270,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "NYG",
-              "proj": 9.9,
-              "actual": 19.2,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3288,8 +3279,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "GB",
-              "proj": 18.0,
-              "actual": 8.4,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3299,15 +3290,15 @@ window.MATCHUPS_DATA = {
               "pro": "PHI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Deebo Samuel Sr.",
               "slot": "WR",
               "pos": "WR",
               "pro": "SF",
-              "proj": 14.3,
-              "actual": 9.5,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -3315,8 +3306,8 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "MIN",
-              "proj": 10.2,
-              "actual": 7.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3324,8 +3315,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "HOU",
-              "proj": 15.0,
-              "actual": 8.7,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3333,20 +3324,20 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "LAR",
-              "proj": 5.4,
-              "actual": 7.0,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 87.3,
+          "bench_proj": 0.0,
           "injuries": [
             {
               "name": "Chase Brown",
               "slot": "RB",
               "pos": "RB",
               "pro": "CIN",
-              "proj": 15.4,
-              "actual": 11.1,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -3356,15 +3347,15 @@ window.MATCHUPS_DATA = {
               "pro": "PHI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Deebo Samuel Sr.",
               "slot": "WR",
               "pos": "WR",
               "pro": "SF",
-              "proj": 14.3,
-              "actual": 9.5,
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
           ]
@@ -3374,7 +3365,7 @@ window.MATCHUPS_DATA = {
         "margin": 0.5,
         "winner": "Brady Schuster",
         "phase": "recap",
-        "blurb": "Final: Brady Schuster 90.3 - Andy Jensen 89.8. Brady Schuster won by 0.5. Top scorers for Brady Schuster: Chris Olave (19.4), Cam Skattebo (19.2)."
+        "blurb": "Final: Brady Schuster 90.3 - Andy Jensen 89.8. Brady Schuster won by 0.5. Top scorers for Brady Schuster: Chase Brown (0.0), Chris Olave (0.0)."
       }
     ]
   }

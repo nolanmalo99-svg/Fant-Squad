@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-22T04:27:01+00:00",
+  "generated_at": "2026-12-22T15:20:32+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -13,7 +13,7 @@ window.SITE_DATA = {
       "record": "10-4",
       "pf": 1796.0,
       "pa": 1585.7,
-      "waiver_rank": 10
+      "waiver_rank": 9
     },
     {
       "team_id": 7,
@@ -23,7 +23,7 @@ window.SITE_DATA = {
       "record": "10-4",
       "pf": 1700.5,
       "pa": 1582.0,
-      "waiver_rank": 9
+      "waiver_rank": 10
     },
     {
       "team_id": 8,
@@ -148,13 +148,13 @@ window.SITE_DATA = {
       "waiver_rank": 8
     },
     {
-      "owner": "Dawson Leer",
-      "team": "This Just In",
+      "owner": "Nolan Malo",
+      "team": "Amon-Ra Doggin",
       "waiver_rank": 9
     },
     {
-      "owner": "Nolan Malo",
-      "team": "Amon-Ra Doggin",
+      "owner": "Dawson Leer",
+      "team": "This Just In",
       "waiver_rank": 10
     }
   ],
@@ -481,7 +481,7 @@ window.SITE_DATA = {
           "owner": "Zach Mensink",
           "guid": "{B7136078-A4E9-45FF-9360-78A4E935FF3A}",
           "w": 13,
-          "l": 12
+          "l": 13
         },
         {
           "owner": "spencer glynn",
@@ -497,7 +497,7 @@ window.SITE_DATA = {
         }
       ],
       "playoff_wins": 6,
-      "playoff_appearances": 11,
+      "playoff_appearances": 12,
       "winning_seasons": 7,
       "roster": [
         {
@@ -693,7 +693,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 283.5,
           "starter": false,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4431452,
@@ -3776,7 +3776,7 @@ window.SITE_DATA = {
         {
           "owner": "Andy Jensen",
           "guid": "{3BCB04AD-50E3-4675-8B04-AD50E3667590}",
-          "w": 5,
+          "w": 6,
           "l": 7
         },
         {
@@ -3846,8 +3846,8 @@ window.SITE_DATA = {
           "l": 0
         }
       ],
-      "playoff_wins": 12,
-      "playoff_appearances": 11,
+      "playoff_wins": 13,
+      "playoff_appearances": 12,
       "winning_seasons": 4,
       "roster": [
         {
@@ -3938,7 +3938,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 156.9,
           "starter": true,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4361370,
@@ -7162,7 +7162,7 @@ window.SITE_DATA = {
         {
           "owner": "Noah Budach",
           "guid": "{86CB2A71-68FC-4381-9549-7EBBC4CF6686}",
-          "w": 6,
+          "w": 7,
           "l": 7
         },
         {
@@ -7196,8 +7196,8 @@ window.SITE_DATA = {
           "l": 0
         }
       ],
-      "playoff_wins": 16,
-      "playoff_appearances": 11,
+      "playoff_wins": 17,
+      "playoff_appearances": 12,
       "winning_seasons": 6,
       "roster": [
         {
@@ -7333,7 +7333,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 138.4,
           "starter": true,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4431611,
@@ -7438,7 +7438,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 155.2,
           "starter": false,
-          "injury": "OUT"
+          "injury": "DOUBTFUL"
         }
       ],
       "draft": {
@@ -10507,7 +10507,7 @@ window.SITE_DATA = {
           "owner": "Mitch Wiese",
           "guid": "{B97EE695-6529-497F-BEE6-956529B97FC0}",
           "w": 7,
-          "l": 3
+          "l": 4
         },
         {
           "owner": "Noah Budach",
@@ -10547,7 +10547,7 @@ window.SITE_DATA = {
         }
       ],
       "playoff_wins": 14,
-      "playoff_appearances": 11,
+      "playoff_appearances": 12,
       "winning_seasons": 7,
       "roster": [
         {
@@ -10611,19 +10611,19 @@ window.SITE_DATA = {
           "injury": "QUESTIONABLE"
         },
         {
-          "player_id": 16737,
-          "name": "Mike Evans",
+          "player_id": 4429615,
+          "name": "Zay Flowers",
           "slot": "WR",
           "pos": "WR",
-          "pro": "SF",
-          "proj": 14.4,
-          "actual": 15.6,
-          "season_ppg": 10.0,
-          "season_total": 130.0,
+          "pro": "BAL",
+          "proj": 14.0,
+          "actual": 10.4,
+          "season_ppg": 15.1,
+          "season_total": 196.1,
           "games_played": 13,
-          "preseason_proj_total": 235.1,
+          "preseason_proj_total": 232.5,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4361050,
@@ -10641,17 +10641,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4429615,
-          "name": "Zay Flowers",
+          "player_id": 4430871,
+          "name": "Sean Tucker",
           "slot": "FLEX",
-          "pos": "WR",
-          "pro": "BAL",
-          "proj": 14.0,
-          "actual": 10.4,
-          "season_ppg": 15.1,
-          "season_total": 196.1,
-          "games_played": 13,
-          "preseason_proj_total": 232.5,
+          "pos": "RB",
+          "pro": "TB",
+          "proj": 15.5,
+          "actual": 21.3,
+          "season_ppg": 6.5,
+          "season_total": 91.4,
+          "games_played": 14,
+          "preseason_proj_total": 28.3,
           "starter": true,
           "injury": null
         },
@@ -10678,9 +10678,9 @@ window.SITE_DATA = {
           "pro": "NYJ",
           "proj": 13.2,
           "actual": 9.0,
-          "season_ppg": 18.0,
-          "season_total": 18.0,
-          "games_played": 1,
+          "season_ppg": 0.0,
+          "season_total": 0.0,
+          "games_played": 14,
           "preseason_proj_total": 108.1,
           "starter": true,
           "injury": null
@@ -10693,27 +10693,27 @@ window.SITE_DATA = {
           "pro": "IND",
           "proj": 19.6,
           "actual": 16.2,
-          "season_ppg": 26.5,
-          "season_total": 26.5,
-          "games_played": 1,
+          "season_ppg": 0.1,
+          "season_total": 1.8,
+          "games_played": 14,
           "preseason_proj_total": 70.0,
           "starter": false,
           "injury": null
         },
         {
-          "player_id": 4430871,
-          "name": "Sean Tucker",
+          "player_id": 16737,
+          "name": "Mike Evans",
           "slot": "BE",
-          "pos": "RB",
-          "pro": "TB",
-          "proj": 15.5,
-          "actual": 21.3,
-          "season_ppg": 2.4,
-          "season_total": 2.4,
-          "games_played": 1,
-          "preseason_proj_total": 28.3,
+          "pos": "WR",
+          "pro": "SF",
+          "proj": 14.4,
+          "actual": 15.6,
+          "season_ppg": 10.0,
+          "season_total": 130.0,
+          "games_played": 13,
+          "preseason_proj_total": 235.1,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4600981,
@@ -13880,7 +13880,7 @@ window.SITE_DATA = {
         {
           "owner": "alex raichle",
           "guid": "{F73EA129-47AF-46B5-BEA1-2947AF96B517}",
-          "w": 12,
+          "w": 13,
           "l": 13
         },
         {
@@ -13896,8 +13896,8 @@ window.SITE_DATA = {
           "l": 0
         }
       ],
-      "playoff_wins": 12,
-      "playoff_appearances": 11,
+      "playoff_wins": 13,
+      "playoff_appearances": 12,
       "winning_seasons": 5,
       "roster": [
         {
@@ -13913,7 +13913,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 279.1,
           "starter": true,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4047365,
@@ -18473,7 +18473,7 @@ window.SITE_DATA = {
           "owner": "Owen Koslosku",
           "guid": "{DA878304-DA9C-4C32-9E61-B326DA584F1B}",
           "w": 6,
-          "l": 9
+          "l": 10
         },
         {
           "owner": "Zach Mensink",
@@ -18501,7 +18501,7 @@ window.SITE_DATA = {
         }
       ],
       "playoff_wins": 12,
-      "playoff_appearances": 11,
+      "playoff_appearances": 12,
       "winning_seasons": 5,
       "roster": [
         {
@@ -18742,7 +18742,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 49.6,
           "starter": false,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4723820,
@@ -21772,7 +21772,7 @@ window.SITE_DATA = {
           "owner": "Brady Schuster",
           "guid": "{F2250A50-583F-4F7C-A50A-50583F6F7CE7}",
           "w": 7,
-          "l": 5
+          "l": 6
         },
         {
           "owner": "Dawson Leer",
@@ -21842,7 +21842,7 @@ window.SITE_DATA = {
         }
       ],
       "playoff_wins": 7,
-      "playoff_appearances": 7,
+      "playoff_appearances": 8,
       "winning_seasons": 4,
       "roster": [
         {
@@ -22083,7 +22083,7 @@ window.SITE_DATA = {
           "games_played": 10,
           "preseason_proj_total": 138.6,
           "starter": false,
-          "injury": "OUT"
+          "injury": null
         },
         {
           "player_id": 16800,
@@ -26609,11 +26609,11 @@ window.SITE_DATA = {
           "owner": "spencer glynn",
           "guid": "{8F23D13E-6F25-4EFD-A3D1-3E6F25BEFD6B}",
           "w": 7,
-          "l": 6
+          "l": 7
         }
       ],
       "playoff_wins": 11,
-      "playoff_appearances": 10,
+      "playoff_appearances": 11,
       "winning_seasons": 6,
       "roster": [
         {
@@ -29672,7 +29672,7 @@ window.SITE_DATA = {
         {
           "owner": "Nolan Malo",
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
-          "w": 3,
+          "w": 4,
           "l": 7
         },
         {
@@ -29700,8 +29700,8 @@ window.SITE_DATA = {
           "l": 9
         }
       ],
-      "playoff_wins": 5,
-      "playoff_appearances": 7,
+      "playoff_wins": 6,
+      "playoff_appearances": 8,
       "winning_seasons": 3,
       "roster": [
         {
@@ -29765,17 +29765,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4870653,
-          "name": "KC Concepcion",
+          "player_id": 4426388,
+          "name": "Jameson Williams",
           "slot": "WR",
           "pos": "WR",
-          "pro": "CLE",
-          "proj": 12.7,
-          "actual": 5.6,
-          "season_ppg": 11.2,
-          "season_total": 145.7,
+          "pro": "DET",
+          "proj": 12.2,
+          "actual": 13.8,
+          "season_ppg": 14.1,
+          "season_total": 182.9,
           "games_played": 13,
-          "preseason_proj_total": 161.3,
+          "preseason_proj_total": 218.6,
           "starter": true,
           "injury": null
         },
@@ -29855,6 +29855,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4870653,
+          "name": "KC Concepcion",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "CLE",
+          "proj": 12.7,
+          "actual": 5.6,
+          "season_ppg": 11.2,
+          "season_total": 145.7,
+          "games_played": 13,
+          "preseason_proj_total": 161.3,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4601080,
           "name": "Raheim Sanders",
           "slot": "BE",
@@ -29862,25 +29877,10 @@ window.SITE_DATA = {
           "pro": "CLE",
           "proj": 12.4,
           "actual": 12.2,
-          "season_ppg": 22.7,
-          "season_total": 22.7,
-          "games_played": 1,
+          "season_ppg": 1.4,
+          "season_total": 20.3,
+          "games_played": 14,
           "preseason_proj_total": 0.0,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4426388,
-          "name": "Jameson Williams",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "DET",
-          "proj": 12.2,
-          "actual": 13.8,
-          "season_ppg": 14.1,
-          "season_total": 182.9,
-          "games_played": 13,
-          "preseason_proj_total": 218.6,
           "starter": false,
           "injury": null
         },
@@ -32052,7 +32052,7 @@ window.SITE_DATA = {
         {
           "owner": "Dawson Leer",
           "guid": "{FEA2318E-C1E8-4A18-BE06-FE1337FDB8AF}",
-          "w": 9,
+          "w": 10,
           "l": 6
         },
         {
@@ -32098,8 +32098,8 @@ window.SITE_DATA = {
           "l": 5
         }
       ],
-      "playoff_wins": 4,
-      "playoff_appearances": 6,
+      "playoff_wins": 5,
+      "playoff_appearances": 7,
       "winning_seasons": 4,
       "roster": [
         {
@@ -32340,7 +32340,7 @@ window.SITE_DATA = {
           "games_played": 10,
           "preseason_proj_total": 84.3,
           "starter": false,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4426515,
