@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-22T15:20:32+00:00",
+  "generated_at": "2026-12-22T21:06:55+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -7438,7 +7438,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 155.2,
           "starter": false,
-          "injury": "DOUBTFUL"
+          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {
@@ -10563,7 +10563,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 330.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4379399,
@@ -18505,17 +18505,17 @@ window.SITE_DATA = {
       "winning_seasons": 5,
       "roster": [
         {
-          "player_id": 3139477,
-          "name": "Patrick Mahomes",
+          "player_id": 14880,
+          "name": "Kirk Cousins",
           "slot": "QB",
           "pos": "QB",
-          "pro": "KC",
-          "proj": 18.2,
-          "actual": 6.1,
-          "season_ppg": 18.0,
-          "season_total": 234.6,
-          "games_played": 13,
-          "preseason_proj_total": 324.6,
+          "pro": "MIN",
+          "proj": 14.0,
+          "actual": 18.7,
+          "season_ppg": 15.0,
+          "season_total": 149.7,
+          "games_played": 10,
+          "preseason_proj_total": 2.3,
           "starter": true,
           "injury": null
         },
@@ -18535,17 +18535,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4575131,
-          "name": "Jacory Croskey-Merritt",
+          "player_id": 4568490,
+          "name": "RJ Harvey",
           "slot": "RB",
           "pos": "RB",
-          "pro": "WSH",
-          "proj": 13.6,
-          "actual": 1.4,
-          "season_ppg": 9.7,
-          "season_total": 86.9,
-          "games_played": 9,
-          "preseason_proj_total": 163.8,
+          "pro": "DEN",
+          "proj": 12.1,
+          "actual": 11.7,
+          "season_ppg": 7.5,
+          "season_total": 82.5,
+          "games_played": 11,
+          "preseason_proj_total": 207.3,
           "starter": true,
           "injury": null
         },
@@ -18595,17 +18595,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4568490,
-          "name": "RJ Harvey",
+          "player_id": 4373678,
+          "name": "Khalil Shakir",
           "slot": "FLEX",
-          "pos": "RB",
-          "pro": "DEN",
-          "proj": 12.1,
-          "actual": 11.7,
-          "season_ppg": 7.5,
-          "season_total": 82.5,
-          "games_played": 11,
-          "preseason_proj_total": 207.3,
+          "pos": "WR",
+          "pro": "BUF",
+          "proj": 11.5,
+          "actual": 25.0,
+          "season_ppg": 11.3,
+          "season_total": 146.6,
+          "games_played": 13,
+          "preseason_proj_total": 196.4,
           "starter": true,
           "injury": null
         },
@@ -18640,6 +18640,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 3139477,
+          "name": "Patrick Mahomes",
+          "slot": "BE",
+          "pos": "QB",
+          "pro": "KC",
+          "proj": 18.2,
+          "actual": 6.1,
+          "season_ppg": 18.0,
+          "season_total": 234.6,
+          "games_played": 13,
+          "preseason_proj_total": 324.6,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4430737,
           "name": "Kyren Williams",
           "slot": "BE",
@@ -18655,32 +18670,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 14880,
-          "name": "Kirk Cousins",
+          "player_id": 4575131,
+          "name": "Jacory Croskey-Merritt",
           "slot": "BE",
-          "pos": "QB",
-          "pro": "MIN",
-          "proj": 14.0,
-          "actual": 18.7,
-          "season_ppg": 15.0,
-          "season_total": 149.7,
-          "games_played": 10,
-          "preseason_proj_total": 2.3,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4373678,
-          "name": "Khalil Shakir",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "BUF",
-          "proj": 11.5,
-          "actual": 25.0,
-          "season_ppg": 11.3,
-          "season_total": 146.6,
-          "games_played": 13,
-          "preseason_proj_total": 196.4,
+          "pos": "RB",
+          "pro": "WSH",
+          "proj": 13.6,
+          "actual": 1.4,
+          "season_ppg": 9.7,
+          "season_total": 86.9,
+          "games_played": 9,
+          "preseason_proj_total": 163.8,
           "starter": false,
           "injury": null
         },
@@ -18743,21 +18743,6 @@ window.SITE_DATA = {
           "preseason_proj_total": 49.6,
           "starter": false,
           "injury": "QUESTIONABLE"
-        },
-        {
-          "player_id": 4723820,
-          "name": "Omar Cooper Jr.",
-          "slot": "IR",
-          "pos": "WR",
-          "pro": "NYJ",
-          "proj": 8.8,
-          "actual": 2.4,
-          "season_ppg": 5.9,
-          "season_total": 41.2,
-          "games_played": 7,
-          "preseason_proj_total": 0.0,
-          "starter": false,
-          "injury": null
         }
       ],
       "draft": {

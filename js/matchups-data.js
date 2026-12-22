@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 98.9,
-          "projected": 215.1,
+          "projected": 216.5,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2318,10 +2318,10 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Patrick Mahomes",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "KC",
+              "name": "Khalil Shakir",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "BUF",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -2336,10 +2336,10 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Jacory Croskey-Merritt",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "WSH",
+              "name": "Kirk Cousins",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "MIN",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -2355,7 +2355,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "RJ Harvey",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "DEN",
               "proj": 0.0,
@@ -2485,7 +2485,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 224.5,
+          "projected": 224.1,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2530,7 +2530,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Isaiah Likely",
@@ -2579,6 +2579,15 @@ window.MATCHUPS_DATA = {
               "proj": 0.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Joe Burrow",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "CIN",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
             }
           ]
         },
@@ -2589,7 +2598,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 242.9,
+          "projected": 241.9,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2701,7 +2710,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 126.5,
-          "projected": 248.1,
+          "projected": 247.8,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2916,7 +2925,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 131.7,
-          "projected": 238.1,
+          "projected": 239.3,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3029,7 +3038,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 291.7,
+          "projected": 290.9,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3141,7 +3150,7 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 89.8,
-          "projected": 200.4,
+          "projected": 199.9,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3245,7 +3254,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 201.8,
+          "projected": 186.7,
           "starters": [
             {
               "name": "Chase Brown",
