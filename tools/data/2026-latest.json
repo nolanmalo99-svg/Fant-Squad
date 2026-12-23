@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-23T18:16:06+00:00",
+  "generated_at": "2026-12-23T23:52:44+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -603,7 +603,7 @@
           "games_played": 8,
           "preseason_proj_total": 141.7,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": -16030,
@@ -4013,7 +4013,7 @@
           "games_played": 13,
           "preseason_proj_total": 173.1,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4567750,
@@ -7288,7 +7288,7 @@
           "games_played": 9,
           "preseason_proj_total": 143.1,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4702555,
@@ -7363,7 +7363,7 @@
           "games_played": 13,
           "preseason_proj_total": 4.7,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4432620,
@@ -7438,7 +7438,7 @@
           "games_played": 13,
           "preseason_proj_total": 155.2,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         }
       ],
       "draft": {
@@ -10773,7 +10773,7 @@
           "games_played": 8,
           "preseason_proj_total": 104.8,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4870808,
@@ -13988,7 +13988,7 @@
           "games_played": 13,
           "preseason_proj_total": 184.5,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 3915416,
@@ -26779,7 +26779,7 @@
           "games_played": 13,
           "preseason_proj_total": 326.0,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "INJURY_RESERVE"
         },
         {
           "player_id": 4576297,
@@ -26839,7 +26839,7 @@
           "games_played": 3,
           "preseason_proj_total": 33.9,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {
@@ -29777,7 +29777,7 @@
           "games_played": 13,
           "preseason_proj_total": 262.2,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4426502,
@@ -29852,7 +29852,7 @@
           "games_played": 13,
           "preseason_proj_total": 161.3,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4601080,

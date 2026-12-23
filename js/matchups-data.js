@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 98.9,
-          "projected": 215.6,
+          "projected": 215.5,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2373,7 +2373,7 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 117.6,
-          "projected": 245.3,
+          "projected": 229.7,
           "starters": [
             {
               "name": "George Pickens",
@@ -2607,7 +2607,7 @@ window.MATCHUPS_DATA = {
               "pro": "LV",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Drake London",
@@ -2685,6 +2685,15 @@ window.MATCHUPS_DATA = {
           "bench_proj": 0.0,
           "injuries": [
             {
+              "name": "Brock Bowers",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "LV",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
               "name": "Drake London",
               "slot": "FLEX",
               "pos": "WR",
@@ -2755,7 +2764,7 @@ window.MATCHUPS_DATA = {
               "pro": "NE",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Jake Bates",
@@ -2801,6 +2810,15 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "GB",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "DeMario Douglas",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "NE",
               "proj": 0.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
@@ -2877,7 +2895,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIN",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Justice Hill",
@@ -2917,15 +2935,6 @@ window.MATCHUPS_DATA = {
               "proj": 0.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "T.J. Hockenson",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "MIN",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
             }
           ]
         },
@@ -2944,7 +2953,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 131.7,
-          "projected": 239.3,
+          "projected": 238.8,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3048,7 +3057,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 291.3,
+          "projected": 291.7,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3129,7 +3138,7 @@ window.MATCHUPS_DATA = {
               "pro": "ATL",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             }
           ],
           "bench_proj": 0.0,
@@ -3139,6 +3148,15 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "PIT",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Kyle Pitts Sr.",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "ATL",
               "proj": 0.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
