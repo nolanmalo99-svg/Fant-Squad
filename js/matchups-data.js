@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 98.9,
-          "projected": 216.5,
+          "projected": 215.6,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2354,10 +2354,10 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "RJ Harvey",
+              "name": "Braelon Allen",
               "slot": "RB",
               "pos": "RB",
-              "pro": "DEN",
+              "pro": "NYJ",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -2485,7 +2485,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 224.1,
+          "projected": 224.7,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2542,28 +2542,28 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "49ers D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "SF",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Jason Sanders",
-              "slot": "K",
-              "pos": "K",
-              "pro": "NYJ",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
               "name": "Sean Tucker",
               "slot": "FLEX",
               "pos": "RB",
               "pro": "TB",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Matt Gay",
+              "slot": "K",
+              "pos": "K",
+              "pro": "LV",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Texans D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "HOU",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -2710,7 +2710,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 126.5,
-          "projected": 247.8,
+          "projected": 249.3,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3048,7 +3048,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 290.9,
+          "projected": 291.3,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3264,7 +3264,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 186.7,
+          "projected": 201.8,
           "starters": [
             {
               "name": "Chase Brown",
