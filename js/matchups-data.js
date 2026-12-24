@@ -2598,7 +2598,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 241.9,
+          "projected": 246.1,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2664,19 +2664,19 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Packers D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "GB",
+              "name": "Cam Little",
+              "slot": "K",
+              "pos": "K",
+              "pro": "JAX",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
             },
             {
-              "name": "Cam Little",
-              "slot": "K",
-              "pos": "K",
-              "pro": "JAX",
+              "name": "Saints D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "NO",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null

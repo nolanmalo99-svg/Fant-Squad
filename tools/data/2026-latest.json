@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-23T23:52:44+00:00",
+  "generated_at": "2026-12-24T03:46:02+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -29795,17 +29795,17 @@
           "injury": "QUESTIONABLE"
         },
         {
-          "player_id": -16009,
-          "name": "Packers D/ST",
+          "player_id": -16018,
+          "name": "Saints D/ST",
           "slot": "D/ST",
           "pos": "D/ST",
-          "pro": "GB",
-          "proj": 7.1,
-          "actual": 10.0,
-          "season_ppg": 4.0,
-          "season_total": 16.0,
-          "games_played": 4,
-          "preseason_proj_total": 100.8,
+          "pro": "NO",
+          "proj": 4.7,
+          "actual": 15.0,
+          "season_ppg": 8.8,
+          "season_total": 123.0,
+          "games_played": 14,
+          "preseason_proj_total": 62.1,
           "starter": true,
           "injury": null
         },
