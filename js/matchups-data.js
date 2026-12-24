@@ -2373,7 +2373,7 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 117.6,
-          "projected": 229.7,
+          "projected": 228.9,
           "starters": [
             {
               "name": "George Pickens",
@@ -2485,7 +2485,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 224.7,
+          "projected": 224.8,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2598,7 +2598,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 246.1,
+          "projected": 245.5,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2953,7 +2953,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 131.7,
-          "projected": 238.8,
+          "projected": 238.1,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3282,7 +3282,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 201.8,
+          "projected": 200.5,
           "starters": [
             {
               "name": "Chase Brown",
