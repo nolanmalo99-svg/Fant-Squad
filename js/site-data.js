@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-24T17:57:37+00:00",
+  "generated_at": "2026-12-24T23:49:08+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -558,7 +558,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 50.0,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4239993,
@@ -603,7 +603,7 @@ window.SITE_DATA = {
           "games_played": 8,
           "preseason_proj_total": 141.7,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": -16030,
@@ -663,7 +663,7 @@ window.SITE_DATA = {
           "games_played": 3,
           "preseason_proj_total": 62.7,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4366031,
@@ -4073,7 +4073,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 216.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 2991662,
@@ -7333,7 +7333,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 138.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4431611,
@@ -7393,7 +7393,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 108.6,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4239996,
@@ -10563,7 +10563,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 330.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4379399,
@@ -10773,7 +10773,7 @@ window.SITE_DATA = {
           "games_played": 8,
           "preseason_proj_total": 104.8,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4870808,
@@ -10788,7 +10788,7 @@ window.SITE_DATA = {
           "games_played": 8,
           "preseason_proj_total": 219.8,
           "starter": false,
-          "injury": "INJURY_RESERVE"
+          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {
@@ -13913,7 +13913,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 279.1,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4047365,
@@ -13928,7 +13928,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 282.9,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4038441,
@@ -18712,7 +18712,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 160.8,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4428331,
@@ -26839,7 +26839,7 @@ window.SITE_DATA = {
           "games_played": 3,
           "preseason_proj_total": 33.9,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         }
       ],
       "draft": {
@@ -29777,7 +29777,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 262.2,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4426502,
@@ -32130,7 +32130,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 137.0,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4426354,
@@ -32265,7 +32265,7 @@ window.SITE_DATA = {
           "games_played": 3,
           "preseason_proj_total": 88.1,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4372016,
