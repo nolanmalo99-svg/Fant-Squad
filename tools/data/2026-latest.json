@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-25T17:58:18+00:00",
+  "generated_at": "2026-12-25T23:35:50+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -693,7 +693,7 @@
           "games_played": 13,
           "preseason_proj_total": 283.5,
           "starter": false,
-          "injury": "DOUBTFUL"
+          "injury": "OUT"
         },
         {
           "player_id": 4431452,
@@ -3923,7 +3923,7 @@
           "games_played": 13,
           "preseason_proj_total": 203.1,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 3121023,
@@ -7333,7 +7333,7 @@
           "games_played": 13,
           "preseason_proj_total": 138.4,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4036378,
@@ -7423,7 +7423,7 @@
           "games_played": 9,
           "preseason_proj_total": 143.1,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4879194,
@@ -10581,34 +10581,19 @@
           "injury": null
         },
         {
-          "player_id": 4361579,
-          "name": "Javonte Williams",
+          "player_id": 4430871,
+          "name": "Sean Tucker",
           "slot": "RB",
           "pos": "RB",
-          "pro": "DAL",
+          "pro": "TB",
           "proj": 15.5,
-          "actual": 9.8,
-          "season_ppg": 17.9,
-          "season_total": 232.3,
-          "games_played": 13,
-          "preseason_proj_total": 217.2,
+          "actual": 21.3,
+          "season_ppg": 6.5,
+          "season_total": 91.4,
+          "games_played": 14,
+          "preseason_proj_total": 28.3,
           "starter": true,
           "injury": null
-        },
-        {
-          "player_id": 4374302,
-          "name": "Amon-Ra St. Brown",
-          "slot": "WR",
-          "pos": "WR",
-          "pro": "DET",
-          "proj": 17.6,
-          "actual": 6.4,
-          "season_ppg": 19.8,
-          "season_total": 257.0,
-          "games_played": 13,
-          "preseason_proj_total": 290.6,
-          "starter": true,
-          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4429615,
@@ -10622,6 +10607,21 @@
           "season_total": 196.1,
           "games_played": 13,
           "preseason_proj_total": 232.5,
+          "starter": true,
+          "injury": null
+        },
+        {
+          "player_id": 4600981,
+          "name": "Pat Bryant",
+          "slot": "WR",
+          "pos": "WR",
+          "pro": "DEN",
+          "proj": 11.7,
+          "actual": 21.4,
+          "season_ppg": 17.9,
+          "season_total": 17.9,
+          "games_played": 1,
+          "preseason_proj_total": 95.5,
           "starter": true,
           "injury": null
         },
@@ -10641,17 +10641,17 @@
           "injury": null
         },
         {
-          "player_id": 4430871,
-          "name": "Sean Tucker",
+          "player_id": 4361579,
+          "name": "Javonte Williams",
           "slot": "FLEX",
           "pos": "RB",
-          "pro": "TB",
+          "pro": "DAL",
           "proj": 15.5,
-          "actual": 21.3,
-          "season_ppg": 6.5,
-          "season_total": 91.4,
-          "games_played": 14,
-          "preseason_proj_total": 28.3,
+          "actual": 9.8,
+          "season_ppg": 17.9,
+          "season_total": 232.3,
+          "games_played": 13,
+          "preseason_proj_total": 217.2,
           "starter": true,
           "injury": null
         },
@@ -10701,6 +10701,21 @@
           "injury": null
         },
         {
+          "player_id": 4374302,
+          "name": "Amon-Ra St. Brown",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "DET",
+          "proj": 17.6,
+          "actual": 6.4,
+          "season_ppg": 19.8,
+          "season_total": 257.0,
+          "games_played": 13,
+          "preseason_proj_total": 290.6,
+          "starter": false,
+          "injury": "QUESTIONABLE"
+        },
+        {
           "player_id": 16737,
           "name": "Mike Evans",
           "slot": "BE",
@@ -10713,22 +10728,7 @@
           "games_played": 13,
           "preseason_proj_total": 235.1,
           "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
-          "player_id": 4600981,
-          "name": "Pat Bryant",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "DEN",
-          "proj": 11.7,
-          "actual": 21.4,
-          "season_ppg": 17.9,
-          "season_total": 17.9,
-          "games_played": 1,
-          "preseason_proj_total": 95.5,
-          "starter": false,
-          "injury": null
+          "injury": "OUT"
         },
         {
           "player_id": 4869645,
@@ -10788,7 +10788,7 @@
           "games_played": 8,
           "preseason_proj_total": 219.8,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         }
       ],
       "draft": {
@@ -18742,7 +18742,7 @@
           "games_played": 13,
           "preseason_proj_total": 49.6,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         }
       ],
       "draft": {
@@ -21978,7 +21978,7 @@
           "games_played": 13,
           "preseason_proj_total": 339.4,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4430539,
@@ -26644,7 +26644,7 @@
           "games_played": 13,
           "preseason_proj_total": 51.6,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4871023,
@@ -26659,7 +26659,7 @@
           "games_played": 13,
           "preseason_proj_total": 189.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4241478,
@@ -29780,19 +29780,19 @@
           "injury": null
         },
         {
-          "player_id": 4426502,
-          "name": "Drake London",
+          "player_id": 4699354,
+          "name": "Harrison Wallace III",
           "slot": "FLEX",
           "pos": "WR",
-          "pro": "ATL",
-          "proj": 15.0,
-          "actual": 0.0,
-          "season_ppg": 15.7,
-          "season_total": 204.7,
-          "games_played": 13,
-          "preseason_proj_total": 267.4,
+          "pro": "ARI",
+          "proj": 9.3,
+          "actual": 19.4,
+          "season_ppg": 4.2,
+          "season_total": 58.3,
+          "games_played": 14,
+          "preseason_proj_total": 31.0,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": -16018,
@@ -29825,6 +29825,21 @@
           "injury": null
         },
         {
+          "player_id": 4426502,
+          "name": "Drake London",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "ATL",
+          "proj": 15.0,
+          "actual": 0.0,
+          "season_ppg": 15.7,
+          "season_total": 204.7,
+          "games_played": 13,
+          "preseason_proj_total": 267.4,
+          "starter": false,
+          "injury": "OUT"
+        },
+        {
           "player_id": 3046779,
           "name": "Jared Goff",
           "slot": "BE",
@@ -29852,7 +29867,7 @@
           "games_played": 13,
           "preseason_proj_total": 161.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4601080,
@@ -29881,21 +29896,6 @@
           "season_total": 62.4,
           "games_played": 7,
           "preseason_proj_total": 104.8,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4699354,
-          "name": "Harrison Wallace III",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "ARI",
-          "proj": 9.3,
-          "actual": 19.4,
-          "season_ppg": 4.2,
-          "season_total": 58.3,
-          "games_played": 14,
-          "preseason_proj_total": 31.0,
           "starter": false,
           "injury": null
         },
@@ -32118,19 +32118,19 @@
           "injury": null
         },
         {
-          "player_id": 4426385,
-          "name": "Zach Charbonnet",
+          "player_id": 4711533,
+          "name": "Ollie Gordon II",
           "slot": "RB",
           "pos": "RB",
-          "pro": "SEA",
-          "proj": 19.8,
-          "actual": 7.7,
-          "season_ppg": 6.0,
-          "season_total": 78.3,
-          "games_played": 13,
-          "preseason_proj_total": 137.0,
+          "pro": "MIA",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 11.2,
+          "season_total": 112.5,
+          "games_played": 10,
+          "preseason_proj_total": 84.3,
           "starter": true,
-          "injury": "OUT"
+          "injury": null
         },
         {
           "player_id": 4426354,
@@ -32178,17 +32178,17 @@
           "injury": null
         },
         {
-          "player_id": 4427366,
-          "name": "Breece Hall",
+          "player_id": 5081432,
+          "name": "Antonio Williams",
           "slot": "FLEX",
-          "pos": "RB",
-          "pro": "NYJ",
-          "proj": 13.8,
-          "actual": 5.9,
-          "season_ppg": 7.6,
-          "season_total": 98.9,
-          "games_played": 13,
-          "preseason_proj_total": 226.0,
+          "pos": "WR",
+          "pro": "WSH",
+          "proj": 9.4,
+          "actual": 14.6,
+          "season_ppg": 2.4,
+          "season_total": 7.2,
+          "games_played": 3,
+          "preseason_proj_total": 88.1,
           "starter": true,
           "injury": null
         },
@@ -32223,6 +32223,21 @@
           "injury": null
         },
         {
+          "player_id": 4426385,
+          "name": "Zach Charbonnet",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "SEA",
+          "proj": 19.8,
+          "actual": 7.7,
+          "season_ppg": 6.0,
+          "season_total": 78.3,
+          "games_played": 13,
+          "preseason_proj_total": 137.0,
+          "starter": false,
+          "injury": "OUT"
+        },
+        {
           "player_id": 4426338,
           "name": "Bo Nix",
           "slot": "BE",
@@ -32234,6 +32249,21 @@
           "season_total": 120.0,
           "games_played": 10,
           "preseason_proj_total": 301.5,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 4427366,
+          "name": "Breece Hall",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "NYJ",
+          "proj": 13.8,
+          "actual": 5.9,
+          "season_ppg": 7.6,
+          "season_total": 98.9,
+          "games_played": 13,
+          "preseason_proj_total": 226.0,
           "starter": false,
           "injury": null
         },
@@ -32253,21 +32283,6 @@
           "injury": null
         },
         {
-          "player_id": 5081432,
-          "name": "Antonio Williams",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "WSH",
-          "proj": 9.4,
-          "actual": 14.6,
-          "season_ppg": 2.4,
-          "season_total": 7.2,
-          "games_played": 3,
-          "preseason_proj_total": 88.1,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 4372016,
           "name": "Jaylen Waddle",
           "slot": "BE",
@@ -32283,19 +32298,19 @@
           "injury": null
         },
         {
-          "player_id": 4682745,
-          "name": "Jaylen Wright",
+          "player_id": 4241474,
+          "name": "Brian Robinson Jr.",
           "slot": "BE",
           "pos": "RB",
-          "pro": "MIA",
-          "proj": 8.1,
-          "actual": 3.6,
-          "season_ppg": 14.7,
-          "season_total": 14.7,
+          "pro": "ATL",
+          "proj": 3.7,
+          "actual": 6.8,
+          "season_ppg": 1.6,
+          "season_total": 1.6,
           "games_played": 1,
-          "preseason_proj_total": 45.4,
+          "preseason_proj_total": 76.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4035538,
@@ -32311,21 +32326,6 @@
           "preseason_proj_total": 213.4,
           "starter": false,
           "injury": "INJURY_RESERVE"
-        },
-        {
-          "player_id": 4711533,
-          "name": "Ollie Gordon II",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "MIA",
-          "proj": 0.0,
-          "actual": 0.0,
-          "season_ppg": 11.2,
-          "season_total": 112.5,
-          "games_played": 10,
-          "preseason_proj_total": 84.3,
-          "starter": false,
-          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4426515,

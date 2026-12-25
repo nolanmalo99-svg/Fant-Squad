@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 98.9,
-          "projected": 215.6,
+          "projected": 208.8,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2373,22 +2373,13 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 117.6,
-          "projected": 223.5,
+          "projected": 233.8,
           "starters": [
             {
               "name": "George Pickens",
               "slot": "WR",
               "pos": "WR",
               "pro": "DAL",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Breece Hall",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "NYJ",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -2412,15 +2403,6 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Zach Charbonnet",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "SEA",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            },
-            {
               "name": "Tony Pollard",
               "slot": "RB",
               "pos": "RB",
@@ -2434,6 +2416,15 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "MIN",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Ollie Gordon II",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "MIA",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -2455,27 +2446,26 @@ window.MATCHUPS_DATA = {
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
+            },
+            {
+              "name": "Antonio Williams",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "WSH",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
             }
           ],
           "bench_proj": 0.0,
-          "injuries": [
-            {
-              "name": "Zach Charbonnet",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "SEA",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            }
-          ]
+          "injuries": []
         },
         "played": true,
         "playoff": true,
         "margin": 18.7,
         "winner": "Owen Koslosku",
         "phase": "recap",
-        "blurb": "Final: Owen Koslosku 117.6 - Dawson Leer 98.9. Owen Koslosku won by 18.7. Top scorers for Owen Koslosku: George Pickens (0.0), Breece Hall (0.0)."
+        "blurb": "Final: Owen Koslosku 117.6 - Dawson Leer 98.9. Owen Koslosku won by 18.7. Top scorers for Owen Koslosku: George Pickens (0.0), Dak Prescott (0.0)."
       },
       {
         "home": {
@@ -2485,17 +2475,8 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 227.5,
+          "projected": 217.0,
           "starters": [
-            {
-              "name": "Amon-Ra St. Brown",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "DET",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
             {
               "name": "James Cook III",
               "slot": "RB",
@@ -2516,7 +2497,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Javonte Williams",
-              "slot": "RB",
+              "slot": "FLEX",
               "pos": "RB",
               "pro": "DAL",
               "proj": 0.0,
@@ -2542,8 +2523,17 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
+              "name": "Pat Bryant",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "DEN",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
               "name": "Sean Tucker",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "TB",
               "proj": 0.0,
@@ -2570,17 +2560,7 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 0.0,
-          "injuries": [
-            {
-              "name": "Amon-Ra St. Brown",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "DET",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "away": {
           "teamId": 8,
@@ -2589,7 +2569,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 237.8,
+          "projected": 232.0,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2599,15 +2579,6 @@ window.MATCHUPS_DATA = {
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
-            },
-            {
-              "name": "Drake London",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "ATL",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
             },
             {
               "name": "Nico Collins",
@@ -2664,6 +2635,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
+              "name": "Harrison Wallace III",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "ARI",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
               "name": "Saints D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
@@ -2674,24 +2654,14 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 0.0,
-          "injuries": [
-            {
-              "name": "Drake London",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "ATL",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "played": true,
         "playoff": true,
         "margin": 25.4,
         "winner": "Mitch Wiese",
         "phase": "recap",
-        "blurb": "Final: Mitch Wiese 116.0 - Nolan Malo 90.6. Mitch Wiese won by 25.4. Top scorers for Mitch Wiese: Brock Bowers (0.0), Drake London (0.0)."
+        "blurb": "Final: Mitch Wiese 116.0 - Nolan Malo 90.6. Mitch Wiese won by 25.4. Top scorers for Mitch Wiese: Brock Bowers (0.0), Nico Collins (0.0)."
       },
       {
         "home": {
@@ -2701,7 +2671,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 126.5,
-          "projected": 249.3,
+          "projected": 254.2,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2795,7 +2765,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 137.6,
-          "projected": 253.3,
+          "projected": 239.2,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2897,7 +2867,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 131.7,
-          "projected": 230.3,
+          "projected": 225.4,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2942,7 +2912,7 @@ window.MATCHUPS_DATA = {
               "pro": "TEN",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Kyle Monangai",
@@ -2951,7 +2921,7 @@ window.MATCHUPS_DATA = {
               "pro": "CHI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Brock Purdy",
@@ -2990,6 +2960,15 @@ window.MATCHUPS_DATA = {
               "pro": "TEN",
               "proj": 0.0,
               "actual": 0.0,
+              "injury": "OUT"
+            },
+            {
+              "name": "Kyle Monangai",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "CHI",
+              "proj": 0.0,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
           ]
@@ -3001,7 +2980,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 299.9,
+          "projected": 282.0,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3082,11 +3061,21 @@ window.MATCHUPS_DATA = {
               "pro": "PIT",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             }
           ],
           "bench_proj": 0.0,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Chris Boswell",
+              "slot": "K",
+              "pos": "K",
+              "pro": "PIT",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": true,
         "playoff": true,
@@ -3103,7 +3092,7 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 89.8,
-          "projected": 187.8,
+          "projected": 193.4,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -3197,7 +3186,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 196.9,
+          "projected": 184.1,
           "starters": [
             {
               "name": "Chase Brown",
@@ -3251,7 +3240,7 @@ window.MATCHUPS_DATA = {
               "pro": "SF",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Will Reichard",
@@ -3299,7 +3288,7 @@ window.MATCHUPS_DATA = {
               "pro": "SF",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             }
           ]
         },
