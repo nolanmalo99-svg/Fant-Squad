@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 98.9,
-          "projected": 215.5,
+          "projected": 215.6,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2373,7 +2373,7 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 117.6,
-          "projected": 228.9,
+          "projected": 226.1,
           "starters": [
             {
               "name": "George Pickens",
@@ -2485,7 +2485,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 224.8,
+          "projected": 226.7,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2589,7 +2589,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 245.5,
+          "projected": 241.4,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2795,7 +2795,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 137.6,
-          "projected": 253.2,
+          "projected": 253.3,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2897,7 +2897,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 131.7,
-          "projected": 238.1,
+          "projected": 228.9,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3113,7 +3113,7 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 89.8,
-          "projected": 199.9,
+          "projected": 199.8,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3217,7 +3217,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 200.5,
+          "projected": 193.3,
           "starters": [
             {
               "name": "Chase Brown",
