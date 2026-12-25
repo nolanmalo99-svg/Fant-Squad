@@ -2373,7 +2373,7 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 117.6,
-          "projected": 226.1,
+          "projected": 223.5,
           "starters": [
             {
               "name": "George Pickens",
@@ -2485,7 +2485,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 226.7,
+          "projected": 227.5,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2589,7 +2589,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 241.4,
+          "projected": 237.8,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2897,7 +2897,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 131.7,
-          "projected": 228.9,
+          "projected": 230.3,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3113,17 +3113,8 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 89.8,
-          "projected": 199.8,
+          "projected": 187.8,
           "starters": [
-            {
-              "name": "Bijan Robinson",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "ATL",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
             {
               "name": "Derrick Henry",
               "slot": "FLEX",
@@ -3147,6 +3138,15 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "KC",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "J.K. Dobbins",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "JAX",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -3198,17 +3198,7 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 0.0,
-          "injuries": [
-            {
-              "name": "Bijan Robinson",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "ATL",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "away": {
           "teamId": 2,
@@ -3217,7 +3207,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 193.3,
+          "projected": 196.9,
           "starters": [
             {
               "name": "Chase Brown",

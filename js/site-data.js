@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-25T03:29:10+00:00",
+  "generated_at": "2026-12-25T11:10:09+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -21861,19 +21861,19 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4430807,
-          "name": "Bijan Robinson",
+          "player_id": 4241985,
+          "name": "J.K. Dobbins",
           "slot": "RB",
           "pos": "RB",
-          "pro": "ATL",
-          "proj": 18.9,
-          "actual": 11.5,
-          "season_ppg": 19.5,
-          "season_total": 253.6,
-          "games_played": 13,
-          "preseason_proj_total": 339.4,
+          "pro": "JAX",
+          "proj": 4.7,
+          "actual": 6.6,
+          "season_ppg": 6.1,
+          "season_total": 73.2,
+          "games_played": 12,
+          "preseason_proj_total": 171.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4612826,
@@ -21966,6 +21966,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4430807,
+          "name": "Bijan Robinson",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "ATL",
+          "proj": 18.9,
+          "actual": 11.5,
+          "season_ppg": 19.5,
+          "season_total": 253.6,
+          "games_played": 13,
+          "preseason_proj_total": 339.4,
+          "starter": false,
+          "injury": "QUESTIONABLE"
+        },
+        {
           "player_id": 4430539,
           "name": "Brenton Strange",
           "slot": "BE",
@@ -21977,21 +21992,6 @@ window.SITE_DATA = {
           "season_total": 42.3,
           "games_played": 7,
           "preseason_proj_total": 139.5,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4241985,
-          "name": "J.K. Dobbins",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "JAX",
-          "proj": 4.7,
-          "actual": 6.6,
-          "season_ppg": 6.1,
-          "season_total": 73.2,
-          "games_played": 12,
-          "preseason_proj_total": 171.4,
           "starter": false,
           "injury": null
         },
