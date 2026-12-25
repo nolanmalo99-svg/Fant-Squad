@@ -3001,7 +3001,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 291.7,
+          "projected": 299.9,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3013,10 +3013,28 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Garrett Wilson",
+              "name": "Colston Loveland",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "CHI",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Parker Washington",
               "slot": "WR",
               "pos": "WR",
-              "pro": "NYJ",
+              "pro": "JAX",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Caleb Williams",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "CHI",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -3035,15 +3053,6 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PIT",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Jordan Love",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "GB",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -3074,36 +3083,17 @@ window.MATCHUPS_DATA = {
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
-            },
-            {
-              "name": "Kyle Pitts Sr.",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "ATL",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
             }
           ],
           "bench_proj": 0.0,
-          "injuries": [
-            {
-              "name": "Kyle Pitts Sr.",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "ATL",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "played": true,
         "playoff": true,
         "margin": 35.5,
         "winner": "spencer glynn",
         "phase": "recap",
-        "blurb": "Final: spencer glynn 167.2 - Noah Budach 131.7. spencer glynn won by 35.5. Top scorers for spencer glynn: Ja'Marr Chase (0.0), Garrett Wilson (0.0)."
+        "blurb": "Final: spencer glynn 167.2 - Noah Budach 131.7. spencer glynn won by 35.5. Top scorers for spencer glynn: Ja'Marr Chase (0.0), Colston Loveland (0.0)."
       },
       {
         "home": {
