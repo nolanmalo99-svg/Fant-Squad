@@ -2569,7 +2569,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 238.5,
+          "projected": 239.2,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2671,7 +2671,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 126.5,
-          "projected": 253.1,
+          "projected": 253.0,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3112,7 +3112,7 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 89.8,
-          "projected": 193.4,
+          "projected": 194.3,
           "starters": [
             {
               "name": "Derrick Henry",
