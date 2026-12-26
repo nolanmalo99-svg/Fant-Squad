@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 98.9,
-          "projected": 221.0,
+          "projected": 220.0,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2475,7 +2475,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 233.6,
+          "projected": 230.6,
           "starters": [
             {
               "name": "James Cook III",
@@ -2671,7 +2671,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 126.5,
-          "projected": 253.0,
+          "projected": 245.9,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3000,7 +3000,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 276.4,
+          "projected": 270.8,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3081,21 +3081,11 @@ window.MATCHUPS_DATA = {
               "pro": "PIT",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             }
           ],
           "bench_proj": 0.0,
-          "injuries": [
-            {
-              "name": "Chris Boswell",
-              "slot": "K",
-              "pos": "K",
-              "pro": "PIT",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "played": true,
         "playoff": true,
@@ -3112,7 +3102,7 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 89.8,
-          "projected": 194.3,
+          "projected": 196.7,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -3206,7 +3196,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 178.3,
+          "projected": 163.4,
           "starters": [
             {
               "name": "Chase Brown",
@@ -3215,7 +3205,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Chris Olave",
@@ -3299,7 +3289,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Deebo Samuel Sr.",
