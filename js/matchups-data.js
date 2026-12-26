@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 98.9,
-          "projected": 208.8,
+          "projected": 219.7,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2475,7 +2475,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 217.0,
+          "projected": 233.6,
           "starters": [
             {
               "name": "James Cook III",
@@ -2569,7 +2569,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 232.0,
+          "projected": 238.5,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2671,7 +2671,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 126.5,
-          "projected": 254.2,
+          "projected": 253.1,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2765,7 +2765,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 137.6,
-          "projected": 239.2,
+          "projected": 245.7,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2980,7 +2980,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 282.0,
+          "projected": 278.7,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3186,7 +3186,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 184.1,
+          "projected": 183.5,
           "starters": [
             {
               "name": "Chase Brown",
