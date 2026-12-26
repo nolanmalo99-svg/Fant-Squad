@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-26T03:28:18+00:00",
+  "generated_at": "2026-12-26T10:40:17+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -588,7 +588,7 @@
           "games_played": 9,
           "preseason_proj_total": 146.8,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4427095,
@@ -14003,7 +14003,7 @@
           "games_played": 13,
           "preseason_proj_total": 237.9,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": -16007,

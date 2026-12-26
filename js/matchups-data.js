@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 98.9,
-          "projected": 219.7,
+          "projected": 221.0,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2752,11 +2752,21 @@ window.MATCHUPS_DATA = {
               "pro": "BUF",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             }
           ],
           "bench_proj": 0.0,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Dalton Kincaid",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "BUF",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "away": {
           "teamId": 5,
@@ -2765,7 +2775,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 137.6,
-          "projected": 245.7,
+          "projected": 255.3,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2801,7 +2811,7 @@ window.MATCHUPS_DATA = {
               "pro": "BUF",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Trevor Lawrence",
@@ -2850,7 +2860,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 0.0,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "DJ Moore",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "BUF",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": true,
         "playoff": true,
@@ -2980,7 +3000,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 278.7,
+          "projected": 276.4,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3186,7 +3206,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 183.5,
+          "projected": 178.3,
           "starters": [
             {
               "name": "Chase Brown",
