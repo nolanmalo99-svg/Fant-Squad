@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 98.9,
-          "projected": 210.1,
+          "projected": 207.5,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2373,7 +2373,7 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 117.6,
-          "projected": 239.5,
+          "projected": 245.7,
           "starters": [
             {
               "name": "George Pickens",
@@ -2775,7 +2775,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 137.6,
-          "projected": 250.3,
+          "projected": 253.2,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -3196,7 +3196,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 90.3,
-          "projected": 164.1,
+          "projected": 160.1,
           "starters": [
             {
               "name": "Chase Brown",
