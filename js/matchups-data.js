@@ -2569,7 +2569,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 239.2,
+          "projected": 240.5,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2671,7 +2671,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 126.5,
-          "projected": 246.4,
+          "projected": 245.1,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2775,7 +2775,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 137.6,
-          "projected": 253.2,
+          "projected": 252.3,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2941,7 +2941,7 @@ window.MATCHUPS_DATA = {
               "pro": "CHI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "DOUBTFUL"
             },
             {
               "name": "Brock Purdy",
@@ -2989,7 +2989,7 @@ window.MATCHUPS_DATA = {
               "pro": "CHI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "DOUBTFUL"
             }
           ]
         },
@@ -3000,7 +3000,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 269.8,
+          "projected": 269.2,
           "starters": [
             {
               "name": "Ja'Marr Chase",
