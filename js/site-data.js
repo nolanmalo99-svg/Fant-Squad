@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-28T03:29:18+00:00",
+  "generated_at": "2026-12-28T12:34:16+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -3998,7 +3998,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 317.5,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4569173,
@@ -7438,7 +7438,7 @@ window.SITE_DATA = {
           "games_played": 3,
           "preseason_proj_total": 8.7,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {
@@ -29790,7 +29790,7 @@ window.SITE_DATA = {
           "season_ppg": 4.8,
           "season_total": 67.3,
           "games_played": 14,
-          "preseason_proj_total": 31.0,
+          "preseason_proj_total": 20.6,
           "starter": true,
           "injury": null
         },

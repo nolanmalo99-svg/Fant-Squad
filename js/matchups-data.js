@@ -2373,7 +2373,7 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 117.6,
-          "projected": 263.0,
+          "projected": 256.8,
           "starters": [
             {
               "name": "George Pickens",
@@ -2475,7 +2475,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 90.6,
-          "projected": 229.5,
+          "projected": 225.1,
           "starters": [
             {
               "name": "James Cook III",
@@ -2569,7 +2569,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 116.0,
-          "projected": 248.3,
+          "projected": 249.6,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2775,7 +2775,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 137.6,
-          "projected": 267.8,
+          "projected": 261.4,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -3000,7 +3000,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 167.2,
-          "projected": 252.4,
+          "projected": 245.6,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3102,7 +3102,7 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 89.8,
-          "projected": 182.9,
+          "projected": 186.9,
           "starters": [
             {
               "name": "Derrick Henry",
