@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-29T11:45:53+00:00",
+  "generated_at": "2026-12-29T19:15:54+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -723,7 +723,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 0.0,
           "starter": false,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4047646,
@@ -3923,7 +3923,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 203.1,
           "starter": true,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 3121023,
@@ -10566,17 +10566,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4430871,
-          "name": "Sean Tucker",
+          "player_id": 4361579,
+          "name": "Javonte Williams",
           "slot": "RB",
           "pos": "RB",
-          "pro": "TB",
-          "proj": 17.9,
-          "actual": 21.9,
-          "season_ppg": 21.3,
-          "season_total": 21.3,
-          "games_played": 1,
-          "preseason_proj_total": 28.3,
+          "pro": "DAL",
+          "proj": 16.4,
+          "actual": 5.9,
+          "season_ppg": 17.3,
+          "season_total": 242.1,
+          "games_played": 14,
+          "preseason_proj_total": 217.2,
           "starter": true,
           "injury": null
         },
@@ -10596,6 +10596,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4374302,
+          "name": "Amon-Ra St. Brown",
+          "slot": "WR",
+          "pos": "WR",
+          "pro": "DET",
+          "proj": 15.4,
+          "actual": 15.4,
+          "season_ppg": 18.8,
+          "season_total": 263.4,
+          "games_played": 14,
+          "preseason_proj_total": 290.6,
+          "starter": true,
+          "injury": null
+        },
+        {
           "player_id": 4429615,
           "name": "Zay Flowers",
           "slot": "WR",
@@ -10607,21 +10622,6 @@ window.SITE_DATA = {
           "season_total": 206.5,
           "games_played": 14,
           "preseason_proj_total": 232.5,
-          "starter": true,
-          "injury": null
-        },
-        {
-          "player_id": 4600981,
-          "name": "Pat Bryant",
-          "slot": "WR",
-          "pos": "WR",
-          "pro": "DEN",
-          "proj": 12.7,
-          "actual": 27.1,
-          "season_ppg": 19.6,
-          "season_total": 39.3,
-          "games_played": 2,
-          "preseason_proj_total": 95.5,
           "starter": true,
           "injury": null
         },
@@ -10641,17 +10641,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4361579,
-          "name": "Javonte Williams",
+          "player_id": 4430871,
+          "name": "Sean Tucker",
           "slot": "FLEX",
           "pos": "RB",
-          "pro": "DAL",
-          "proj": 16.4,
-          "actual": 5.9,
-          "season_ppg": 17.3,
-          "season_total": 242.1,
-          "games_played": 14,
-          "preseason_proj_total": 217.2,
+          "pro": "TB",
+          "proj": 17.9,
+          "actual": 21.9,
+          "season_ppg": 21.3,
+          "season_total": 21.3,
+          "games_played": 1,
+          "preseason_proj_total": 28.3,
           "starter": true,
           "injury": null
         },
@@ -10701,17 +10701,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4374302,
-          "name": "Amon-Ra St. Brown",
+          "player_id": 4600981,
+          "name": "Pat Bryant",
           "slot": "BE",
           "pos": "WR",
-          "pro": "DET",
-          "proj": 15.4,
-          "actual": 15.4,
-          "season_ppg": 18.8,
-          "season_total": 263.4,
-          "games_played": 14,
-          "preseason_proj_total": 290.6,
+          "pro": "DEN",
+          "proj": 12.7,
+          "actual": 27.1,
+          "season_ppg": 19.6,
+          "season_total": 39.3,
+          "games_played": 2,
+          "preseason_proj_total": 95.5,
           "starter": false,
           "injury": null
         },
@@ -10773,7 +10773,7 @@ window.SITE_DATA = {
           "games_played": 15,
           "preseason_proj_total": 56.4,
           "starter": false,
-          "injury": "OUT"
+          "injury": null
         },
         {
           "player_id": 16737,
@@ -10788,7 +10788,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 235.1,
           "starter": false,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {
@@ -22038,7 +22038,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 339.4,
           "starter": false,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 3916387,
@@ -26674,7 +26674,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 189.4,
           "starter": true,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4361307,
@@ -29790,7 +29790,7 @@ window.SITE_DATA = {
           "season_ppg": 4.5,
           "season_total": 67.3,
           "games_played": 15,
-          "preseason_proj_total": 20.6,
+          "preseason_proj_total": 20.7,
           "starter": true,
           "injury": null
         },
@@ -29927,7 +29927,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 267.4,
           "starter": false,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {
@@ -32325,7 +32325,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 137.0,
           "starter": false,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4426515,
