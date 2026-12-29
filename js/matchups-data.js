@@ -3205,7 +3205,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": null
             },
             {
               "name": "Chris Olave",
@@ -3282,15 +3282,6 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 0.0,
           "injuries": [
-            {
-              "name": "Chase Brown",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "CIN",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            },
             {
               "name": "Deebo Samuel Sr.",
               "slot": "WR",
