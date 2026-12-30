@@ -2748,7 +2748,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 114.0,
+          "projected": 117.5,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2796,19 +2796,19 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Spencer Shrader",
-              "slot": "K",
-              "pos": "K",
-              "pro": "IND",
+              "name": "Patrick Mahomes",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "KC",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
             },
             {
-              "name": "Kirk Cousins",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "MIN",
+              "name": "Spencer Shrader",
+              "slot": "K",
+              "pos": "K",
+              "pro": "IND",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -2842,7 +2842,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 131.7,
+          "projected": 134.3,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2908,18 +2908,18 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Texans D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "HOU",
+              "name": "Tyler Bass",
+              "slot": "K",
+              "pos": "K",
+              "pro": "BUF",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
             },
             {
-              "name": "Tyler Bass",
-              "slot": "K",
-              "pos": "K",
+              "name": "Bills D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
               "pro": "BUF",
               "proj": 0.0,
               "actual": 0.0,
@@ -2934,7 +2934,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 131.7 - Dawson Leer 114.0. Nolan Malo favored by 17.7.",
+        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 134.3 - Dawson Leer 117.5. Nolan Malo favored by 16.8.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
