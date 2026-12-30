@@ -2842,7 +2842,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 136.2,
+          "projected": 132.9,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2899,10 +2899,10 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Sean Tucker",
+              "name": "Pat Bryant",
               "slot": "FLEX",
-              "pos": "RB",
-              "pro": "TB",
+              "pos": "WR",
+              "pro": "DEN",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -2934,7 +2934,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 136.2 - Dawson Leer 114.0. Nolan Malo favored by 22.2.",
+        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 132.9 - Dawson Leer 114.0. Nolan Malo favored by 18.9.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3753,7 +3753,7 @@ window.MATCHUPS_DATA = {
               "pro": "CHI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "DOUBTFUL"
+              "injury": "OUT"
             },
             {
               "name": "Brock Purdy",
@@ -3801,7 +3801,7 @@ window.MATCHUPS_DATA = {
               "pro": "CHI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "DOUBTFUL"
+              "injury": "OUT"
             }
           ]
         },

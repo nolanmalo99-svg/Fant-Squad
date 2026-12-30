@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-29T19:15:54+00:00",
+  "generated_at": "2026-12-30T00:58:37+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -10641,17 +10641,17 @@
           "injury": null
         },
         {
-          "player_id": 4430871,
-          "name": "Sean Tucker",
+          "player_id": 4600981,
+          "name": "Pat Bryant",
           "slot": "FLEX",
-          "pos": "RB",
-          "pro": "TB",
-          "proj": 17.9,
-          "actual": 21.9,
-          "season_ppg": 21.3,
-          "season_total": 21.3,
-          "games_played": 1,
-          "preseason_proj_total": 28.3,
+          "pos": "WR",
+          "pro": "DEN",
+          "proj": 12.7,
+          "actual": 27.1,
+          "season_ppg": 19.6,
+          "season_total": 39.3,
+          "games_played": 2,
+          "preseason_proj_total": 95.5,
           "starter": true,
           "injury": null
         },
@@ -10686,6 +10686,21 @@
           "injury": null
         },
         {
+          "player_id": 4430871,
+          "name": "Sean Tucker",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "TB",
+          "proj": 17.9,
+          "actual": 21.9,
+          "season_ppg": 21.3,
+          "season_total": 21.3,
+          "games_played": 1,
+          "preseason_proj_total": 28.3,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4429084,
           "name": "Anthony Richardson Sr.",
           "slot": "BE",
@@ -10697,21 +10712,6 @@
           "season_total": 16.2,
           "games_played": 1,
           "preseason_proj_total": 70.0,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4600981,
-          "name": "Pat Bryant",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "DEN",
-          "proj": 12.7,
-          "actual": 27.1,
-          "season_ppg": 19.6,
-          "season_total": 39.3,
-          "games_played": 2,
-          "preseason_proj_total": 95.5,
           "starter": false,
           "injury": null
         },
@@ -18697,7 +18697,7 @@
           "games_played": 14,
           "preseason_proj_total": 160.8,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4575131,
@@ -26644,7 +26644,7 @@
           "games_played": 14,
           "preseason_proj_total": 51.6,
           "starter": true,
-          "injury": "DOUBTFUL"
+          "injury": "OUT"
         },
         {
           "player_id": 4241478,
@@ -26809,7 +26809,7 @@
           "games_played": 4,
           "preseason_proj_total": 33.9,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 3929630,
