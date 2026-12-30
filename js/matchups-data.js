@@ -2441,7 +2441,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 0.0,
-          "projected": 127.4,
+          "projected": 128.1,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2627,7 +2627,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Owen Koslosku (8-6) at Mitch Wiese (9-5). Projected: Owen Koslosku 122.0 - Mitch Wiese 127.4. Mitch Wiese favored by 5.4.",
+        "blurb": "Owen Koslosku (8-6) at Mitch Wiese (9-5). Projected: Owen Koslosku 122.0 - Mitch Wiese 128.1. Mitch Wiese favored by 6.1.",
         "home_form": {
           "record_last_n": "3-0",
           "games_considered": 3,
@@ -2842,7 +2842,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 132.9,
+          "projected": 131.7,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2908,19 +2908,19 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Matt Gay",
-              "slot": "K",
-              "pos": "K",
-              "pro": "LV",
+              "name": "Texans D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "HOU",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
             },
             {
-              "name": "Texans D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "HOU",
+              "name": "Tyler Bass",
+              "slot": "K",
+              "pos": "K",
+              "pro": "BUF",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -2934,7 +2934,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 132.9 - Dawson Leer 114.0. Nolan Malo favored by 18.9.",
+        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 131.7 - Dawson Leer 114.0. Nolan Malo favored by 17.7.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3699,7 +3699,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 113.7,
+          "projected": 112.7,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3914,7 +3914,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Brady Schuster (4-10) at Noah Budach (6-8). Projected: Brady Schuster 104.5 - Noah Budach 113.7. Noah Budach favored by 9.2.",
+        "blurb": "Brady Schuster (4-10) at Noah Budach (6-8). Projected: Brady Schuster 104.5 - Noah Budach 112.7. Noah Budach favored by 8.2.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,

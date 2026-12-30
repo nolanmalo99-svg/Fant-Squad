@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-30T00:58:37+00:00",
+  "generated_at": "2026-12-30T11:22:10+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -13,7 +13,7 @@ window.SITE_DATA = {
       "record": "10-4",
       "pf": 1796.0,
       "pa": 1585.7,
-      "waiver_rank": 9
+      "waiver_rank": 10
     },
     {
       "team_id": 7,
@@ -23,7 +23,7 @@ window.SITE_DATA = {
       "record": "10-4",
       "pf": 1700.5,
       "pa": 1582.0,
-      "waiver_rank": 10
+      "waiver_rank": 8
     },
     {
       "team_id": 8,
@@ -33,7 +33,7 @@ window.SITE_DATA = {
       "record": "9-5",
       "pf": 1650.5,
       "pa": 1669.1,
-      "waiver_rank": 8
+      "waiver_rank": 9
     },
     {
       "team_id": 6,
@@ -143,18 +143,18 @@ window.SITE_DATA = {
       "waiver_rank": 7
     },
     {
+      "owner": "Dawson Leer",
+      "team": "This Just In",
+      "waiver_rank": 8
+    },
+    {
       "owner": "Mitch Wiese",
       "team": "Cream in my Jeantys",
-      "waiver_rank": 8
+      "waiver_rank": 9
     },
     {
       "owner": "Nolan Malo",
       "team": "Amon-Ra Doggin",
-      "waiver_rank": 9
-    },
-    {
-      "owner": "Dawson Leer",
-      "team": "This Just In",
       "waiver_rank": 10
     }
   ],
@@ -10671,17 +10671,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4249087,
-          "name": "Matt Gay",
+          "player_id": 3917232,
+          "name": "Tyler Bass",
           "slot": "K",
           "pos": "K",
-          "pro": "LV",
-          "proj": 10.8,
-          "actual": 10.0,
-          "season_ppg": 5.7,
-          "season_total": 85.0,
-          "games_played": 15,
-          "preseason_proj_total": 140.1,
+          "pro": "BUF",
+          "proj": 9.0,
+          "actual": 6.0,
+          "season_ppg": 10.7,
+          "season_total": 75.0,
+          "games_played": 7,
+          "preseason_proj_total": 108.2,
           "starter": true,
           "injury": null
         },
@@ -29885,17 +29885,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": -16003,
-          "name": "Bears D/ST",
+          "player_id": -16025,
+          "name": "49ers D/ST",
           "slot": "BE",
           "pos": "D/ST",
-          "pro": "CHI",
-          "proj": 4.8,
-          "actual": 8.0,
-          "season_ppg": 5.3,
-          "season_total": 48.0,
-          "games_played": 9,
-          "preseason_proj_total": 90.6,
+          "pro": "SF",
+          "proj": 5.2,
+          "actual": 5.0,
+          "season_ppg": 7.8,
+          "season_total": 62.0,
+          "games_played": 8,
+          "preseason_proj_total": 76.6,
           "starter": false,
           "injury": null
         },
