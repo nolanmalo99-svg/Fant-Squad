@@ -2758,7 +2758,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 117.5,
+          "projected": 120.8,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2780,7 +2780,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Luther Burden III",
-              "slot": "WR",
+              "slot": "FLEX",
               "pos": "WR",
               "pro": "CHI",
               "proj": 0.0,
@@ -2798,7 +2798,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Khalil Shakir",
-              "slot": "FLEX",
+              "slot": "WR",
               "pos": "WR",
               "pro": "BUF",
               "proj": 0.0,
@@ -2833,10 +2833,10 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Braelon Allen",
+              "name": "RJ Harvey",
               "slot": "RB",
               "pos": "RB",
-              "pro": "NYJ",
+              "pro": "DEN",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -2852,7 +2852,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 134.3,
+          "projected": 134.4,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2944,7 +2944,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 134.3 - Dawson Leer 117.5. Nolan Malo favored by 16.8.",
+        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 134.4 - Dawson Leer 120.8. Nolan Malo favored by 13.6.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -2986,7 +2986,7 @@ window.MATCHUPS_DATA = {
           },
           {
             "name": "Luther Burden III",
-            "slot": "WR",
+            "slot": "FLEX",
             "pos": "WR",
             "pro": "CHI",
             "proj": 0.0,
@@ -3497,7 +3497,7 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 0.0,
-          "projected": 97.8,
+          "projected": 97.9,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -3589,7 +3589,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Andy Jensen (5-9) at alex raichle (7-7). Projected: Andy Jensen 97.8 - alex raichle 110.6. alex raichle favored by 12.8.",
+        "blurb": "Andy Jensen (5-9) at alex raichle (7-7). Projected: Andy Jensen 97.9 - alex raichle 110.6. alex raichle favored by 12.7.",
         "home_form": {
           "record_last_n": "0-3",
           "games_considered": 3,
@@ -3710,7 +3710,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 112.7,
+          "projected": 112.6,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3943,7 +3943,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Brady Schuster (4-10) at Noah Budach (6-8). Projected: Brady Schuster 104.5 - Noah Budach 112.7. Noah Budach favored by 8.2.",
+        "blurb": "Brady Schuster (4-10) at Noah Budach (6-8). Projected: Brady Schuster 104.5 - Noah Budach 112.6. Noah Budach favored by 8.1.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
