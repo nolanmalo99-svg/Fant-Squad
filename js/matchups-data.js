@@ -2589,7 +2589,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIA",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Ka'imi Fairbairn",
@@ -2620,7 +2620,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 0.0,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Ollie Gordon II",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "MIA",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": true,
@@ -3240,11 +3250,21 @@ window.MATCHUPS_DATA = {
               "pro": "PIT",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             }
           ],
           "bench_proj": 0.0,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Chris Boswell",
+              "slot": "K",
+              "pos": "K",
+              "pro": "PIT",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": true,
@@ -3382,7 +3402,7 @@ window.MATCHUPS_DATA = {
               "pro": "DET",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Omarion Hampton",
@@ -3459,15 +3479,6 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 0.0,
           "injuries": [
-            {
-              "name": "Jahmyr Gibbs",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "DET",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
             {
               "name": "Dalton Kincaid",
               "slot": "TE",
@@ -3605,7 +3616,7 @@ window.MATCHUPS_DATA = {
             "pro": "DET",
             "proj": 0.0,
             "actual": 0.0,
-            "injury": "QUESTIONABLE",
+            "injury": null,
             "owner": "alex raichle"
           },
           {
@@ -3717,7 +3728,7 @@ window.MATCHUPS_DATA = {
               "pro": "ARI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "DeVonta Smith",
@@ -3726,7 +3737,7 @@ window.MATCHUPS_DATA = {
               "pro": "PHI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Rome Odunze",
@@ -3785,6 +3796,24 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 0.0,
           "injuries": [
+            {
+              "name": "Trey McBride",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "ARI",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "DeVonta Smith",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "PHI",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
             {
               "name": "Carnell Tate",
               "slot": "WR",
@@ -3951,7 +3980,7 @@ window.MATCHUPS_DATA = {
             "pro": "ARI",
             "proj": 0.0,
             "actual": 0.0,
-            "injury": null,
+            "injury": "QUESTIONABLE",
             "owner": "Noah Budach"
           },
           {
@@ -3961,7 +3990,7 @@ window.MATCHUPS_DATA = {
             "pro": "PHI",
             "proj": 0.0,
             "actual": 0.0,
-            "injury": null,
+            "injury": "QUESTIONABLE",
             "owner": "Noah Budach"
           },
           {
