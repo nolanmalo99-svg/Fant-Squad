@@ -2441,7 +2441,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 0.0,
-          "projected": 134.1,
+          "projected": 134.0,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2459,7 +2459,7 @@ window.MATCHUPS_DATA = {
               "pro": "ATL",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Nico Collins",
@@ -2526,17 +2526,7 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 0.0,
-          "injuries": [
-            {
-              "name": "Drake London",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "ATL",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "away": {
           "teamId": 6,
@@ -2545,7 +2535,7 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 0.0,
-          "projected": 126.1,
+          "projected": 128.8,
           "starters": [
             {
               "name": "George Pickens",
@@ -2647,7 +2637,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Owen Koslosku (8-6) at Mitch Wiese (9-5). Projected: Owen Koslosku 126.1 - Mitch Wiese 134.1. Mitch Wiese favored by 8.0.",
+        "blurb": "Owen Koslosku (8-6) at Mitch Wiese (9-5). Projected: Owen Koslosku 128.8 - Mitch Wiese 134.0. Mitch Wiese favored by 5.2.",
         "home_form": {
           "record_last_n": "3-0",
           "games_considered": 3,
@@ -2684,7 +2674,7 @@ window.MATCHUPS_DATA = {
             "pro": "ATL",
             "proj": 0.0,
             "actual": 0.0,
-            "injury": "QUESTIONABLE",
+            "injury": null,
             "owner": "Mitch Wiese"
           },
           {
@@ -2862,7 +2852,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 154.6,
+          "projected": 155.1,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2954,7 +2944,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 154.6 - Dawson Leer 120.8. Nolan Malo favored by 33.8.",
+        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 155.1 - Dawson Leer 120.8. Nolan Malo favored by 34.3.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3075,7 +3065,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 125.4,
+          "projected": 111.0,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -3111,7 +3101,7 @@ window.MATCHUPS_DATA = {
               "pro": "BUF",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Trevor Lawrence",
@@ -3177,7 +3167,7 @@ window.MATCHUPS_DATA = {
               "pro": "BUF",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             }
           ]
         },
@@ -3290,7 +3280,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "spencer glynn (5-9) at Zach Mensink (6-8). Projected: spencer glynn 158.2 - Zach Mensink 125.4. spencer glynn favored by 32.8.",
+        "blurb": "spencer glynn (5-9) at Zach Mensink (6-8). Projected: spencer glynn 158.2 - Zach Mensink 111.0. spencer glynn favored by 47.2.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -3347,7 +3337,7 @@ window.MATCHUPS_DATA = {
             "pro": "BUF",
             "proj": 0.0,
             "actual": 0.0,
-            "injury": "QUESTIONABLE",
+            "injury": "OUT",
             "owner": "Zach Mensink"
           }
         ],
@@ -3738,7 +3728,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 91.1,
+          "projected": 76.3,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3783,7 +3773,7 @@ window.MATCHUPS_DATA = {
               "pro": "TEN",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Kyle Monangai",
@@ -3858,7 +3848,7 @@ window.MATCHUPS_DATA = {
               "pro": "TEN",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Kyle Monangai",
@@ -3980,7 +3970,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Brady Schuster (4-10) at Noah Budach (6-8). Projected: Brady Schuster 100.9 - Noah Budach 91.1. Brady Schuster favored by 9.8.",
+        "blurb": "Brady Schuster (4-10) at Noah Budach (6-8). Projected: Brady Schuster 100.9 - Noah Budach 76.3. Brady Schuster favored by 24.6.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -4086,7 +4076,8 @@ window.MATCHUPS_DATA = {
           "away_pts": 97.5
         },
         "fun_facts": [
-          "This is their 2nd meeting this season."
+          "This is their 2nd meeting this season.",
+          "If the projection holds, this would be Noah Budach's worst week of the season."
         ],
         "head_to_head": {
           "home_w": 9,

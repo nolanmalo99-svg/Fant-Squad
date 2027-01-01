@@ -2,7 +2,7 @@
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2027-01-01T11:54:52+00:00",
+  "generated_at": "2027-01-01T19:06:48+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -663,7 +663,7 @@
           "games_played": 13,
           "preseason_proj_total": 159.9,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4596448,
@@ -3998,7 +3998,7 @@
           "games_played": 14,
           "preseason_proj_total": 317.5,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "DOUBTFUL"
         },
         {
           "player_id": 4569173,
@@ -7423,7 +7423,7 @@
           "games_played": 10,
           "preseason_proj_total": 143.1,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4879194,
@@ -14003,7 +14003,7 @@
           "games_played": 14,
           "preseason_proj_total": 237.9,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": -16007,
@@ -22068,7 +22068,7 @@
           "games_played": 11,
           "preseason_proj_total": 138.6,
           "starter": false,
-          "injury": null
+          "injury": "OUT"
         },
         {
           "player_id": 16800,
@@ -26674,7 +26674,7 @@
           "games_played": 14,
           "preseason_proj_total": 189.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4361307,
@@ -29792,7 +29792,7 @@
           "games_played": 14,
           "preseason_proj_total": 267.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": -16018,
