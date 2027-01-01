@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2026-12-31T19:07:11+00:00",
+  "generated_at": "2027-01-01T00:58:50+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -528,7 +528,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 317.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4685382,
@@ -663,7 +663,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 159.9,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4596448,
@@ -7438,7 +7438,7 @@ window.SITE_DATA = {
           "games_played": 4,
           "preseason_proj_total": 8.7,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         }
       ],
       "draft": {
@@ -13928,7 +13928,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 282.9,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4038441,
@@ -26629,7 +26629,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 318.4,
           "starter": true,
-          "injury": null
+          "injury": "DOUBTFUL"
         },
         {
           "player_id": 4608686,
@@ -29720,17 +29720,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4569987,
-          "name": "Jaylen Warren",
+          "player_id": 4696044,
+          "name": "Kaelon Black",
           "slot": "RB",
           "pos": "RB",
-          "pro": "PIT",
-          "proj": 14.1,
-          "actual": 4.1,
-          "season_ppg": 13.3,
-          "season_total": 186.4,
-          "games_played": 14,
-          "preseason_proj_total": 250.2,
+          "pro": "SF",
+          "proj": 5.7,
+          "actual": 1.0,
+          "season_ppg": 2.1,
+          "season_total": 4.2,
+          "games_played": 2,
+          "preseason_proj_total": 113.5,
           "starter": true,
           "injury": null
         },
@@ -29840,6 +29840,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4569987,
+          "name": "Jaylen Warren",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "PIT",
+          "proj": 14.1,
+          "actual": 4.1,
+          "season_ppg": 13.3,
+          "season_total": 186.4,
+          "games_played": 14,
+          "preseason_proj_total": 250.2,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4887558,
           "name": "Emanuel Wilson",
           "slot": "BE",
@@ -29852,7 +29867,7 @@ window.SITE_DATA = {
           "games_played": 7,
           "preseason_proj_total": 32.1,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4870653,
@@ -29881,21 +29896,6 @@ window.SITE_DATA = {
           "season_total": 68.8,
           "games_played": 8,
           "preseason_proj_total": 104.8,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4696044,
-          "name": "Kaelon Black",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "SF",
-          "proj": 5.7,
-          "actual": 1.0,
-          "season_ppg": 2.1,
-          "season_total": 4.2,
-          "games_played": 2,
-          "preseason_proj_total": 113.5,
           "starter": false,
           "injury": null
         },
@@ -32118,17 +32118,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4711533,
-          "name": "Ollie Gordon II",
+          "player_id": 4426385,
+          "name": "Zach Charbonnet",
           "slot": "RB",
           "pos": "RB",
-          "pro": "MIA",
-          "proj": 13.3,
-          "actual": 15.8,
-          "season_ppg": 10.2,
-          "season_total": 112.5,
-          "games_played": 11,
-          "preseason_proj_total": 84.3,
+          "pro": "SEA",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 6.1,
+          "season_total": 86.0,
+          "games_played": 14,
+          "preseason_proj_total": 137.0,
           "starter": true,
           "injury": "QUESTIONABLE"
         },
@@ -32238,17 +32238,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4241474,
-          "name": "Brian Robinson Jr.",
+          "player_id": 4711533,
+          "name": "Ollie Gordon II",
           "slot": "BE",
           "pos": "RB",
-          "pro": "ATL",
-          "proj": 13.9,
-          "actual": 5.2,
-          "season_ppg": 1.6,
-          "season_total": 1.6,
-          "games_played": 1,
-          "preseason_proj_total": 76.3,
+          "pro": "MIA",
+          "proj": 13.3,
+          "actual": 15.8,
+          "season_ppg": 10.2,
+          "season_total": 112.5,
+          "games_played": 11,
+          "preseason_proj_total": 84.3,
           "starter": false,
           "injury": null
         },
@@ -32283,6 +32283,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4710855,
+          "name": "Konata Mumpfield",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "LAR",
+          "proj": 9.0,
+          "actual": 13.3,
+          "season_ppg": 1.7,
+          "season_total": 25.2,
+          "games_played": 15,
+          "preseason_proj_total": 4.8,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4597500,
           "name": "Adonai Mitchell",
           "slot": "BE",
@@ -32311,21 +32326,6 @@ window.SITE_DATA = {
           "preseason_proj_total": 213.4,
           "starter": false,
           "injury": "INJURY_RESERVE"
-        },
-        {
-          "player_id": 4426385,
-          "name": "Zach Charbonnet",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "SEA",
-          "proj": 0.0,
-          "actual": 0.0,
-          "season_ppg": 6.1,
-          "season_total": 86.0,
-          "games_played": 14,
-          "preseason_proj_total": 137.0,
-          "starter": false,
-          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4426515,
