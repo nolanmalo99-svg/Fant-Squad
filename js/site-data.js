@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Fant Squad",
   "first_season": 2015,
   "current_season": 2026,
-  "generated_at": "2027-01-01T00:58:50+00:00",
+  "generated_at": "2027-01-01T11:54:52+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -21861,17 +21861,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4241985,
-          "name": "J.K. Dobbins",
+          "player_id": 4430807,
+          "name": "Bijan Robinson",
           "slot": "RB",
           "pos": "RB",
-          "pro": "JAX",
-          "proj": 7.6,
-          "actual": 9.9,
-          "season_ppg": 6.1,
-          "season_total": 79.8,
-          "games_played": 13,
-          "preseason_proj_total": 171.4,
+          "pro": "ATL",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 18.9,
+          "season_total": 265.1,
+          "games_played": 14,
+          "preseason_proj_total": 339.4,
           "starter": true,
           "injury": null
         },
@@ -21966,6 +21966,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4241985,
+          "name": "J.K. Dobbins",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "JAX",
+          "proj": 7.6,
+          "actual": 9.9,
+          "season_ppg": 6.1,
+          "season_total": 79.8,
+          "games_played": 13,
+          "preseason_proj_total": 171.4,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4430539,
           "name": "Brenton Strange",
           "slot": "BE",
@@ -22022,21 +22037,6 @@ window.SITE_DATA = {
           "season_total": 9.7,
           "games_played": 3,
           "preseason_proj_total": 71.5,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4430807,
-          "name": "Bijan Robinson",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "ATL",
-          "proj": 0.0,
-          "actual": 0.0,
-          "season_ppg": 18.9,
-          "season_total": 265.1,
-          "games_played": 14,
-          "preseason_proj_total": 339.4,
           "starter": false,
           "injury": null
         },
@@ -29780,19 +29780,19 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4699354,
-          "name": "Harrison Wallace III",
+          "player_id": 4426502,
+          "name": "Drake London",
           "slot": "FLEX",
           "pos": "WR",
-          "pro": "ARI",
-          "proj": 10.2,
-          "actual": 9.0,
-          "season_ppg": 4.5,
-          "season_total": 67.3,
-          "games_played": 15,
-          "preseason_proj_total": 20.7,
+          "pro": "ATL",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 14.6,
+          "season_total": 204.7,
+          "games_played": 14,
+          "preseason_proj_total": 267.4,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": -16018,
@@ -29885,6 +29885,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4699354,
+          "name": "Harrison Wallace III",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "ARI",
+          "proj": 10.2,
+          "actual": 9.0,
+          "season_ppg": 4.5,
+          "season_total": 67.3,
+          "games_played": 15,
+          "preseason_proj_total": 20.7,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4373626,
           "name": "Tyler Allgeier",
           "slot": "BE",
@@ -29913,21 +29928,6 @@ window.SITE_DATA = {
           "preseason_proj_total": 76.6,
           "starter": false,
           "injury": null
-        },
-        {
-          "player_id": 4426502,
-          "name": "Drake London",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "ATL",
-          "proj": 0.0,
-          "actual": 0.0,
-          "season_ppg": 14.6,
-          "season_total": 204.7,
-          "games_played": 14,
-          "preseason_proj_total": 267.4,
-          "starter": false,
-          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {

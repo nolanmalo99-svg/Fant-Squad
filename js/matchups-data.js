@@ -2441,7 +2441,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 0.0,
-          "projected": 130.6,
+          "projected": 134.1,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2451,6 +2451,15 @@ window.MATCHUPS_DATA = {
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
+            },
+            {
+              "name": "Drake London",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "ATL",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Nico Collins",
@@ -2498,15 +2507,6 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Harrison Wallace III",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "ARI",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
               "name": "Saints D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
@@ -2526,7 +2526,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 0.0,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Drake London",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "ATL",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "away": {
           "teamId": 6,
@@ -2637,7 +2647,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Owen Koslosku (8-6) at Mitch Wiese (9-5). Projected: Owen Koslosku 126.1 - Mitch Wiese 130.6. Mitch Wiese favored by 4.5.",
+        "blurb": "Owen Koslosku (8-6) at Mitch Wiese (9-5). Projected: Owen Koslosku 126.1 - Mitch Wiese 134.1. Mitch Wiese favored by 8.0.",
         "home_form": {
           "record_last_n": "3-0",
           "games_considered": 3,
@@ -2668,6 +2678,16 @@ window.MATCHUPS_DATA = {
             "owner": "Mitch Wiese"
           },
           {
+            "name": "Drake London",
+            "slot": "FLEX",
+            "pos": "WR",
+            "pro": "ATL",
+            "proj": 0.0,
+            "actual": 0.0,
+            "injury": "QUESTIONABLE",
+            "owner": "Mitch Wiese"
+          },
+          {
             "name": "Nico Collins",
             "slot": "WR",
             "pos": "WR",
@@ -2682,16 +2702,6 @@ window.MATCHUPS_DATA = {
             "slot": "QB",
             "pos": "QB",
             "pro": "BUF",
-            "proj": 0.0,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Mitch Wiese"
-          },
-          {
-            "name": "Ashton Jeanty",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "LV",
             "proj": 0.0,
             "actual": 0.0,
             "injury": null,
@@ -2852,7 +2862,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 134.4,
+          "projected": 154.6,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2944,7 +2954,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 134.4 - Dawson Leer 120.8. Nolan Malo favored by 13.6.",
+        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 154.6 - Dawson Leer 120.8. Nolan Malo favored by 33.8.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3065,7 +3075,7 @@ window.MATCHUPS_DATA = {
           "owner": "Zach Mensink",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 123.0,
+          "projected": 125.4,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -3178,7 +3188,7 @@ window.MATCHUPS_DATA = {
           "owner": "spencer glynn",
           "record": "5-9",
           "actual": 0.0,
-          "projected": 130.7,
+          "projected": 158.2,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3280,7 +3290,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "spencer glynn (5-9) at Zach Mensink (6-8). Projected: spencer glynn 130.7 - Zach Mensink 123.0. spencer glynn favored by 7.7.",
+        "blurb": "spencer glynn (5-9) at Zach Mensink (6-8). Projected: spencer glynn 158.2 - Zach Mensink 125.4. spencer glynn favored by 32.8.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -3402,7 +3412,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 0.0,
-          "projected": 110.6,
+          "projected": 113.9,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3515,8 +3525,17 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 0.0,
-          "projected": 99.8,
+          "projected": 123.2,
           "starters": [
+            {
+              "name": "Bijan Robinson",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "ATL",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": null
+            },
             {
               "name": "Derrick Henry",
               "slot": "FLEX",
@@ -3540,15 +3559,6 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "KC",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "J.K. Dobbins",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "JAX",
               "proj": 0.0,
               "actual": 0.0,
               "injury": null
@@ -3607,7 +3617,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Andy Jensen (5-9) at alex raichle (7-7). Projected: Andy Jensen 99.8 - alex raichle 110.6. alex raichle favored by 10.8.",
+        "blurb": "Andy Jensen (5-9) at alex raichle (7-7). Projected: Andy Jensen 123.2 - alex raichle 113.9. Andy Jensen favored by 9.3.",
         "home_form": {
           "record_last_n": "0-3",
           "games_considered": 3,
@@ -3868,7 +3878,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 0.0,
-          "projected": 104.8,
+          "projected": 100.9,
           "starters": [
             {
               "name": "Chase Brown",
@@ -3970,7 +3980,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Brady Schuster (4-10) at Noah Budach (6-8). Projected: Brady Schuster 104.8 - Noah Budach 91.1. Brady Schuster favored by 13.7.",
+        "blurb": "Brady Schuster (4-10) at Noah Budach (6-8). Projected: Brady Schuster 100.9 - Noah Budach 91.1. Brady Schuster favored by 9.8.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
