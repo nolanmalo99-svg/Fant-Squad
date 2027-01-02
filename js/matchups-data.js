@@ -2441,7 +2441,7 @@ window.MATCHUPS_DATA = {
           "owner": "Mitch Wiese",
           "record": "9-5",
           "actual": 0.0,
-          "projected": 134.0,
+          "projected": 138.0,
           "starters": [
             {
               "name": "Brock Bowers",
@@ -2535,7 +2535,7 @@ window.MATCHUPS_DATA = {
           "owner": "Owen Koslosku",
           "record": "8-6",
           "actual": 0.0,
-          "projected": 128.8,
+          "projected": 129.8,
           "starters": [
             {
               "name": "George Pickens",
@@ -2571,7 +2571,7 @@ window.MATCHUPS_DATA = {
               "pro": "SEA",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Tony Pollard",
@@ -2620,24 +2620,14 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 0.0,
-          "injuries": [
-            {
-              "name": "Zach Charbonnet",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "SEA",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "played": false,
         "playoff": true,
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Owen Koslosku (8-6) at Mitch Wiese (9-5). Projected: Owen Koslosku 128.8 - Mitch Wiese 134.0. Mitch Wiese favored by 5.2.",
+        "blurb": "Owen Koslosku (8-6) at Mitch Wiese (9-5). Projected: Owen Koslosku 129.8 - Mitch Wiese 138.0. Mitch Wiese favored by 8.2.",
         "home_form": {
           "record_last_n": "3-0",
           "games_considered": 3,
@@ -2758,7 +2748,7 @@ window.MATCHUPS_DATA = {
           "owner": "Dawson Leer",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 120.8,
+          "projected": 121.8,
           "starters": [
             {
               "name": "Justin Jefferson",
@@ -2852,7 +2842,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 155.1,
+          "projected": 155.2,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2944,7 +2934,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 155.1 - Dawson Leer 120.8. Nolan Malo favored by 34.3.",
+        "blurb": "Nolan Malo (10-4) at Dawson Leer (10-4). Projected: Nolan Malo 155.2 - Dawson Leer 121.8. Nolan Malo favored by 33.4.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3259,21 +3249,11 @@ window.MATCHUPS_DATA = {
               "pro": "PIT",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             }
           ],
           "bench_proj": 0.0,
-          "injuries": [
-            {
-              "name": "Chris Boswell",
-              "slot": "K",
-              "pos": "K",
-              "pro": "PIT",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "played": false,
         "playoff": true,
@@ -3402,7 +3382,7 @@ window.MATCHUPS_DATA = {
           "owner": "alex raichle",
           "record": "7-7",
           "actual": 0.0,
-          "projected": 113.9,
+          "projected": 114.2,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3515,7 +3495,7 @@ window.MATCHUPS_DATA = {
           "owner": "Andy Jensen",
           "record": "5-9",
           "actual": 0.0,
-          "projected": 123.2,
+          "projected": 129.3,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3607,7 +3587,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Andy Jensen (5-9) at alex raichle (7-7). Projected: Andy Jensen 123.2 - alex raichle 113.9. Andy Jensen favored by 9.3.",
+        "blurb": "Andy Jensen (5-9) at alex raichle (7-7). Projected: Andy Jensen 129.3 - alex raichle 114.2. Andy Jensen favored by 15.1.",
         "home_form": {
           "record_last_n": "0-3",
           "games_considered": 3,
@@ -3728,7 +3708,7 @@ window.MATCHUPS_DATA = {
           "owner": "Noah Budach",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 76.3,
+          "projected": 61.7,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3737,7 +3717,7 @@ window.MATCHUPS_DATA = {
               "pro": "SF",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "DOUBTFUL"
+              "injury": "OUT"
             },
             {
               "name": "Trey McBride",
@@ -3746,7 +3726,7 @@ window.MATCHUPS_DATA = {
               "pro": "ARI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "DeVonta Smith",
@@ -3755,7 +3735,7 @@ window.MATCHUPS_DATA = {
               "pro": "PHI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Rome Odunze",
@@ -3821,16 +3801,7 @@ window.MATCHUPS_DATA = {
               "pro": "SF",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "DOUBTFUL"
-            },
-            {
-              "name": "Trey McBride",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "ARI",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "DeVonta Smith",
@@ -3839,7 +3810,7 @@ window.MATCHUPS_DATA = {
               "pro": "PHI",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Carnell Tate",
@@ -3868,7 +3839,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Schuster",
           "record": "4-10",
           "actual": 0.0,
-          "projected": 100.9,
+          "projected": 86.9,
           "starters": [
             {
               "name": "Chase Brown",
@@ -3922,7 +3893,7 @@ window.MATCHUPS_DATA = {
               "pro": "SF",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Will Reichard",
@@ -3961,7 +3932,7 @@ window.MATCHUPS_DATA = {
               "pro": "SF",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             }
           ]
         },
@@ -3970,7 +3941,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Brady Schuster (4-10) at Noah Budach (6-8). Projected: Brady Schuster 100.9 - Noah Budach 76.3. Brady Schuster favored by 24.6.",
+        "blurb": "Brady Schuster (4-10) at Noah Budach (6-8). Projected: Brady Schuster 86.9 - Noah Budach 61.7. Brady Schuster favored by 25.2.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -3997,7 +3968,7 @@ window.MATCHUPS_DATA = {
             "pro": "SF",
             "proj": 0.0,
             "actual": 0.0,
-            "injury": "DOUBTFUL",
+            "injury": "OUT",
             "owner": "Noah Budach"
           },
           {
@@ -4007,7 +3978,7 @@ window.MATCHUPS_DATA = {
             "pro": "ARI",
             "proj": 0.0,
             "actual": 0.0,
-            "injury": "QUESTIONABLE",
+            "injury": null,
             "owner": "Noah Budach"
           },
           {
@@ -4017,7 +3988,7 @@ window.MATCHUPS_DATA = {
             "pro": "PHI",
             "proj": 0.0,
             "actual": 0.0,
-            "injury": "QUESTIONABLE",
+            "injury": "OUT",
             "owner": "Noah Budach"
           },
           {
@@ -4077,7 +4048,8 @@ window.MATCHUPS_DATA = {
         },
         "fun_facts": [
           "This is their 2nd meeting this season.",
-          "If the projection holds, this would be Noah Budach's worst week of the season."
+          "If the projection holds, this would be Noah Budach's worst week of the season.",
+          "If the projection holds, this would be Brady Schuster's worst week of the season."
         ],
         "head_to_head": {
           "home_w": 9,
